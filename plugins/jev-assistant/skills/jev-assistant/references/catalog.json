@@ -16627,6 +16627,242 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "micdrop",
+      "kind": "tool",
+      "category": "voice",
+      "description": "语音交互工具集提供 TypeSafe 分类器，将当前话轮和历史上下文交给 Jev，并可按返回的意图、分数和概率路由回复。",
+      "distribution": "external",
+      "repository": "Godefroy/micdrop",
+      "url": "https://github.com/Godefroy/micdrop",
+      "version": "c7147cba66cac41d9167dfa035a4058c3a9a2462",
+      "revision": "c7147cba66cac41d9167dfa035a4058c3a9a2462",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-11-29",
+      "requires": [
+        "使用 @micdrop/typesafe 及其 @typesafe-ai/sdk 依赖；上游要求搭配 @micdrop/server >=2.9.0。",
+        "在服务端配置 TYPESAFE_API_KEY；完整语音会话还需配置语音识别、主代理和语音合成服务。"
+      ],
+      "usageUrl": "https://github.com/Godefroy/micdrop/blob/c7147cba66cac41d9167dfa035a4058c3a9a2462/packages/typesafe/README.md#L7",
+      "usageNote": "上游提供 npm install @micdrop/typesafe；也可通过 classify 对文本或 JSON 单独分类。语音回复示例另用 OpenAI 服务。示例阈值和上游时延宣传均未实测，本次未录音、启动服务或调用模型。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT.",
+      "github": {
+        "repositoryId": 936786517,
+        "owner": "Godefroy",
+        "stars": 101,
+        "createdAt": "2025-02-21T17:25:29Z",
+        "pushedAt": "2026-11-28T23:02:23Z",
+        "updatedAt": "2026-11-28T18:38:06Z",
+        "checkedAt": "2026-11-29T00:09:33.546977+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/Godefroy/micdrop/blob/c7147cba66cac41d9167dfa035a4058c3a9a2462/packages/typesafe/src/TypesafeClassifier.ts#L56",
+          "summary": "创建 TypeSafe SDK 客户端并接收服务端密钥和超时配置。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Godefroy/micdrop/blob/c7147cba66cac41d9167dfa035a4058c3a9a2462/packages/typesafe/src/TypesafeClassifier.ts#L68",
+          "summary": "实际提交话轮状态和类型化问题，并传递取消信号。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Godefroy/micdrop/blob/c7147cba66cac41d9167dfa035a4058c3a9a2462/packages/server/src/MicdropServer.ts#L911",
+          "summary": "话轮结束后调用分类器并保存对应消息的结果。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Godefroy/micdrop/blob/c7147cba66cac41d9167dfa035a4058c3a9a2462/packages/server/src/classifier/Classifier.ts#L92",
+          "summary": "已取消的请求不再发布分类结果。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Godefroy/micdrop/blob/c7147cba66cac41d9167dfa035a4058c3a9a2462/examples/demo-support/src/server/call.ts#L26",
+          "summary": "客服示例装配 Jev 分类器及语音识别、主模型、合成服务。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Godefroy/micdrop/blob/c7147cba66cac41d9167dfa035a4058c3a9a2462/examples/demo-support/src/shared/routing.ts#L17",
+          "summary": "依据 Jev 答案路由客服回复。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Godefroy/micdrop/blob/c7147cba66cac41d9167dfa035a4058c3a9a2462/packages/typesafe/README.md#L7",
+          "summary": "组件安装、独立分类和 MicdropServer 使用说明。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Godefroy/micdrop/blob/c7147cba66cac41d9167dfa035a4058c3a9a2462/packages/typesafe/package.json#L41",
+          "summary": "服务端组件版本依赖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Godefroy/micdrop/blob/c7147cba66cac41d9167dfa035a4058c3a9a2462/LICENSE#L1",
+          "summary": "根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "npcpy-decisions",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Python 决策接口支持以 typesafe 提供商选择 Jev，经 LiteLLM System One 提交 Choice、Score 或 Noul 问题并统一解析返回结果。",
+      "distribution": "external",
+      "repository": "NPC-Worldwide/npcpy",
+      "url": "https://github.com/NPC-Worldwide/npcpy",
+      "version": "a5d7be11c1ddc7f0948f3e68f54851a64c90238e",
+      "revision": "a5d7be11c1ddc7f0948f3e68f54851a64c90238e",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-11-29",
+      "requires": [
+        "需要 Python 3.10+ 和上游依赖；固定提交将 LiteLLM 约束为 1.111.0。",
+        "托管 Jev 应显式选择 provider=\"typesafe\" 与 Jev 模型，并配置服务端凭据；上游文档列出 TYPESAFE_API_KEY，公开入口也接受 api_key 参数。"
+      ],
+      "usageUrl": "https://github.com/NPC-Worldwide/npcpy/blob/a5d7be11c1ddc7f0948f3e68f54851a64c90238e/docs/guides/system-one.md#L150",
+      "usageNote": "上游提供 pip install npcpy。需核对 LiteLLM 的 System One 提供商支持；provider=\"jev\" 在此版本实际指向 Ollama，本地 model_path 或 NPCPY_DECISION_MODEL 也优先走本地。普通 completion 回退返回空概率分布，并可能给出固定置信度，不应当作 Jev 校准概率。本次未验证远程调用。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT.",
+      "github": {
+        "repositoryId": 863930645,
+        "owner": "NPC-Worldwide",
+        "stars": 1532,
+        "createdAt": "2024-09-27T07:18:20Z",
+        "pushedAt": "2026-11-28T21:46:24Z",
+        "updatedAt": "2026-11-26T02:07:50Z",
+        "checkedAt": "2026-11-29T00:09:33.546977+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/NPC-Worldwide/npcpy/blob/a5d7be11c1ddc7f0948f3e68f54851a64c90238e/README.md#L176",
+          "summary": "上游明确列出 TypeSafe 与 Jev 模型。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/NPC-Worldwide/npcpy/blob/a5d7be11c1ddc7f0948f3e68f54851a64c90238e/npcpy/llm_funcs.py#L2237",
+          "summary": "公开接口解析模型和凭据后进入决策模块。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/NPC-Worldwide/npcpy/blob/a5d7be11c1ddc7f0948f3e68f54851a64c90238e/npcpy/gen/decision.py#L616",
+          "summary": "选择本地、Ollama 或托管提供商路径。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/NPC-Worldwide/npcpy/blob/a5d7be11c1ddc7f0948f3e68f54851a64c90238e/npcpy/gen/decision.py#L384",
+          "summary": "托管路径构造提供商模型名、状态和问题。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/NPC-Worldwide/npcpy/blob/a5d7be11c1ddc7f0948f3e68f54851a64c90238e/npcpy/gen/decision.py#L431",
+          "summary": "实际调用 LiteLLM System One 并解析响应。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/NPC-Worldwide/npcpy/blob/a5d7be11c1ddc7f0948f3e68f54851a64c90238e/npcpy/gen/decision.py#L448",
+          "summary": "缺少决策接口时存在普通文本回退，结果没有概率分布。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/NPC-Worldwide/npcpy/blob/a5d7be11c1ddc7f0948f3e68f54851a64c90238e/docs/guides/system-one.md#L150",
+          "summary": "托管提供商和 Jev 配置说明。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/NPC-Worldwide/npcpy/blob/a5d7be11c1ddc7f0948f3e68f54851a64c90238e/setup.py#L124",
+          "summary": "Python 版本要求。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/NPC-Worldwide/npcpy/blob/a5d7be11c1ddc7f0948f3e68f54851a64c90238e/LICENSE#L1",
+          "summary": "根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "clm-trex-evaluation",
+      "kind": "tool",
+      "category": "evaluation",
+      "description": "CLM 仓库的 T-Rex 对比示例可调用 TypeSafe 托管 Jev，在 Python 游戏仿真中消费动作概率，并记录规划器及安全干预的影响。",
+      "distribution": "external",
+      "repository": "Contrastive-LM/CLM",
+      "url": "https://github.com/Contrastive-LM/CLM",
+      "version": "458fa3dcace4ea8b065289d03d4df12452ddd7aa",
+      "revision": "458fa3dcace4ea8b065289d03d4df12452ddd7aa",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-11-29",
+      "requires": [
+        "按上游示例准备 Python 环境与 requirements.txt；Jev 模式需要 TYPESAFE_API_KEY 或 JEV_API_KEY。",
+        "上游默认 TypeSafe 地址与 jev-latest，可通过示例环境设置覆盖；若运行 CLM 对照，还需单独启动本地 CLM 服务。"
+      ],
+      "usageUrl": "https://github.com/Contrastive-LM/CLM/blob/458fa3dcace4ea8b065289d03d4df12452ddd7aa/examples/t_rex/README.md#L37",
+      "usageNote": "上游提供 python examples/t_rex/run.py --model jev。本条目范围是该对比示例；物理规划器提供动作标签，安全机制可能替换模型动作，成绩不能当作 Jev 单独能力。历史性能与费用常量未重新核验，本次未启动仿真、下载模型或调用服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify Apache-2.0.",
+      "github": {
+        "repositoryId": 1384094559,
+        "owner": "Contrastive-LM",
+        "stars": 3217,
+        "createdAt": "2026-09-23T19:29:56Z",
+        "pushedAt": "2026-11-28T02:27:27Z",
+        "updatedAt": "2026-11-27T19:45:54Z",
+        "checkedAt": "2026-11-29T00:09:33.546977+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/Contrastive-LM/CLM/blob/458fa3dcace4ea8b065289d03d4df12452ddd7aa/examples/t_rex/trex/backends.py#L20",
+          "summary": "Jev 后端默认使用 TypeSafe 官方地址、jev-latest 和服务端凭据。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Contrastive-LM/CLM/blob/458fa3dcace4ea8b065289d03d4df12452ddd7aa/examples/t_rex/trex/backends.py#L127",
+          "summary": "实际 POST 状态和问题到 /v1/systemone，并读取模型与答案。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Contrastive-LM/CLM/blob/458fa3dcace4ea8b065289d03d4df12452ddd7aa/examples/t_rex/trex/brain.py#L30",
+          "summary": "调用决策客户端并选择最高概率动作，安全规则可替换动作。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Contrastive-LM/CLM/blob/458fa3dcace4ea8b065289d03d4df12452ddd7aa/examples/t_rex/trex/pilot.py#L188",
+          "summary": "仿真执行器应用决策并记录安全干预。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Contrastive-LM/CLM/blob/458fa3dcace4ea8b065289d03d4df12452ddd7aa/examples/t_rex/run.py#L91",
+          "summary": "命令行支持选择 Jev 或 CLM 后端。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Contrastive-LM/CLM/blob/458fa3dcace4ea8b065289d03d4df12452ddd7aa/examples/t_rex/README.md#L37",
+          "summary": "Jev 模式、依赖、环境配置和仿真复现说明。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Contrastive-LM/CLM/blob/458fa3dcace4ea8b065289d03d4df12452ddd7aa/LICENSE#L2",
+          "summary": "根许可证为 Apache-2.0。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }

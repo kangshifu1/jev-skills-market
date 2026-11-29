@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-11-29
+
+- Add Micdrop, npcpy Decisions, and the CLM T-Rex Jev evaluation example with pinned evidence and explicit runtime limitations.
+
 ## Unreleased — 2026-11-28
 
 - Add Pots and Telegram Summary Bot with pinned Jev classification evidence, deployment constraints, and source-only verification status.
