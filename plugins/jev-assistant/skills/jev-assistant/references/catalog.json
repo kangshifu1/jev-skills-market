@@ -16863,6 +16863,99 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "os1-her",
+      "kind": "tool",
+      "category": "voice",
+      "description": "语音个人助手将 Jev 接入话轮分流和界面选择：根据对话决定聊天、后台工作或屏幕操作，并从已有界面中选择合适的展示。",
+      "distribution": "external",
+      "repository": "nickvasilescu/os1-her",
+      "url": "https://github.com/nickvasilescu/os1-her",
+      "version": "a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7",
+      "revision": "a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-11-30",
+      "requires": [
+        "上游工作区需要 Node.js 22+、uv 和 Python 3.12+，包含 Electron 桌面端、FastAPI 编排服务与语音工作进程。",
+        "实际 Jev 路径需要服务端 TYPESAFE_API_KEY 和 JEV_TRANSPORT=live；固定版本默认 JEV_MODEL=jev-1.14.0，语音服务声明 typesafe-sdk>=0.7.5。",
+        "完整语音栈另需配置 Anthropic、LiveKit、Fish Audio 和 Hermes；Composio、Orgo 与电脑控制按所用功能另行配置。"
+      ],
+      "usageUrl": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/README.md#L89",
+      "usageNote": "按上游 Quickstart 从源码工作区部署；这是完整应用，不生成 Skill 安装命令。无 Jev 密钥或调用失败时，语音路由回到聊天，界面控制采用启发式规则。本次未部署、录音、连接个人服务或执行电脑操作，时延、打断处理和权限边界尚未实测。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT.",
+      "github": {
+        "repositoryId": 1467396138,
+        "owner": "nickvasilescu",
+        "stars": 105,
+        "createdAt": "2026-11-22T09:24:17Z",
+        "pushedAt": "2026-11-22T09:36:34Z",
+        "updatedAt": "2026-11-29T23:57:11Z",
+        "checkedAt": "2026-11-30T00:02:21.137903+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/services/voice/os1_voice/config.py#L89",
+          "summary": "语音服务仅在 live 模式且存在 TypeSafe 密钥时启用 Jev。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/services/voice/os1_voice/jev.py#L52",
+          "summary": "实际向 TypeSafe SDK 提交状态和问题，并限定等待时间。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/services/voice/os1_voice/worker.py#L82",
+          "summary": "实时语音进程装配 Jev 客户端和话轮路由器。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/services/voice/os1_voice/router.py#L92",
+          "summary": "话轮路由实际调用 Jev 并按结果分流，缺少结果时回到聊天。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/services/voice/os1_voice/turns.py#L252",
+          "summary": "对话处理流程消费路由结果并生成后续指令。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/services/orchestrator/os1_orchestrator/director.py#L236",
+          "summary": "界面控制器实际调用 TypeSafe，并解析页面选择与概率。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/services/orchestrator/os1_orchestrator/director.py#L142",
+          "summary": "界面选择经过阈值与连续判断规则，避免频繁切换。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/services/orchestrator/os1_orchestrator/app.py#L539",
+          "summary": "实际界面 API 消费决策并更新、广播当前页面和状态。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/services/voice/pyproject.toml#L4",
+          "summary": "Python 和 TypeSafe SDK 运行依赖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/README.md#L89",
+          "summary": "完整应用的前置条件和部署步骤。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/nickvasilescu/os1-her/blob/a3a7bc4e6cc47ef838e9314f0f62b5cc16df4df7/LICENSE#L1",
+          "summary": "根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }

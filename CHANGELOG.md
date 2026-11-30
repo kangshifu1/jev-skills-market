@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-11-30
+
+- Add OS1 Her with pinned Jev voice routing and interface decision evidence, deployment requirements, and source-only verification status.
+
 ## Unreleased — 2026-11-29
 
 - Add Micdrop, npcpy Decisions, and the CLM T-Rex Jev evaluation example with pinned evidence and explicit runtime limitations.

@@ -73,6 +73,10 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-11-30（main）
+
+新增 OS1 Her（105★），目录共 331 项。它将 Jev 接入语音话轮分流和界面选择。已审阅固定版本源码，尚未实测。[审核与使用条件](docs/discovery/2026-11-30.md)
+
 ## 每日发现：2026-11-29（main）
 
 新增 Micdrop（101★）、npcpy（1,532★）和 CLM 的 T-Rex 对比示例（仓库 3,217★），目录共 330 项，涵盖语音分类、决策接口与仿真评估。均已审阅固定版本源码，尚未实测。[审核与使用条件](docs/discovery/2026-11-29.md)
