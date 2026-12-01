@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-01
+
+- Add Infinitary Apps with pinned Jev decision evidence, activation requirements, fallback behavior, and source-only verification status.
+
 ## Unreleased — 2026-11-30
 
 - Add OS1 Her with pinned Jev voice routing and interface decision evidence, deployment requirements, and source-only verification status.

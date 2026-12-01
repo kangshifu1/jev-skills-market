@@ -16956,6 +16956,103 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "infinitary-apps",
+      "kind": "tool",
+      "category": "agent-automation",
+      "description": "代理工作台可选用 TypeSafe Jev 判断任务类型和标签等有限选项，并区分已回答、弃答与失败结果；主代理另行执行工作。",
+      "distribution": "external",
+      "repository": "infinitary-labs/infinitary-apps",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "version": "9209ddb6da5bcf3a480944ba85214c1d7d278871",
+      "revision": "9209ddb6da5bcf3a480944ba85214c1d7d278871",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-01",
+      "requires": [
+        "需先安装应用并配置主模型；源码构建要求 Node.js >=24，固定提交使用 pnpm 11.1.2。",
+        "直接 Jev 路径在 Settings → Intelligence → Models → Decisions 中选择 Use Jev (TypeSafe)，输入自己的 TypeSafe 密钥并确认所启用用途；默认未启用。"
+      ],
+      "usageUrl": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/docs/decision-models.md#L154",
+      "usageNote": "Jev 密钥由应用设置管理，不读取 TYPESAFE_API_KEY。低置信度返回弃答，请求失败可能调用已配置聊天模型。源码运行默认读取已有应用数据，独立数据目录见 README。本次未安装、登录或执行代理工作，分类准确率、费用和权限边界均未实测。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT.",
+      "github": {
+        "repositoryId": 1464393445,
+        "owner": "infinitary-labs",
+        "stars": 203,
+        "createdAt": "2026-11-19T16:28:22Z",
+        "pushedAt": "2026-12-01T00:03:03Z",
+        "updatedAt": "2026-12-01T00:03:02Z",
+        "checkedAt": "2026-12-01T00:09:22.222329+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/src/shared/decisions.ts#L181",
+          "summary": "Jev 配置行指定 TypeSafe 官方接口与 jev-latest。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/src/core/decisions/homeDecisions.ts#L114",
+          "summary": "应用组装决策服务时接入原生 Jev 适配器。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/src/core/decisions/jev/jevClient.ts#L131",
+          "summary": "实际提交类型化问题与状态，并检查返回选择及置信度。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/src/core/pi/decisionModels.ts#L198",
+          "summary": "通过 Pi 的 TypeSafe 分类器发起请求，应用将私有密钥放入受限传输的认证头。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/src/core/decisions/decisionModel.ts#L484",
+          "summary": "调用前检查用途开关；原生判断失败时回退到配置的聊天模型适配器。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/src/core/routing/decisionKindClassifier.ts#L232",
+          "summary": "任务类型分类实际调用决策服务并处理回答、弃答和失败。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/src/core/decisions/taskTagger.ts#L206",
+          "summary": "任务标签判断调用决策服务，丢弃已取消或任务内容过期的结果。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/docs/decision-models.md#L154",
+          "summary": "应用内 Jev 密钥输入、启用和用途确认入口。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/docs/decision-models.md#L122",
+          "summary": "直接 TypeSafe 密钥通过应用设置管理，不读取环境变量。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/README.md#L96",
+          "summary": "源码构建步骤，以及用独立数据目录运行的条件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/package.json#L10",
+          "summary": "固定提交的 Node.js 运行要求。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/infinitary-labs/infinitary-apps/blob/9209ddb6da5bcf3a480944ba85214c1d7d278871/LICENSE#L1",
+          "summary": "根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }
