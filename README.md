@@ -73,6 +73,74 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-02（main）
+
+本轮补充核验代码层面的 Jev 集成，新增 61 个独立仓库，目录共 393 项。全部仅完成固定版本源码核验，尚未实测；实验脚本、正式适配器和额外许可条件分别记录。[审核与使用条件](docs/discovery/2026-12-02.md)
+
+| 项目 | Star 快照 | 本次登记范围 |
+| --- | ---: | --- |
+| [different-ai/openwork](https://github.com/different-ai/openwork) | 24,644 | OpenWork EE 自动路由组件通过 Jev 评估候选任务与推理需求。 |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 230,482 | OpenCode AI 包提供 Jev 的 System One 决策提供商接口。 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 267,524 | Hermes 的独立压缩评估分支通过 OpenRouter Jev 判断工具调用和结果是否应保留。 |
+| [vercel-labs/json-render](https://github.com/vercel-labs/json-render) | 19,935 | json-render 的实验组合流程使用 Jev 评估候选并生成受目录约束的界面规格。 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64,274 | LiteLLM 的 TypeSafe guardrail 用 Jev 判断已完成工具结果的相关性并清理可省略内容。 |
+| [ComposioHQ/composio](https://github.com/ComposioHQ/composio) | 31,394 | Composio 的 TypeSafe 提供商把工具选择与参数判断编译成 Jev 问题，返回调用、部分调用或弃答。 |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43,103 | OpenViking 的 Jev 重排客户端用 Choice 或 Noul 对检索候选评分。 |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 64,469 | Hindsight 的决策客户端支持将内存操作中的类型化判断交给 Jev。 |
+| [zilliztech/deep-searcher](https://github.com/zilliztech/deep-searcher) | 8,410 | Deep Searcher 的独立评估脚本用 Jev 判断信息是否足够以结束检索。 |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 40,316 | oh-my-pi 的原生判断客户端支持 TypeSafe Jev 及其他决策提供商。 |
+| [Effect-TS/effect](https://github.com/Effect-TS/effect) | 17,801 | Effect 的 TypeSafe 决策模型实现提交类型化问题并映射返回答案。 |
+| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 21,487 | Pydantic AI 的 TypeSafe 模型适配器调用官方 SDK 获取类型化决策。 |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 27,672 | agent-desktop 仓库含 Jev 桌面操作策略和执行脚本。 |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 34,649 | Claude Code Templates 仓库含 Jev 模型档位分类的测量脚本。 |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,248 | AutoGPT Platform 的 TypeSafe blocks 通过 SDK 请求 Choice、Noul 和 Score 判断。 |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,253 | LangChain 的 Python TypeSafe 集成提供可调用的类型化分类接口。 |
+| [vercel/ai](https://github.com/vercel/ai) | 28,322 | Vercel AI SDK 提供 TypeSafe 决策模型和 experimental_decide 示例。 |
+| [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) | 6,577 | agentgateway 示例通过虚拟模型在 Jev 与 OpenAI 之间执行内容审核判断。 |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 22,212 | Jcode 的共享 Jev 客户端支持 TypeSafe 直连和网关决策请求。 |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | 12,019 | LanceDB 的 TypeSafe 重排器以 Jev 对查询和候选文档进行类型化评分。 |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91,393 | WorldMonitor 仓库含新闻标题威胁分类的 Jev 请求构造及转发模块。 |
+| [zilliztech/memsearch](https://github.com/zilliztech/memsearch) | 2,975 | Memsearch 提供可选远程 Jev 重排器，对项目记忆候选评分。 |
+| [zilliztech/GPTCache](https://github.com/zilliztech/GPTCache) | 8,235 | GPTCache 的 Jev 评估器判断缓存答案是否适合复用。 |
+| [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 64,933 | AI Hedge Fund 的 Jev 客户端把原生类型化答案适配为研究代理的结构化输出。 |
+| [elie222/inbox-zero](https://github.com/elie222/inbox-zero) | 13,199 | Inbox Zero 的决策模型配置支持 TypeSafe Jev 处理邮件相关判断。 |
+| [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) | 28,840 | FastMCP 的实验转换器用 Jev 对调用者可见的工具目录排序。 |
+| [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig) | 9,343 | Rig 的 rig-typesafeai 模块为 TypeSafe 类型化评估构造请求并使用共享 HTTP 驱动。 |
+| [kody-hq/kody](https://github.com/kody-hq/kody) | 1,018 | Kody 的 MCP 搜索在特定条件下通过网关调用 Jev 重排候选。 |
+| [ax-llm/ax](https://github.com/ax-llm/ax) | 3,000 | Ax 提供 TypeSafe 类型化请求客户端与模型查询接口。 |
+| [maximhq/bifrost](https://github.com/maximhq/bifrost) | 10,146 | Bifrost 的 TypeSafe provider 暴露独立 decision 操作并调用 System One。 |
+| [CelestoAI/celesto](https://github.com/CelestoAI/celesto) | 2,220 | Celesto 的独立 PR 审查示例通过 Jev 执行结构化评估。 |
+| [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln) | 5,314 | Kiln 的 Python 库包含 TypeSafe System One HTTP 客户端及错误映射。 |
+| [bastani-inc/atomic](https://github.com/bastani-inc/atomic) | 887 | Atomic AI 包包含 TypeSafe 原生决策适配器及多个 Jev 网关模型配置。 |
+| [Knuckles92/OpenWhisper](https://github.com/Knuckles92/OpenWhisper) | 309 | OpenWhisper 仓库提供可选的 TypeSafe 实时探测与评估脚本。 |
+| [latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm) | 4,763 | Latitude 的 Jev 影子决策 provider 支持单项及批量结构化判断。 |
+| [smithersai/smithers](https://github.com/smithersai/smithers) | 453 | Smithers 的评估器通过 Vercel AI Gateway 请求 Jev 类型化判断。 |
+| [fabric-runtime/pi-fabric](https://github.com/fabric-runtime/pi-fabric) | 351 | Pi Fabric 提供 Jev 请求客户端及 TypeSafe、OpenRouter、Vercel 等路由配置。 |
+| [daveebbelaar/ai-cookbook](https://github.com/daveebbelaar/ai-cookbook) | 4,734 | AI Cookbook 的 Jev 教程代码演示 Choice、Score 和 Noul 请求。 |
+| [autonomous-ai/openharness](https://github.com/autonomous-ai/openharness) | 1,558 | OpenHarness 的 Jev 路由客户端通过 OpenRouter 为任务选择会话、项目或代理。 |
+| [vellum-ai/vellum-assistant](https://github.com/vellum-ai/vellum-assistant) | 1,517 | Vellum Assistant 的 TypeSafe provider 包含 Jev 认证校验与 System One 请求实现。 |
+| [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) | 6,419 | DeepChat 提供 Jev 协议定义和实际 TypeSafe provider 请求路径。 |
+| [awlevin/typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) | 1,316 | TypeSafe Computer Use 使用 Jev 从屏幕候选中选择操作，并检查填入的值。 |
+| [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs) | 18,380 | LangChain JavaScript 的 TypeSafeClassifier 实现类型化决策调用。 |
+| [milind-soni/tiptour-macos](https://github.com/milind-soni/tiptour-macos) | 710 | TipTour macOS 含用于指针交互判断的 Jev 客户端。 |
+| [zilliztech/vector-graph-rag](https://github.com/zilliztech/vector-graph-rag) | 341 | Vector Graph RAG 用 Jev 对关系和段落候选进行两阶段评分。 |
+| [shhivv/third-hand](https://github.com/shhivv/third-hand) | 407 | Third Hand 用 Jev 将规划器给出的目标映射到屏幕元素。 |
+| [uezo/aiavatarkit](https://github.com/uezo/aiavatarkit) | 709 | AIAvatarKit 的 Jev 话轮结束门控判断是否应继续等待用户讲话。 |
+| [crmne/ruby_llm](https://github.com/crmne/ruby_llm) | 4,526 | RubyLLM 的 TypeSafe provider 通过 System One 协议连接 Jev 判断模型。 |
+| [http4k/http4k](https://github.com/http4k/http4k) | 2,794 | http4k Connect 包含 TypeSafe System One 请求动作和 HTTP 客户端。 |
+| [samuelfaj/distill](https://github.com/samuelfaj/distill) | 783 | Distill 工作区的 Rust Jev 客户端支持类型化请求、响应校验及调用方期限控制。 |
+| [shhivv/arc-cua](https://github.com/shhivv/arc-cua) | 329 | ARC CUA 的 TypeSafe 策略把屏幕状态和候选动作交给 Jev。 |
+| [realpython/materials](https://github.com/realpython/materials) | 5,231 | Real Python 材料仓库包含通过 SDK 请求 Jev Noul 判断的交互示例。 |
+| [yielded-dev/agent](https://github.com/yielded-dev/agent) | 181 | Yielded Agent 的旅行规划示例通过 TypeSafe 决策模型选择代理模型配置。 |
+| [onlyreadai/onlyread](https://github.com/onlyreadai/onlyread) | 106 | OnlyRead 扩展后台通过 Jev 兼容网关判断浏览器请求是否有写入行为。 |
+| [shift-labs-ai/codemode](https://github.com/shift-labs-ai/codemode) | 171 | Codemode 的 TypeSafe 插件实现类型化评估请求及凭据调用封装。 |
+| [ldbumble/taskuary](https://github.com/ldbumble/taskuary) | 155 | Taskuary 的 Jev 模块将任务与消息分流问题转换为概率判断。 |
+| [irfndi/prism-liquidity-agent](https://github.com/irfndi/prism-liquidity-agent) | 136 | Prism 的 Jev 服务为流动性策略提供影子或建议性判断。 |
+| [mrmps/classifier-dev](https://github.com/mrmps/classifier-dev) | 440 | Classifier Dev 的 Jev 实现支持批量输入分类及多种后端路由。 |
+| [cognesy/instructor-php](https://github.com/cognesy/instructor-php) | 328 | Instructor PHP Polyglot 包含 TypeSafe 决策请求适配器。 |
+| [QuentinCody/interlinked-cli](https://github.com/QuentinCody/interlinked-cli) | 185 | Interlinked CLI 的可选 Jev 客户端提供评分和编辑影子观察信号。 |
+| [convex/convex-evals](https://github.com/convex/convex-evals) | 129 | Convex Evals 的决策评估 runner 支持通过 OpenRouter 调用 Jev。 |
+
 ## 每日发现：2026-12-01（main）
 
 新增 Infinitary Apps（203★），目录共 332 项。它可通过 Jev 判断任务类型和标签，启用条件与回退行为见审核记录。已审阅固定版本源码，尚未实测。[审核与使用条件](docs/discovery/2026-12-01.md)

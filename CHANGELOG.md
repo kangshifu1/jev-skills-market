@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-02
+
+- Add 61 independently source-reviewed Jev integrations discovered through code-level references, preserving experiment scope, current metadata, and component license caveats.
+
 ## Unreleased — 2026-12-01
 
 - Add Infinitary Apps with pinned Jev decision evidence, activation requirements, fallback behavior, and source-only verification status.

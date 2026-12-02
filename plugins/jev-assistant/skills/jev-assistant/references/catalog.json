@@ -17053,6 +17053,2885 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "openwork-jev-router",
+      "kind": "tool",
+      "category": "gateway",
+      "description": "OpenWork EE 自动路由组件通过 Jev 评估候选任务与推理需求。",
+      "distribution": "external",
+      "repository": "different-ai/openwork",
+      "url": "https://github.com/different-ai/openwork",
+      "version": "aff6109403aa856e5a069b415f6e4004f4876173",
+      "revision": "aff6109403aa856e5a069b415f6e4004f4876173",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/different-ai/openwork/blob/aff6109403aa856e5a069b415f6e4004f4876173/README.md",
+      "usageNote": "该路径位于 ee 目录，适用其企业版许可；不把它当作整个 OpenWork 的默认能力。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": null,
+      "licenseStatus": "GitHub SPDX is NOASSERTION. The pinned root license includes custom, additional, or component-specific terms; retain those terms and inspect the linked source before use.",
+      "github": {
+        "repositoryId": 1133911335,
+        "owner": "different-ai",
+        "stars": 24644,
+        "createdAt": "2026-01-14T01:39:31Z",
+        "pushedAt": "2026-12-01T23:28:39Z",
+        "updatedAt": "2026-12-02T00:00:54Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "dev",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/different-ai/openwork/blob/aff6109403aa856e5a069b415f6e4004f4876173/ee/apps/gateway/src/auto-router/jev.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/different-ai/openwork/blob/aff6109403aa856e5a069b415f6e4004f4876173/ee/apps/gateway/src/auto-router/config.ts#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/different-ai/openwork/blob/aff6109403aa856e5a069b415f6e4004f4876173/ee/LICENSE#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/different-ai/openwork/blob/aff6109403aa856e5a069b415f6e4004f4876173/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "opencode-ai-decisions",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "OpenCode AI 包提供 Jev 的 System One 决策提供商接口。",
+      "distribution": "external",
+      "repository": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "version": "ae5cdf10fdaef94859250bd4c21d635e9cac931c",
+      "revision": "ae5cdf10fdaef94859250bd4c21d635e9cac931c",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/anomalyco/opencode/blob/ae5cdf10fdaef94859250bd4c21d635e9cac931c/README.md",
+      "usageNote": "范围是 packages/ai 的决策 API；选择相应 Jev 模型与提供商，不代表普通聊天模型具备该能力。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 975734319,
+        "owner": "anomalyco",
+        "stars": 230482,
+        "createdAt": "2025-04-30T20:08:00Z",
+        "pushedAt": "2026-12-01T23:58:59Z",
+        "updatedAt": "2026-12-02T00:00:28Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "dev",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/anomalyco/opencode/blob/ae5cdf10fdaef94859250bd4c21d635e9cac931c/packages/ai/src/providers/opencode.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/blob/ae5cdf10fdaef94859250bd4c21d635e9cac931c/packages/ai/README.md#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/blob/ae5cdf10fdaef94859250bd4c21d635e9cac931c/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "hermes-jev-compaction-eval",
+      "kind": "tool",
+      "category": "evaluation",
+      "description": "Hermes 的独立压缩评估分支通过 OpenRouter Jev 判断工具调用和结果是否应保留。",
+      "distribution": "external",
+      "repository": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "version": "efeedaa8512deb8e6a3585acb19c92afff5ef664",
+      "revision": "efeedaa8512deb8e6a3585acb19c92afff5ef664",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/NousResearch/hermes-agent/blob/efeedaa8512deb8e6a3585acb19c92afff5ef664/README.md",
+      "usageNote": "这是 evals/compaction 中的评估实现，不代表主代理默认启用；需要 OpenRouter 凭据，历史评测未复跑。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1024554267,
+        "owner": "NousResearch",
+        "stars": 267524,
+        "createdAt": "2025-07-22T22:22:28Z",
+        "pushedAt": "2026-12-02T00:02:54Z",
+        "updatedAt": "2026-12-02T00:00:12Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/NousResearch/hermes-agent/blob/efeedaa8512deb8e6a3585acb19c92afff5ef664/evals/compaction/jev_arm.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/NousResearch/hermes-agent/blob/efeedaa8512deb8e6a3585acb19c92afff5ef664/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "json-render-jev-compose",
+      "kind": "tool",
+      "category": "interface",
+      "description": "json-render 的实验组合流程使用 Jev 评估候选并生成受目录约束的界面规格。",
+      "distribution": "external",
+      "repository": "vercel-labs/json-render",
+      "url": "https://github.com/vercel-labs/json-render",
+      "version": "372ae4f487d02bd2f591e94a84527de40f3938df",
+      "revision": "372ae4f487d02bd2f591e94a84527de40f3938df",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/vercel-labs/json-render/blob/372ae4f487d02bd2f591e94a84527de40f3938df/README.md",
+      "usageNote": "使用实验评估接口及 Vercel AI Gateway Jev 模型；不是任意代码生成器。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1134411737,
+        "owner": "vercel-labs",
+        "stars": 19935,
+        "createdAt": "2026-01-14T17:22:39Z",
+        "pushedAt": "2026-11-23T18:21:46Z",
+        "updatedAt": "2026-12-01T23:54:50Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/vercel-labs/json-render/blob/372ae4f487d02bd2f591e94a84527de40f3938df/apps/web/lib/jev/compose.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/json-render/blob/372ae4f487d02bd2f591e94a84527de40f3938df/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "litellm-typesafe-guardrail",
+      "kind": "tool",
+      "category": "gateway",
+      "description": "LiteLLM 的 TypeSafe guardrail 用 Jev 判断已完成工具结果的相关性并清理可省略内容。",
+      "distribution": "external",
+      "repository": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "version": "5dc614df5a14be790afd011d8fa1b170bc071d05",
+      "revision": "5dc614df5a14be790afd011d8fa1b170bc071d05",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/BerriAI/litellm/blob/5dc614df5a14be790afd011d8fa1b170bc071d05/README.md",
+      "usageNote": "按 guardrail 配置显式启用并设置 TypeSafe 凭据；未验证压缩质量或代理结果。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": null,
+      "licenseStatus": "GitHub SPDX is NOASSERTION. The pinned root license includes custom, additional, or component-specific terms; retain those terms and inspect the linked source before use.",
+      "github": {
+        "repositoryId": 671269505,
+        "owner": "BerriAI",
+        "stars": 64274,
+        "createdAt": "2023-07-27T00:09:52Z",
+        "pushedAt": "2026-12-02T00:03:05Z",
+        "updatedAt": "2026-12-01T23:53:44Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/BerriAI/litellm/blob/5dc614df5a14be790afd011d8fa1b170bc071d05/litellm/proxy/guardrails/guardrail_hooks/typesafe/typesafe.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/BerriAI/litellm/blob/5dc614df5a14be790afd011d8fa1b170bc071d05/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "composio-typesafe-provider",
+      "kind": "tool",
+      "category": "agent-tools",
+      "description": "Composio 的 TypeSafe 提供商把工具选择与参数判断编译成 Jev 问题，返回调用、部分调用或弃答。",
+      "distribution": "external",
+      "repository": "ComposioHQ/composio",
+      "url": "https://github.com/ComposioHQ/composio",
+      "version": "981f45c59c95d46471ee5b50cd97f913950dac70",
+      "revision": "981f45c59c95d46471ee5b50cd97f913950dac70",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/ComposioHQ/composio/blob/981f45c59c95d46471ee5b50cd97f913950dac70/README.md",
+      "usageNote": "模型判断不等于执行授权；执行、确认和工具账户配置仍由原项目处理。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 762304524,
+        "owner": "ComposioHQ",
+        "stars": 31394,
+        "createdAt": "2024-02-23T13:58:27Z",
+        "pushedAt": "2026-12-02T00:02:10Z",
+        "updatedAt": "2026-12-01T23:51:10Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "next",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ComposioHQ/composio/blob/981f45c59c95d46471ee5b50cd97f913950dac70/python/providers/typesafe/composio_typesafe/provider.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ComposioHQ/composio/blob/981f45c59c95d46471ee5b50cd97f913950dac70/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "openviking-jev-reranker",
+      "kind": "tool",
+      "category": "search",
+      "description": "OpenViking 的 Jev 重排客户端用 Choice 或 Noul 对检索候选评分。",
+      "distribution": "external",
+      "repository": "volcengine/OpenViking",
+      "url": "https://github.com/volcengine/OpenViking",
+      "version": "351cfa8480a74b00d52dbf9323d96594a4012869",
+      "revision": "351cfa8480a74b00d52dbf9323d96594a4012869",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/volcengine/OpenViking/blob/351cfa8480a74b00d52dbf9323d96594a4012869/README.md",
+      "usageNote": "配置 TypeSafe 或明确支持的网关地址与模型；未验证检索质量。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "AGPL-3.0",
+      "licenseStatus": "GitHub SPDX: AGPL-3.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1128123594,
+        "owner": "volcengine",
+        "stars": 43103,
+        "createdAt": "2026-01-05T07:11:17Z",
+        "pushedAt": "2026-12-01T16:43:54Z",
+        "updatedAt": "2026-12-01T23:44:42Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "AGPL-3.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/volcengine/OpenViking/blob/351cfa8480a74b00d52dbf9323d96594a4012869/openviking/models/rerank/jev_rerank.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/volcengine/OpenViking/blob/351cfa8480a74b00d52dbf9323d96594a4012869/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "hindsight-decision-client",
+      "kind": "tool",
+      "category": "memory",
+      "description": "Hindsight 的决策客户端支持将内存操作中的类型化判断交给 Jev。",
+      "distribution": "external",
+      "repository": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "version": "a4299d0d7db09393484aa72cdb1bf0b4a8d5daa7",
+      "revision": "a4299d0d7db09393484aa72cdb1bf0b4a8d5daa7",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/hindsightai/hindsight/blob/a4299d0d7db09393484aa72cdb1bf0b4a8d5daa7/README.md",
+      "usageNote": "该客户端也支持其他提供商；需显式配置 TypeSafe 路径，不能将协议兼容都称为 Jev。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1086419061,
+        "owner": "hindsightai",
+        "stars": 64469,
+        "createdAt": "2025-10-30T11:49:48Z",
+        "pushedAt": "2026-12-01T23:01:33Z",
+        "updatedAt": "2026-12-01T23:41:09Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/hindsightai/hindsight/blob/a4299d0d7db09393484aa72cdb1bf0b4a8d5daa7/hindsight-api-slim/hindsight_api/engine/decision_model.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/hindsightai/hindsight/blob/a4299d0d7db09393484aa72cdb1bf0b4a8d5daa7/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ],
+      "repositoryAliases": [
+        "vectorize-io/hindsight"
+      ]
+    },
+    {
+      "id": "deep-searcher-jev-stopping",
+      "kind": "tool",
+      "category": "evaluation",
+      "description": "Deep Searcher 的独立评估脚本用 Jev 判断信息是否足够以结束检索。",
+      "distribution": "external",
+      "repository": "zilliztech/deep-searcher",
+      "url": "https://github.com/zilliztech/deep-searcher",
+      "version": "ddc36db317836bd42302b36f03166bec5324708d",
+      "revision": "ddc36db317836bd42302b36f03166bec5324708d",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/zilliztech/deep-searcher/blob/ddc36db317836bd42302b36f03166bec5324708d/README.md",
+      "usageNote": "范围是 evaluation/jev_stopping；不声称默认检索流程已采用，也未复跑历史对比。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 929200745,
+        "owner": "zilliztech",
+        "stars": 8410,
+        "createdAt": "2025-02-08T02:07:05Z",
+        "pushedAt": "2026-09-22T10:08:42Z",
+        "updatedAt": "2026-12-01T23:39:47Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "master",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/zilliztech/deep-searcher/blob/ddc36db317836bd42302b36f03166bec5324708d/evaluation/jev_stopping/run_full100.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zilliztech/deep-searcher/blob/ddc36db317836bd42302b36f03166bec5324708d/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "oh-my-pi-native-judgment",
+      "kind": "tool",
+      "category": "agent-tools",
+      "description": "oh-my-pi 的原生判断客户端支持 TypeSafe Jev 及其他决策提供商。",
+      "distribution": "external",
+      "repository": "can1357/oh-my-pi",
+      "url": "https://github.com/can1357/oh-my-pi",
+      "version": "8113bb7815e0196a30e170aa09e96325844c50c0",
+      "revision": "8113bb7815e0196a30e170aa09e96325844c50c0",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/can1357/oh-my-pi/blob/8113bb7815e0196a30e170aa09e96325844c50c0/README.md",
+      "usageNote": "选择 TypeSafe 或相应 Jev 网关模型并配置凭据；不同提供商的协议与鉴权分别处理。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1125856365,
+        "owner": "can1357",
+        "stars": 40316,
+        "createdAt": "2025-12-31T14:01:28Z",
+        "pushedAt": "2026-12-02T00:03:02Z",
+        "updatedAt": "2026-12-01T23:39:33Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/can1357/oh-my-pi/blob/8113bb7815e0196a30e170aa09e96325844c50c0/packages/ai/src/judgment/native.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/can1357/oh-my-pi/blob/8113bb7815e0196a30e170aa09e96325844c50c0/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "effect-typesafe-decisions",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Effect 的 TypeSafe 决策模型实现提交类型化问题并映射返回答案。",
+      "distribution": "external",
+      "repository": "Effect-TS/effect",
+      "url": "https://github.com/Effect-TS/effect",
+      "version": "124881f1801c570a47f761f0da358ac109691de9",
+      "revision": "124881f1801c570a47f761f0da358ac109691de9",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/Effect-TS/effect/blob/124881f1801c570a47f761f0da358ac109691de9/README.md",
+      "usageNote": "上游标为 unstable；使用对应 TypeSafe 客户端与模型层，接口稳定性未实测。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 221458136,
+        "owner": "Effect-TS",
+        "stars": 17801,
+        "createdAt": "2019-11-13T12:49:21Z",
+        "pushedAt": "2026-12-02T00:02:31Z",
+        "updatedAt": "2026-12-01T23:37:12Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/Effect-TS/effect/blob/124881f1801c570a47f761f0da358ac109691de9/packages/ai/typesafe/src/TypeSafeDecisionModel.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Effect-TS/effect/blob/124881f1801c570a47f761f0da358ac109691de9/packages/ai/typesafe/src/TypeSafeClient.ts#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Effect-TS/effect/blob/124881f1801c570a47f761f0da358ac109691de9/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "pydantic-ai-typesafe",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Pydantic AI 的 TypeSafe 模型适配器调用官方 SDK 获取类型化决策。",
+      "distribution": "external",
+      "repository": "pydantic/pydantic-ai",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "version": "ebd8c819db57975f5fb6f8d46ac214ff94300304",
+      "revision": "ebd8c819db57975f5fb6f8d46ac214ff94300304",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/pydantic/pydantic-ai/blob/ebd8c819db57975f5fb6f8d46ac214ff94300304/README.md",
+      "usageNote": "按模型和提供商配置凭据；本次只审阅适配器，不将其视为通用文本生成模型。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 818331198,
+        "owner": "pydantic",
+        "stars": 21487,
+        "createdAt": "2024-06-21T15:55:04Z",
+        "pushedAt": "2026-12-02T00:02:33Z",
+        "updatedAt": "2026-12-01T23:31:36Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/pydantic/pydantic-ai/blob/ebd8c819db57975f5fb6f8d46ac214ff94300304/pydantic_ai_slim/pydantic_ai/models/typesafe.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/pydantic/pydantic-ai/blob/ebd8c819db57975f5fb6f8d46ac214ff94300304/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "agent-desktop-jev",
+      "kind": "tool",
+      "category": "computer-use",
+      "description": "agent-desktop 仓库含 Jev 桌面操作策略和执行脚本。",
+      "distribution": "external",
+      "repository": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "version": "43d839c169979447d3f2773193fc99e41ee7fcde",
+      "revision": "43d839c169979447d3f2773193fc99e41ee7fcde",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/vercel-labs/agent-desktop/blob/43d839c169979447d3f2773193fc99e41ee7fcde/README.md",
+      "usageNote": "范围是 scripts/jev；实际桌面权限、目标选择和操作安全未实测。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1161958643,
+        "owner": "vercel-labs",
+        "stars": 27672,
+        "createdAt": "2026-02-19T18:00:49Z",
+        "pushedAt": "2026-12-01T22:32:00Z",
+        "updatedAt": "2026-12-01T23:30:45Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/vercel-labs/agent-desktop/blob/43d839c169979447d3f2773193fc99e41ee7fcde/scripts/jev/policy.mjs#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-desktop/blob/43d839c169979447d3f2773193fc99e41ee7fcde/scripts/jev/run.mjs#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/agent-desktop/blob/43d839c169979447d3f2773193fc99e41ee7fcde/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "claude-templates-jev-eval",
+      "kind": "tool",
+      "category": "evaluation",
+      "description": "Claude Code Templates 仓库含 Jev 模型档位分类的测量脚本。",
+      "distribution": "external",
+      "repository": "davila7/claude-code-templates",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "version": "95bddad8c25fd48d88797b6d14956fd42f2c3406",
+      "revision": "95bddad8c25fd48d88797b6d14956fd42f2c3406",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/README.md",
+      "usageNote": "本条目只覆盖独立 spike 评估脚本，不生成模板或 Skill 的安装命令，也不采用其时延结论。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1013480284,
+        "owner": "davila7",
+        "stars": 34649,
+        "createdAt": "2025-07-04T01:26:26Z",
+        "pushedAt": "2026-12-01T21:55:45Z",
+        "updatedAt": "2026-12-01T23:30:25Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/scripts/jev-spike.mjs#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "autogpt-typesafe-blocks",
+      "kind": "tool",
+      "category": "agent-automation",
+      "description": "AutoGPT Platform 的 TypeSafe blocks 通过 SDK 请求 Choice、Noul 和 Score 判断。",
+      "distribution": "external",
+      "repository": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "version": "0a0e0111fa9bca0bce3f932dfdde7c77338c96be",
+      "revision": "0a0e0111fa9bca0bce3f932dfdde7c77338c96be",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/Significant-Gravitas/AutoGPT/blob/0a0e0111fa9bca0bce3f932dfdde7c77338c96be/README.md",
+      "usageNote": "相关源码位于 autogpt_platform，根许可证声明此区域使用 Polyform Shield；不是整个仓库的 MIT 范围。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": null,
+      "licenseStatus": "GitHub SPDX is NOASSERTION. The pinned root license includes custom, additional, or component-specific terms; retain those terms and inspect the linked source before use.",
+      "github": {
+        "repositoryId": 614765452,
+        "owner": "Significant-Gravitas",
+        "stars": 188248,
+        "createdAt": "2023-03-16T09:21:07Z",
+        "pushedAt": "2026-12-02T00:02:44Z",
+        "updatedAt": "2026-12-01T23:24:32Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "master",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/0a0e0111fa9bca0bce3f932dfdde7c77338c96be/autogpt_platform/backend/backend/blocks/typesafe/_client.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/0a0e0111fa9bca0bce3f932dfdde7c77338c96be/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "langchain-typesafe-python",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "LangChain 的 Python TypeSafe 集成提供可调用的类型化分类接口。",
+      "distribution": "external",
+      "repository": "langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "version": "f52d748abe5d74780004cdbf5824a79be329e8c5",
+      "revision": "f52d748abe5d74780004cdbf5824a79be329e8c5",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/langchain-ai/langchain/blob/f52d748abe5d74780004cdbf5824a79be329e8c5/README.md",
+      "usageNote": "使用对应 partner 包与 TypeSafe 密钥；同步和异步接口均按上游文档配置。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 552661142,
+        "owner": "langchain-ai",
+        "stars": 150253,
+        "createdAt": "2022-10-17T02:58:36Z",
+        "pushedAt": "2026-12-01T21:09:35Z",
+        "updatedAt": "2026-12-01T23:14:26Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "master",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/langchain-ai/langchain/blob/f52d748abe5d74780004cdbf5824a79be329e8c5/libs/partners/typesafe/langchain_typesafe/classifier.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/langchain-ai/langchain/blob/f52d748abe5d74780004cdbf5824a79be329e8c5/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "vercel-ai-typesafe-decisions",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Vercel AI SDK 提供 TypeSafe 决策模型和 experimental_decide 示例。",
+      "distribution": "external",
+      "repository": "vercel/ai",
+      "url": "https://github.com/vercel/ai",
+      "version": "42a41f2a97b4154625742e612eba4ec9e5c65afb",
+      "revision": "42a41f2a97b4154625742e612eba4ec9e5c65afb",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/vercel/ai/blob/42a41f2a97b4154625742e612eba4ec9e5c65afb/README.md",
+      "usageNote": "这是实验性决策接口，凭据和模型配置依 TypeSafe provider；不等同于聊天 completion。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": null,
+      "licenseStatus": "GitHub SPDX is NOASSERTION. The pinned root license includes custom, additional, or component-specific terms; retain those terms and inspect the linked source before use.",
+      "github": {
+        "repositoryId": 644461337,
+        "owner": "vercel",
+        "stars": 28322,
+        "createdAt": "2023-05-23T15:04:08Z",
+        "pushedAt": "2026-12-01T22:47:06Z",
+        "updatedAt": "2026-12-01T23:05:03Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/vercel/ai/blob/42a41f2a97b4154625742e612eba4ec9e5c65afb/examples/ai-functions/src/decide/typesafe-ai/basic.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel/ai/blob/42a41f2a97b4154625742e612eba4ec9e5c65afb/packages/typesafe-ai/src/typesafe-ai-decision-model.ts#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel/ai/blob/42a41f2a97b4154625742e612eba4ec9e5c65afb/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "agentgateway-jev-guardrail",
+      "kind": "tool",
+      "category": "gateway",
+      "description": "agentgateway 示例通过虚拟模型在 Jev 与 OpenAI 之间执行内容审核判断。",
+      "distribution": "external",
+      "repository": "agentgateway/agentgateway",
+      "url": "https://github.com/agentgateway/agentgateway",
+      "version": "fe93af0217af79b124ba3f9fd0cd6c9defbd9f8b",
+      "revision": "fe93af0217af79b124ba3f9fd0cd6c9defbd9f8b",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/agentgateway/agentgateway/blob/fe93af0217af79b124ba3f9fd0cd6c9defbd9f8b/README.md",
+      "usageNote": "范围是 llm-guardrail-jev-openai 示例，需要同时核对网关路由与上游凭据；未验证拦截效果。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 950891299,
+        "owner": "agentgateway",
+        "stars": 6577,
+        "createdAt": "2025-03-18T20:55:22Z",
+        "pushedAt": "2026-12-01T23:41:17Z",
+        "updatedAt": "2026-12-01T23:00:38Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/agentgateway/agentgateway/blob/fe93af0217af79b124ba3f9fd0cd6c9defbd9f8b/examples/llm-guardrail-jev-openai/guardrail.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/agentgateway/agentgateway/blob/fe93af0217af79b124ba3f9fd0cd6c9defbd9f8b/examples/llm-guardrail-jev-openai/config.yaml#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/agentgateway/agentgateway/blob/fe93af0217af79b124ba3f9fd0cd6c9defbd9f8b/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "jcode-jev-decisions",
+      "kind": "tool",
+      "category": "agent-tools",
+      "description": "Jcode 的共享 Jev 客户端支持 TypeSafe 直连和网关决策请求。",
+      "distribution": "external",
+      "repository": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "version": "53ead67443f28ce9a97a83e2da0e642313a2afdd",
+      "revision": "53ead67443f28ce9a97a83e2da0e642313a2afdd",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/1jehuang/jcode/blob/53ead67443f28ce9a97a83e2da0e642313a2afdd/README.md",
+      "usageNote": "按所选提供商配置凭据及权限，单有密钥不代表网关功能已获授权。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1128204614,
+        "owner": "1jehuang",
+        "stars": 22212,
+        "createdAt": "2026-01-05T09:43:36Z",
+        "pushedAt": "2026-12-02T00:02:54Z",
+        "updatedAt": "2026-12-01T22:56:41Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "master",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/1jehuang/jcode/blob/53ead67443f28ce9a97a83e2da0e642313a2afdd/crates/jcode-base/src/jev.rs#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/1jehuang/jcode/blob/53ead67443f28ce9a97a83e2da0e642313a2afdd/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "lancedb-typesafe-reranker",
+      "kind": "tool",
+      "category": "search",
+      "description": "LanceDB 的 TypeSafe 重排器以 Jev 对查询和候选文档进行类型化评分。",
+      "distribution": "external",
+      "repository": "lancedb/lancedb",
+      "url": "https://github.com/lancedb/lancedb",
+      "version": "0abc7d48be451e2965d57efa92491645e91a4810",
+      "revision": "0abc7d48be451e2965d57efa92491645e91a4810",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/lancedb/lancedb/blob/0abc7d48be451e2965d57efa92491645e91a4810/README.md",
+      "usageNote": "需要对应 Python SDK 与 TypeSafe 凭据；批大小及并发参数按上游配置。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 607441698,
+        "owner": "lancedb",
+        "stars": 12019,
+        "createdAt": "2023-02-28T01:15:17Z",
+        "pushedAt": "2026-12-02T00:01:43Z",
+        "updatedAt": "2026-12-01T22:56:12Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/lancedb/lancedb/blob/0abc7d48be451e2965d57efa92491645e91a4810/python/python/lancedb/rerankers/typesafe.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/lancedb/lancedb/blob/0abc7d48be451e2965d57efa92491645e91a4810/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "worldmonitor-jev-classification",
+      "kind": "tool",
+      "category": "evaluation",
+      "description": "WorldMonitor 仓库含新闻标题威胁分类的 Jev 请求构造及转发模块。",
+      "distribution": "external",
+      "repository": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "version": "5577bb8c230077e56070a4b4605c6932de9acb48",
+      "revision": "5577bb8c230077e56070a4b4605c6932de9acb48",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/koala73/worldmonitor/blob/5577bb8c230077e56070a4b4605c6932de9acb48/README.md",
+      "usageNote": "仅登记已核验的分类模块，不声称默认新闻流程启用或威胁判断准确。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "AGPL-3.0",
+      "licenseStatus": "GitHub SPDX: AGPL-3.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1130564872,
+        "owner": "koala73",
+        "stars": 91393,
+        "createdAt": "2026-01-08T17:26:06Z",
+        "pushedAt": "2026-12-01T21:28:42Z",
+        "updatedAt": "2026-12-01T22:53:45Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "AGPL-3.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/koala73/worldmonitor/blob/5577bb8c230077e56070a4b4605c6932de9acb48/shared/jev-classify.js#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/koala73/worldmonitor/blob/5577bb8c230077e56070a4b4605c6932de9acb48/scripts/lib/jev-classify-relay.cjs#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/koala73/worldmonitor/blob/5577bb8c230077e56070a4b4605c6932de9acb48/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "memsearch-jev-reranker",
+      "kind": "tool",
+      "category": "search",
+      "description": "Memsearch 提供可选远程 Jev 重排器，对项目记忆候选评分。",
+      "distribution": "external",
+      "repository": "zilliztech/memsearch",
+      "url": "https://github.com/zilliztech/memsearch",
+      "version": "b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf",
+      "revision": "b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/zilliztech/memsearch/blob/b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf/README.md",
+      "usageNote": "启用会将查询和候选内容发送到所配置服务；本次未使用私人记忆或测试搜索质量。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1153190876,
+        "owner": "zilliztech",
+        "stars": 2975,
+        "createdAt": "2026-02-09T02:29:16Z",
+        "pushedAt": "2026-11-30T07:36:15Z",
+        "updatedAt": "2026-12-01T22:23:47Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/zilliztech/memsearch/blob/b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf/src/memsearch/jev_reranker.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zilliztech/memsearch/blob/b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "gptcache-jev-reuse",
+      "kind": "tool",
+      "category": "data",
+      "description": "GPTCache 的 Jev 评估器判断缓存答案是否适合复用。",
+      "distribution": "external",
+      "repository": "zilliztech/GPTCache",
+      "url": "https://github.com/zilliztech/GPTCache",
+      "version": "a74ac654473f7bf4109118e8576945161616e17a",
+      "revision": "a74ac654473f7bf4109118e8576945161616e17a",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/README.md",
+      "usageNote": "需要明确配置 TypeSafe 凭据与评估器；未验证缓存命中质量。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 618276831,
+        "owner": "zilliztech",
+        "stars": 8235,
+        "createdAt": "2023-03-24T05:51:16Z",
+        "pushedAt": "2026-09-22T08:26:00Z",
+        "updatedAt": "2026-12-01T22:20:58Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/gptcache/similarity_evaluation/jev.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zilliztech/GPTCache/blob/a74ac654473f7bf4109118e8576945161616e17a/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "ai-hedge-fund-jev",
+      "kind": "tool",
+      "category": "finance",
+      "description": "AI Hedge Fund 的 Jev 客户端把原生类型化答案适配为研究代理的结构化输出。",
+      "distribution": "external",
+      "repository": "virattt/ai-hedge-fund",
+      "url": "https://github.com/virattt/ai-hedge-fund",
+      "version": "5c553b5222044f6a5527bd377b4104c50ee0ad28",
+      "revision": "5c553b5222044f6a5527bd377b4104c50ee0ad28",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/virattt/ai-hedge-fund/blob/5c553b5222044f6a5527bd377b4104c50ee0ad28/README.md",
+      "usageNote": "仅登记代码关联；未运行投资判断、交易或收益测试，不代表可用于真实资金决策。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 896144595,
+        "owner": "virattt",
+        "stars": 64933,
+        "createdAt": "2024-11-29T16:30:01Z",
+        "pushedAt": "2026-11-09T19:10:00Z",
+        "updatedAt": "2026-12-01T22:11:42Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/5c553b5222044f6a5527bd377b4104c50ee0ad28/hedge_fund/llm/client.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/virattt/ai-hedge-fund/blob/5c553b5222044f6a5527bd377b4104c50ee0ad28/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "inbox-zero-decisions",
+      "kind": "tool",
+      "category": "assistant",
+      "description": "Inbox Zero 的决策模型配置支持 TypeSafe Jev 处理邮件相关判断。",
+      "distribution": "external",
+      "repository": "elie222/inbox-zero",
+      "url": "https://github.com/elie222/inbox-zero",
+      "version": "de20e0860b141c30bdf81717bceb5ba8d80bf37a",
+      "revision": "de20e0860b141c30bdf81717bceb5ba8d80bf37a",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/elie222/inbox-zero/blob/de20e0860b141c30bdf81717bceb5ba8d80bf37a/README.md",
+      "usageNote": "需要对应功能配置和 TypeSafe 凭据；未连接邮箱，根许可包含额外条款。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": null,
+      "licenseStatus": "GitHub SPDX is NOASSERTION. The pinned root license includes custom, additional, or component-specific terms; retain those terms and inspect the linked source before use.",
+      "github": {
+        "repositoryId": 665613753,
+        "owner": "elie222",
+        "stars": 13199,
+        "createdAt": "2023-07-12T15:34:57Z",
+        "pushedAt": "2026-12-01T22:03:54Z",
+        "updatedAt": "2026-12-01T21:55:38Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/elie222/inbox-zero/blob/de20e0860b141c30bdf81717bceb5ba8d80bf37a/apps/web/utils/decision-model/decision-model.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/elie222/inbox-zero/blob/de20e0860b141c30bdf81717bceb5ba8d80bf37a/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "fastmcp-jev-search",
+      "kind": "tool",
+      "category": "agent-tools",
+      "description": "FastMCP 的实验转换器用 Jev 对调用者可见的工具目录排序。",
+      "distribution": "external",
+      "repository": "PrefectHQ/fastmcp",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "version": "f85c06f2cfda6f37eca009d71d0dbecf394b7514",
+      "revision": "f85c06f2cfda6f37eca009d71d0dbecf394b7514",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/PrefectHQ/fastmcp/blob/f85c06f2cfda6f37eca009d71d0dbecf394b7514/README.md",
+      "usageNote": "上游说明需要 fastmcp[jev] 依赖与 TypeSafe 密钥；排序不授予额外工具权限。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 896296825,
+        "owner": "PrefectHQ",
+        "stars": 28840,
+        "createdAt": "2024-11-30T01:47:40Z",
+        "pushedAt": "2026-12-01T23:45:23Z",
+        "updatedAt": "2026-12-01T21:54:14Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/PrefectHQ/fastmcp/blob/f85c06f2cfda6f37eca009d71d0dbecf394b7514/fastmcp_slim/fastmcp/experimental/transforms/jev_search.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/PrefectHQ/fastmcp/blob/f85c06f2cfda6f37eca009d71d0dbecf394b7514/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "rig-typesafeai",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Rig 的 rig-typesafeai 模块为 TypeSafe 类型化评估构造请求并使用共享 HTTP 驱动。",
+      "distribution": "external",
+      "repository": "0xPlaygrounds/rig",
+      "url": "https://github.com/0xPlaygrounds/rig",
+      "version": "3371630279d7d50f3c2bab266cda7127e5712771",
+      "revision": "3371630279d7d50f3c2bab266cda7127e5712771",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/0xPlaygrounds/rig/blob/3371630279d7d50f3c2bab266cda7127e5712771/README.md",
+      "usageNote": "上游环境凭据入口为 JEV_TOKEN；按该 crate 文档集成。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 810861466,
+        "owner": "0xPlaygrounds",
+        "stars": 9343,
+        "createdAt": "2024-06-05T13:42:28Z",
+        "pushedAt": "2026-12-01T06:44:33Z",
+        "updatedAt": "2026-12-01T21:52:09Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/0xPlaygrounds/rig/blob/3371630279d7d50f3c2bab266cda7127e5712771/crates/rig-typesafeai/src/wire.rs#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/0xPlaygrounds/rig/blob/3371630279d7d50f3c2bab266cda7127e5712771/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "kody-jev-search",
+      "kind": "tool",
+      "category": "search",
+      "description": "Kody 的 MCP 搜索在特定条件下通过网关调用 Jev 重排候选。",
+      "distribution": "external",
+      "repository": "kody-hq/kody",
+      "url": "https://github.com/kody-hq/kody",
+      "version": "46a7a82ee2368a959936b48c2d21f555628283f6",
+      "revision": "46a7a82ee2368a959936b48c2d21f555628283f6",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/kody-hq/kody/blob/46a7a82ee2368a959936b48c2d21f555628283f6/README.md",
+      "usageNote": "源码限定到符合条件的付费方案及歧义候选池；不能假定所有搜索都会调用 Jev，项目使用自定义许可。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": null,
+      "licenseStatus": "GitHub SPDX is NOASSERTION. The pinned root license includes custom, additional, or component-specific terms; retain those terms and inspect the linked source before use.",
+      "github": {
+        "repositoryId": 1185768353,
+        "owner": "kody-hq",
+        "stars": 1018,
+        "createdAt": "2026-03-18T23:30:18Z",
+        "pushedAt": "2026-12-01T23:45:35Z",
+        "updatedAt": "2026-12-01T21:01:47Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/kody-hq/kody/blob/46a7a82ee2368a959936b48c2d21f555628283f6/packages/worker/src/mcp/tools/search-jev-rerank.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/kody-hq/kody/blob/46a7a82ee2368a959936b48c2d21f555628283f6/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "ax-typesafe-client",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Ax 提供 TypeSafe 类型化请求客户端与模型查询接口。",
+      "distribution": "external",
+      "repository": "ax-llm/ax",
+      "url": "https://github.com/ax-llm/ax",
+      "version": "7dd8f347179911b80e564603443846fd2979ca17",
+      "revision": "7dd8f347179911b80e564603443846fd2979ca17",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/ax-llm/ax/blob/7dd8f347179911b80e564603443846fd2979ca17/README.md",
+      "usageNote": "按 Ax 的 TypeSafe 服务参数配置密钥、端点和模型。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 605728251,
+        "owner": "ax-llm",
+        "stars": 3000,
+        "createdAt": "2023-02-23T19:21:40Z",
+        "pushedAt": "2026-12-02T00:02:54Z",
+        "updatedAt": "2026-12-01T20:58:01Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ax-llm/ax/blob/7dd8f347179911b80e564603443846fd2979ca17/src/ax/ai/typesafe/client.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ax-llm/ax/blob/7dd8f347179911b80e564603443846fd2979ca17/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "bifrost-typesafe",
+      "kind": "tool",
+      "category": "gateway",
+      "description": "Bifrost 的 TypeSafe provider 暴露独立 decision 操作并调用 System One。",
+      "distribution": "external",
+      "repository": "maximhq/bifrost",
+      "url": "https://github.com/maximhq/bifrost",
+      "version": "dbea386548ba84387e44bf74b065cd0a2a484398",
+      "revision": "dbea386548ba84387e44bf74b065cd0a2a484398",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/maximhq/bifrost/blob/dbea386548ba84387e44bf74b065cd0a2a484398/README.md",
+      "usageNote": "不是通用聊天操作；需要网关提供商配置和对应密钥。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 951115072,
+        "owner": "maximhq",
+        "stars": 10146,
+        "createdAt": "2025-03-19T07:21:26Z",
+        "pushedAt": "2026-12-01T23:16:09Z",
+        "updatedAt": "2026-12-01T20:52:35Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "dev",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/maximhq/bifrost/blob/dbea386548ba84387e44bf74b065cd0a2a484398/core/providers/typesafe/typesafe.go#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/maximhq/bifrost/blob/dbea386548ba84387e44bf74b065cd0a2a484398/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "celesto-jev-pr-review",
+      "kind": "tool",
+      "category": "evaluation",
+      "description": "Celesto 的独立 PR 审查示例通过 Jev 执行结构化评估。",
+      "distribution": "external",
+      "repository": "CelestoAI/celesto",
+      "url": "https://github.com/CelestoAI/celesto",
+      "version": "7788c66ddf557a999c5f95c80c60123af44b28ba",
+      "revision": "7788c66ddf557a999c5f95c80c60123af44b28ba",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/CelestoAI/celesto/blob/7788c66ddf557a999c5f95c80c60123af44b28ba/README.md",
+      "usageNote": "范围是 examples/pr-review-jev；未复跑质量、时延或成本对比。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1158200188,
+        "owner": "CelestoAI",
+        "stars": 2220,
+        "createdAt": "2026-02-15T00:31:08Z",
+        "pushedAt": "2026-11-30T19:33:58Z",
+        "updatedAt": "2026-12-01T20:32:37Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/CelestoAI/celesto/blob/7788c66ddf557a999c5f95c80c60123af44b28ba/examples/pr-review-jev/models.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/CelestoAI/celesto/blob/7788c66ddf557a999c5f95c80c60123af44b28ba/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "kiln-jev-client",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Kiln 的 Python 库包含 TypeSafe System One HTTP 客户端及错误映射。",
+      "distribution": "external",
+      "repository": "Kiln-AI/Kiln",
+      "url": "https://github.com/Kiln-AI/Kiln",
+      "version": "d33307b7b89f2b0790fbf6c63c6f94244208d4a8",
+      "revision": "d33307b7b89f2b0790fbf6c63c6f94244208d4a8",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/Kiln-AI/Kiln/blob/d33307b7b89f2b0790fbf6c63c6f94244208d4a8/README.md",
+      "usageNote": "仅登记库级适配器；仓库包含多种组件许可，桌面应用许可另行规定。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": null,
+      "licenseStatus": "GitHub SPDX is NOASSERTION. The pinned root license includes custom, additional, or component-specific terms; retain those terms and inspect the linked source before use.",
+      "github": {
+        "repositoryId": 832879402,
+        "owner": "Kiln-AI",
+        "stars": 5314,
+        "createdAt": "2024-07-23T23:10:13Z",
+        "pushedAt": "2026-12-01T23:50:10Z",
+        "updatedAt": "2026-12-01T20:26:17Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/Kiln-AI/Kiln/blob/d33307b7b89f2b0790fbf6c63c6f94244208d4a8/libs/core/kiln_ai/adapters/jev/jev_client.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Kiln-AI/Kiln/blob/d33307b7b89f2b0790fbf6c63c6f94244208d4a8/LICENSE.txt#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "atomic-decision-providers",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Atomic AI 包包含 TypeSafe 原生决策适配器及多个 Jev 网关模型配置。",
+      "distribution": "external",
+      "repository": "bastani-inc/atomic",
+      "url": "https://github.com/bastani-inc/atomic",
+      "version": "87bed1e6ebdac49a59110bc6af5ab5d9a558d556",
+      "revision": "87bed1e6ebdac49a59110bc6af5ab5d9a558d556",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/bastani-inc/atomic/blob/87bed1e6ebdac49a59110bc6af5ab5d9a558d556/README.md",
+      "usageNote": "只有选择 Jev 路径时才使用 Jev；模型目录中其他决策服务分别配置。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": null,
+      "licenseStatus": "GitHub SPDX is NOASSERTION. The pinned root license includes custom, additional, or component-specific terms; retain those terms and inspect the linked source before use.",
+      "github": {
+        "repositoryId": 1081638046,
+        "owner": "bastani-inc",
+        "stars": 887,
+        "createdAt": "2025-10-23T04:24:21Z",
+        "pushedAt": "2026-12-01T22:39:13Z",
+        "updatedAt": "2026-12-01T20:25:22Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/bastani-inc/atomic/blob/87bed1e6ebdac49a59110bc6af5ab5d9a558d556/packages/ai/src/decision-models.generated.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bastani-inc/atomic/blob/87bed1e6ebdac49a59110bc6af5ab5d9a558d556/packages/ai/src/api/typesafe-system-one.ts#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bastani-inc/atomic/blob/87bed1e6ebdac49a59110bc6af5ab5d9a558d556/packages/ai/src/providers/typesafe.ts#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bastani-inc/atomic/blob/87bed1e6ebdac49a59110bc6af5ab5d9a558d556/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "openwhisper-typesafe-eval",
+      "kind": "tool",
+      "category": "evaluation",
+      "description": "OpenWhisper 仓库提供可选的 TypeSafe 实时探测与评估脚本。",
+      "distribution": "external",
+      "repository": "Knuckles92/OpenWhisper",
+      "url": "https://github.com/Knuckles92/OpenWhisper",
+      "version": "4b860ce54f5f5808363066a46309e9aa5d9c2d69",
+      "revision": "4b860ce54f5f5808363066a46309e9aa5d9c2d69",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/Knuckles92/OpenWhisper/blob/4b860ce54f5f5808363066a46309e9aa5d9c2d69/README.md",
+      "usageNote": "范围是 benchmarks/typesafe_experiments.py；未执行语音、延迟或准确率测试。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 893798119,
+        "owner": "Knuckles92",
+        "stars": 309,
+        "createdAt": "2024-11-25T08:26:12Z",
+        "pushedAt": "2026-12-01T10:43:20Z",
+        "updatedAt": "2026-12-01T18:52:21Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/Knuckles92/OpenWhisper/blob/4b860ce54f5f5808363066a46309e9aa5d9c2d69/benchmarks/typesafe_experiments.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Knuckles92/OpenWhisper/blob/4b860ce54f5f5808363066a46309e9aa5d9c2d69/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "latitude-jev-shadow",
+      "kind": "tool",
+      "category": "evaluation",
+      "description": "Latitude 的 Jev 影子决策 provider 支持单项及批量结构化判断。",
+      "distribution": "external",
+      "repository": "latitude-dev/latitude-llm",
+      "url": "https://github.com/latitude-dev/latitude-llm",
+      "version": "1945fc14281651aef10f10b991bc84f2a3fbfc91",
+      "revision": "1945fc14281651aef10f10b991bc84f2a3fbfc91",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/latitude-dev/latitude-llm/blob/1945fc14281651aef10f10b991bc84f2a3fbfc91/README.md",
+      "usageNote": "仅登记对应影子评估实现，不据此宣称正式业务路径或风险控制已验证。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 821360765,
+        "owner": "latitude-dev",
+        "stars": 4763,
+        "createdAt": "2024-06-28T11:16:02Z",
+        "pushedAt": "2026-12-01T09:21:57Z",
+        "updatedAt": "2026-12-01T18:51:44Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "development",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/latitude-dev/latitude-llm/blob/1945fc14281651aef10f10b991bc84f2a3fbfc91/packages/platform/ai-jev/src/jev-shadow-decision-provider.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/latitude-dev/latitude-llm/blob/1945fc14281651aef10f10b991bc84f2a3fbfc91/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "smithers-jev-evaluator",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Smithers 的评估器通过 Vercel AI Gateway 请求 Jev 类型化判断。",
+      "distribution": "external",
+      "repository": "smithersai/smithers",
+      "url": "https://github.com/smithersai/smithers",
+      "version": "f505a2a75688db2d470ae2af062c769b39dd7e33",
+      "revision": "f505a2a75688db2d470ae2af062c769b39dd7e33",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/smithersai/smithers/blob/f505a2a75688db2d470ae2af062c769b39dd7e33/README.md",
+      "usageNote": "需选择实际 Jev 层并配置网关凭据；脚本化测试层不等于在线 Jev。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1128579105,
+        "owner": "smithersai",
+        "stars": 453,
+        "createdAt": "2026-01-05T21:13:36Z",
+        "pushedAt": "2026-12-01T18:32:09Z",
+        "updatedAt": "2026-12-01T15:44:25Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/smithersai/smithers/blob/f505a2a75688db2d470ae2af062c769b39dd7e33/packages/smithers/agent/model/src/Evaluator.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/smithersai/smithers/blob/f505a2a75688db2d470ae2af062c769b39dd7e33/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "pi-fabric-jev",
+      "kind": "tool",
+      "category": "agent-tools",
+      "description": "Pi Fabric 提供 Jev 请求客户端及 TypeSafe、OpenRouter、Vercel 等路由配置。",
+      "distribution": "external",
+      "repository": "fabric-runtime/pi-fabric",
+      "url": "https://github.com/fabric-runtime/pi-fabric",
+      "version": "87879b67bf606882e9972d595285fd98c3cccbbe",
+      "revision": "87879b67bf606882e9972d595285fd98c3cccbbe",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/fabric-runtime/pi-fabric/blob/87879b67bf606882e9972d595285fd98c3cccbbe/README.md",
+      "usageNote": "按明确选定的 Jev 路由配置凭据；同模块中的其他模型服务不能混称 Jev。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1299391180,
+        "owner": "fabric-runtime",
+        "stars": 351,
+        "createdAt": "2026-07-13T14:35:18Z",
+        "pushedAt": "2026-12-01T21:49:41Z",
+        "updatedAt": "2026-12-01T15:42:26Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/fabric-runtime/pi-fabric/blob/87879b67bf606882e9972d595285fd98c3cccbbe/src/jev/routes.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/fabric-runtime/pi-fabric/blob/87879b67bf606882e9972d595285fd98c3cccbbe/src/jev/client.ts#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/fabric-runtime/pi-fabric/blob/87879b67bf606882e9972d595285fd98c3cccbbe/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "ai-cookbook-jev",
+      "kind": "tool",
+      "category": "education",
+      "description": "AI Cookbook 的 Jev 教程代码演示 Choice、Score 和 Noul 请求。",
+      "distribution": "external",
+      "repository": "daveebbelaar/ai-cookbook",
+      "url": "https://github.com/daveebbelaar/ai-cookbook",
+      "version": "84748d7a076c2ef3ab751435e80bf419b1c9ca61",
+      "revision": "84748d7a076c2ef3ab751435e80bf419b1c9ca61",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/daveebbelaar/ai-cookbook/blob/84748d7a076c2ef3ab751435e80bf419b1c9ca61/README.md",
+      "usageNote": "范围是 models/jev 的可运行教学示例；需 Python SDK 与服务凭据，未执行示例。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 924738875,
+        "owner": "daveebbelaar",
+        "stars": 4734,
+        "createdAt": "2025-01-30T15:14:29Z",
+        "pushedAt": "2026-09-21T15:45:18Z",
+        "updatedAt": "2026-12-01T15:32:16Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/daveebbelaar/ai-cookbook/blob/84748d7a076c2ef3ab751435e80bf419b1c9ca61/models/jev/06-criteria.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/daveebbelaar/ai-cookbook/blob/84748d7a076c2ef3ab751435e80bf419b1c9ca61/LICENCE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "openharness-jev-router",
+      "kind": "tool",
+      "category": "routing",
+      "description": "OpenHarness 的 Jev 路由客户端通过 OpenRouter 为任务选择会话、项目或代理。",
+      "distribution": "external",
+      "repository": "autonomous-ai/openharness",
+      "url": "https://github.com/autonomous-ai/openharness",
+      "version": "bd659ca5710f4cb58be30c46607afa9ac5b26ad8",
+      "revision": "bd659ca5710f4cb58be30c46607afa9ac5b26ad8",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/autonomous-ai/openharness/blob/bd659ca5710f4cb58be30c46607afa9ac5b26ad8/README.md",
+      "usageNote": "按上游自有密钥或托管后端配置；未核验托管服务可用性或费用承诺。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1322671404,
+        "owner": "autonomous-ai",
+        "stars": 1558,
+        "createdAt": "2026-08-04T07:53:15Z",
+        "pushedAt": "2026-12-01T13:53:18Z",
+        "updatedAt": "2026-12-01T14:05:29Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/autonomous-ai/openharness/blob/bd659ca5710f4cb58be30c46607afa9ac5b26ad8/cli/src/lib/jev/jevClient.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/autonomous-ai/openharness/blob/bd659ca5710f4cb58be30c46607afa9ac5b26ad8/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "vellum-assistant-jev",
+      "kind": "tool",
+      "category": "assistant",
+      "description": "Vellum Assistant 的 TypeSafe provider 包含 Jev 认证校验与 System One 请求实现。",
+      "distribution": "external",
+      "repository": "vellum-ai/vellum-assistant",
+      "url": "https://github.com/vellum-ai/vellum-assistant",
+      "version": "7897b683f72b7463457dee563e7eafb6d06b9af9",
+      "revision": "7897b683f72b7463457dee563e7eafb6d06b9af9",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/vellum-ai/vellum-assistant/blob/7897b683f72b7463457dee563e7eafb6d06b9af9/README.md",
+      "usageNote": "需要提供商配置与对应密钥；本次未运行完整助手。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1152424073,
+        "owner": "vellum-ai",
+        "stars": 1517,
+        "createdAt": "2026-02-07T21:19:17Z",
+        "pushedAt": "2026-12-01T05:51:24Z",
+        "updatedAt": "2026-12-01T13:05:25Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/vellum-ai/vellum-assistant/blob/7897b683f72b7463457dee563e7eafb6d06b9af9/assistant/src/providers/jev/client.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vellum-ai/vellum-assistant/blob/7897b683f72b7463457dee563e7eafb6d06b9af9/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "deepchat-jev-provider",
+      "kind": "tool",
+      "category": "agent-tools",
+      "description": "DeepChat 提供 Jev 协议定义和实际 TypeSafe provider 请求路径。",
+      "distribution": "external",
+      "repository": "ThinkInAIXYZ/deepchat",
+      "url": "https://github.com/ThinkInAIXYZ/deepchat",
+      "version": "6f792f4d3f922ba2b35ee03f5d2565f0fd52fb16",
+      "revision": "6f792f4d3f922ba2b35ee03f5d2565f0fd52fb16",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/ThinkInAIXYZ/deepchat/blob/6f792f4d3f922ba2b35ee03f5d2565f0fd52fb16/README.md",
+      "usageNote": "须选择支持的 Jev 模型及端点；权限判断、桌面运行和外部操作尚未实测。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 932490533,
+        "owner": "ThinkInAIXYZ",
+        "stars": 6419,
+        "createdAt": "2025-02-14T01:56:51Z",
+        "pushedAt": "2026-11-30T16:48:37Z",
+        "updatedAt": "2026-12-01T08:19:22Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "dev",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ThinkInAIXYZ/deepchat/blob/6f792f4d3f922ba2b35ee03f5d2565f0fd52fb16/src/shared/jevProtocol.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ThinkInAIXYZ/deepchat/blob/6f792f4d3f922ba2b35ee03f5d2565f0fd52fb16/src/main/provider/providers/jevProvider.ts#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ThinkInAIXYZ/deepchat/blob/6f792f4d3f922ba2b35ee03f5d2565f0fd52fb16/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "typesafe-computer-use",
+      "kind": "tool",
+      "category": "computer-use",
+      "description": "TypeSafe Computer Use 使用 Jev 从屏幕候选中选择操作，并检查填入的值。",
+      "distribution": "external",
+      "repository": "awlevin/typesafe-computer-use",
+      "url": "https://github.com/awlevin/typesafe-computer-use",
+      "version": "44ca11f0935b021b73020825da054b5c92cc1288",
+      "revision": "44ca11f0935b021b73020825da054b5c92cc1288",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/awlevin/typesafe-computer-use/blob/44ca11f0935b021b73020825da054b5c92cc1288/README.md",
+      "usageNote": "需要原项目浏览器或系统集成与 TypeSafe SDK；本次未控制电脑或访问账户。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1373440611,
+        "owner": "awlevin",
+        "stars": 1316,
+        "createdAt": "2026-09-16T17:48:45Z",
+        "pushedAt": "2026-09-29T23:33:46Z",
+        "updatedAt": "2026-12-01T07:27:47Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/awlevin/typesafe-computer-use/blob/44ca11f0935b021b73020825da054b5c92cc1288/typesafe_computer_use/decide.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/awlevin/typesafe-computer-use/blob/44ca11f0935b021b73020825da054b5c92cc1288/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "langchain-typesafe-js",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "LangChain JavaScript 的 TypeSafeClassifier 实现类型化决策调用。",
+      "distribution": "external",
+      "repository": "langchain-ai/langchainjs",
+      "url": "https://github.com/langchain-ai/langchainjs",
+      "version": "d3ab8fcc4e430c463e8d681e85280de7855ea1fe",
+      "revision": "d3ab8fcc4e430c463e8d681e85280de7855ea1fe",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/langchain-ai/langchainjs/blob/d3ab8fcc4e430c463e8d681e85280de7855ea1fe/README.md",
+      "usageNote": "使用对应 TypeSafe 包及服务端密钥；不要把密钥直接放入浏览器。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 598342280,
+        "owner": "langchain-ai",
+        "stars": 18380,
+        "createdAt": "2023-02-06T22:50:27Z",
+        "pushedAt": "2026-12-01T22:27:02Z",
+        "updatedAt": "2026-12-01T07:02:06Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/langchain-ai/langchainjs/blob/d3ab8fcc4e430c463e8d681e85280de7855ea1fe/libs/providers/langchain-typesafe/src/classifier.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/langchain-ai/langchainjs/blob/d3ab8fcc4e430c463e8d681e85280de7855ea1fe/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "tiptour-jev-client",
+      "kind": "tool",
+      "category": "computer-use",
+      "description": "TipTour macOS 含用于指针交互判断的 Jev 客户端。",
+      "distribution": "external",
+      "repository": "milind-soni/tiptour-macos",
+      "url": "https://github.com/milind-soni/tiptour-macos",
+      "version": "c1d2731766ba21160b9b9f7d5178c3ad3bb5e055",
+      "revision": "c1d2731766ba21160b9b9f7d5178c3ad3bb5e055",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/milind-soni/tiptour-macos/blob/c1d2731766ba21160b9b9f7d5178c3ad3bb5e055/README.md",
+      "usageNote": "需按原 macOS 项目构建并配置服务凭据与权限；没有验证指针操作效果。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": null,
+      "licenseStatus": "GitHub SPDX is NOASSERTION. The pinned root license includes custom, additional, or component-specific terms; retain those terms and inspect the linked source before use.",
+      "github": {
+        "repositoryId": 1204984760,
+        "owner": "milind-soni",
+        "stars": 710,
+        "createdAt": "2026-04-08T14:20:29Z",
+        "pushedAt": "2026-10-15T21:18:36Z",
+        "updatedAt": "2026-12-01T06:03:38Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/milind-soni/tiptour-macos/blob/c1d2731766ba21160b9b9f7d5178c3ad3bb5e055/TipTour/Jev/JevClient.swift#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/milind-soni/tiptour-macos/blob/c1d2731766ba21160b9b9f7d5178c3ad3bb5e055/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "vector-graph-rag-jev",
+      "kind": "tool",
+      "category": "search",
+      "description": "Vector Graph RAG 用 Jev 对关系和段落候选进行两阶段评分。",
+      "distribution": "external",
+      "repository": "zilliztech/vector-graph-rag",
+      "url": "https://github.com/zilliztech/vector-graph-rag",
+      "version": "1c034849fb36a104dadb1ddf967abcfe5bbd99b7",
+      "revision": "1c034849fb36a104dadb1ddf967abcfe5bbd99b7",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/zilliztech/vector-graph-rag/blob/1c034849fb36a104dadb1ddf967abcfe5bbd99b7/README.md",
+      "usageNote": "需要项目运行环境和 TypeSafe 或相应网关配置；未验证检索收益。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1150388285,
+        "owner": "zilliztech",
+        "stars": 341,
+        "createdAt": "2026-02-05T08:10:39Z",
+        "pushedAt": "2026-11-12T08:30:34Z",
+        "updatedAt": "2026-12-01T03:27:20Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/zilliztech/vector-graph-rag/blob/1c034849fb36a104dadb1ddf967abcfe5bbd99b7/src/vector_graph_rag/llm/jev.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zilliztech/vector-graph-rag/blob/1c034849fb36a104dadb1ddf967abcfe5bbd99b7/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "third-hand-jev",
+      "kind": "tool",
+      "category": "computer-use",
+      "description": "Third Hand 用 Jev 将规划器给出的目标映射到屏幕元素。",
+      "distribution": "external",
+      "repository": "shhivv/third-hand",
+      "url": "https://github.com/shhivv/third-hand",
+      "version": "67608403e1d8b96c5799a0802605717a2cc2d6c1",
+      "revision": "67608403e1d8b96c5799a0802605717a2cc2d6c1",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/shhivv/third-hand/blob/67608403e1d8b96c5799a0802605717a2cc2d6c1/README.md",
+      "usageNote": "规划器决定操作类型；本次未运行 macOS 权限、屏幕读取或动作执行。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1377189665,
+        "owner": "shhivv",
+        "stars": 407,
+        "createdAt": "2026-09-19T13:29:41Z",
+        "pushedAt": "2026-10-24T12:44:26Z",
+        "updatedAt": "2026-12-01T02:49:07Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "master",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/shhivv/third-hand/blob/67608403e1d8b96c5799a0802605717a2cc2d6c1/Sources/ThirdHand/JevClient.swift#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/shhivv/third-hand/blob/67608403e1d8b96c5799a0802605717a2cc2d6c1/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "aiavatarkit-jev-turn",
+      "kind": "tool",
+      "category": "voice",
+      "description": "AIAvatarKit 的 Jev 话轮结束门控判断是否应继续等待用户讲话。",
+      "distribution": "external",
+      "repository": "uezo/aiavatarkit",
+      "url": "https://github.com/uezo/aiavatarkit",
+      "version": "b1f0a55a42490db9fa5dbbec5faa838b7d60b3d9",
+      "revision": "b1f0a55a42490db9fa5dbbec5faa838b7d60b3d9",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/uezo/aiavatarkit/blob/b1f0a55a42490db9fa5dbbec5faa838b7d60b3d9/README.md",
+      "usageNote": "需要语音栈和 TypeSafe 凭据；未录音或验证打断、误截断与时延。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 646174248,
+        "owner": "uezo",
+        "stars": 709,
+        "createdAt": "2023-05-27T14:22:56Z",
+        "pushedAt": "2026-12-01T12:20:08Z",
+        "updatedAt": "2026-11-30T18:47:07Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/uezo/aiavatarkit/blob/b1f0a55a42490db9fa5dbbec5faa838b7d60b3d9/aiavatar/sts/vad/turn_end_gates/jev.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/uezo/aiavatarkit/blob/b1f0a55a42490db9fa5dbbec5faa838b7d60b3d9/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "ruby-llm-typesafe",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "RubyLLM 的 TypeSafe provider 通过 System One 协议连接 Jev 判断模型。",
+      "distribution": "external",
+      "repository": "crmne/ruby_llm",
+      "url": "https://github.com/crmne/ruby_llm",
+      "version": "5857e61eb332bcb5fd2a2ca0360a0beb27eb2b22",
+      "revision": "5857e61eb332bcb5fd2a2ca0360a0beb27eb2b22",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/crmne/ruby_llm/blob/5857e61eb332bcb5fd2a2ca0360a0beb27eb2b22/README.md",
+      "usageNote": "通过 RubyLLM 配置 typesafe_api_key 与相应模型，接口用法见固定源码。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 924568745,
+        "owner": "crmne",
+        "stars": 4526,
+        "createdAt": "2025-01-30T08:58:19Z",
+        "pushedAt": "2026-12-01T15:45:34Z",
+        "updatedAt": "2026-11-30T14:48:39Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/crmne/ruby_llm/blob/5857e61eb332bcb5fd2a2ca0360a0beb27eb2b22/lib/ruby_llm/providers/typesafe.rb#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/crmne/ruby_llm/blob/5857e61eb332bcb5fd2a2ca0360a0beb27eb2b22/lib/ruby_llm/protocols/system_one.rb#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/crmne/ruby_llm/blob/5857e61eb332bcb5fd2a2ca0360a0beb27eb2b22/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "http4k-typesafe",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "http4k Connect 包含 TypeSafe System One 请求动作和 HTTP 客户端。",
+      "distribution": "external",
+      "repository": "http4k/http4k",
+      "url": "https://github.com/http4k/http4k",
+      "version": "bdd7764c1e8ac5022bfc57b40e7d39759d81b2d3",
+      "revision": "bdd7764c1e8ac5022bfc57b40e7d39759d81b2d3",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/http4k/http4k/blob/bdd7764c1e8ac5022bfc57b40e7d39759d81b2d3/README.md",
+      "usageNote": "需 Kotlin/JVM 及对应 Connect 模块；许可证以固定版本原文为准。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": null,
+      "licenseStatus": "GitHub SPDX is NOASSERTION. The pinned root license includes custom, additional, or component-specific terms; retain those terms and inspect the linked source before use.",
+      "github": {
+        "repositoryId": 86003479,
+        "owner": "http4k",
+        "stars": 2794,
+        "createdAt": "2017-03-23T22:28:13Z",
+        "pushedAt": "2026-12-01T12:37:40Z",
+        "updatedAt": "2026-11-30T12:29:28Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "master",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/http4k/http4k/blob/bdd7764c1e8ac5022bfc57b40e7d39759d81b2d3/connect/ai/typesafe/client/src/main/kotlin/org/http4k/connect/typesafe/action/SystemOne.kt#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/http4k/http4k/blob/bdd7764c1e8ac5022bfc57b40e7d39759d81b2d3/connect/ai/typesafe/client/src/main/kotlin/org/http4k/connect/typesafe/HttpTypeSafe.kt#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/http4k/http4k/blob/bdd7764c1e8ac5022bfc57b40e7d39759d81b2d3/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "distill-jev-client",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Distill 工作区的 Rust Jev 客户端支持类型化请求、响应校验及调用方期限控制。",
+      "distribution": "external",
+      "repository": "samuelfaj/distill",
+      "url": "https://github.com/samuelfaj/distill",
+      "version": "13d6040d514625ff2a42829279c5049a8b551661",
+      "revision": "13d6040d514625ff2a42829279c5049a8b551661",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/samuelfaj/distill/blob/13d6040d514625ff2a42829279c5049a8b551661/README.md",
+      "usageNote": "按所选模型服务配置端点与凭据；本次未构建或测量时延。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1174519898,
+        "owner": "samuelfaj",
+        "stars": 783,
+        "createdAt": "2026-03-06T14:37:09Z",
+        "pushedAt": "2026-11-30T17:59:53Z",
+        "updatedAt": "2026-11-30T08:41:08Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/samuelfaj/distill/blob/13d6040d514625ff2a42829279c5049a8b551661/crates/codegen/distill-workspace/src/jev/client.rs#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/samuelfaj/distill/blob/13d6040d514625ff2a42829279c5049a8b551661/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "arc-cua-typesafe",
+      "kind": "tool",
+      "category": "computer-use",
+      "description": "ARC CUA 的 TypeSafe 策略把屏幕状态和候选动作交给 Jev。",
+      "distribution": "external",
+      "repository": "shhivv/arc-cua",
+      "url": "https://github.com/shhivv/arc-cua",
+      "version": "6b353039111c08c2c64c5229083606941e364eaf",
+      "revision": "6b353039111c08c2c64c5229083606941e364eaf",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/shhivv/arc-cua/blob/6b353039111c08c2c64c5229083606941e364eaf/README.md",
+      "usageNote": "需要原项目环境、系统权限及 TypeSafe 凭据；候选动作安全和执行效果未测试。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1378110842,
+        "owner": "shhivv",
+        "stars": 329,
+        "createdAt": "2026-09-20T08:27:09Z",
+        "pushedAt": "2026-10-08T05:36:05Z",
+        "updatedAt": "2026-11-30T06:18:14Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "master",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/shhivv/arc-cua/blob/6b353039111c08c2c64c5229083606941e364eaf/src/arc_cua/policies/typesafe.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/shhivv/arc-cua/blob/6b353039111c08c2c64c5229083606941e364eaf/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "realpython-jev-examples",
+      "kind": "tool",
+      "category": "education",
+      "description": "Real Python 材料仓库包含通过 SDK 请求 Jev Noul 判断的交互示例。",
+      "distribution": "external",
+      "repository": "realpython/materials",
+      "url": "https://github.com/realpython/materials",
+      "version": "9e91e88cfc4b5076538bcb9d9e8b62987b32c876",
+      "revision": "9e91e88cfc4b5076538bcb9d9e8b62987b32c876",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/realpython/materials/blob/9e91e88cfc4b5076538bcb9d9e8b62987b32c876/README.md",
+      "usageNote": "已读示例使用 OpenRouter 凭据和网关；示例可用性、费用及完整教程未实测。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 132374697,
+        "owner": "realpython",
+        "stars": 5231,
+        "createdAt": "2018-05-06T20:46:18Z",
+        "pushedAt": "2026-12-01T23:46:57Z",
+        "updatedAt": "2026-11-29T20:34:52Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "master",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/realpython/materials/blob/9e91e88cfc4b5076538bcb9d9e8b62987b32c876/hello-jev/jev_noul.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/realpython/materials/blob/9e91e88cfc4b5076538bcb9d9e8b62987b32c876/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "yielded-jev-auto-model",
+      "kind": "tool",
+      "category": "routing",
+      "description": "Yielded Agent 的旅行规划示例通过 TypeSafe 决策模型选择代理模型配置。",
+      "distribution": "external",
+      "repository": "yielded-dev/agent",
+      "url": "https://github.com/yielded-dev/agent",
+      "version": "88ef2a1a1c92e0aaae5c312d78a131462837151c",
+      "revision": "88ef2a1a1c92e0aaae5c312d78a131462837151c",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/yielded-dev/agent/blob/88ef2a1a1c92e0aaae5c312d78a131462837151c/README.md",
+      "usageNote": "仅覆盖文档中的 auto-model 示例；需 Effect TypeSafe 层及相应服务配置。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1316603236,
+        "owner": "yielded-dev",
+        "stars": 181,
+        "createdAt": "2026-07-29T22:08:15Z",
+        "pushedAt": "2026-11-30T17:52:41Z",
+        "updatedAt": "2026-11-29T15:54:52Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/yielded-dev/agent/blob/88ef2a1a1c92e0aaae5c312d78a131462837151c/docs/snippets/travel-planner/auto-model.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/yielded-dev/agent/blob/88ef2a1a1c92e0aaae5c312d78a131462837151c/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "onlyread-jev-judge",
+      "kind": "tool",
+      "category": "computer-use",
+      "description": "OnlyRead 扩展后台通过 Jev 兼容网关判断浏览器请求是否有写入行为。",
+      "distribution": "external",
+      "repository": "onlyreadai/onlyread",
+      "url": "https://github.com/onlyreadai/onlyread",
+      "version": "59c87ccd5a59df77dbea1a448a2c814f9724ebd3",
+      "revision": "59c87ccd5a59df77dbea1a448a2c814f9724ebd3",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/onlyreadai/onlyread/blob/59c87ccd5a59df77dbea1a448a2c814f9724ebd3/README.md",
+      "usageNote": "需网关凭据；模型判断和只读保护效果未验证，不据此保证浏览器操作安全。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "AGPL-3.0",
+      "licenseStatus": "GitHub SPDX: AGPL-3.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1446915876,
+        "owner": "onlyreadai",
+        "stars": 106,
+        "createdAt": "2026-11-05T11:32:23Z",
+        "pushedAt": "2026-11-27T16:26:01Z",
+        "updatedAt": "2026-11-28T14:31:44Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "AGPL-3.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/onlyreadai/onlyread/blob/59c87ccd5a59df77dbea1a448a2c814f9724ebd3/extension/src/background/judge/jev.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/onlyreadai/onlyread/blob/59c87ccd5a59df77dbea1a448a2c814f9724ebd3/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "codemode-typesafe-plugin",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Codemode 的 TypeSafe 插件实现类型化评估请求及凭据调用封装。",
+      "distribution": "external",
+      "repository": "shift-labs-ai/codemode",
+      "url": "https://github.com/shift-labs-ai/codemode",
+      "version": "fbdf22c69488b81755d975e005ca4a99163597f6",
+      "revision": "fbdf22c69488b81755d975e005ca4a99163597f6",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/shift-labs-ai/codemode/blob/fbdf22c69488b81755d975e005ca4a99163597f6/README.md",
+      "usageNote": "未检测到根许可证；仅链接登记，不复制源码，也不生成安装命令。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": null,
+      "licenseStatus": "GitHub did not identify a root license and the pinned license endpoint returned 404. Link-only registration; no third-party runtime copied.",
+      "github": {
+        "repositoryId": 1209533667,
+        "owner": "shift-labs-ai",
+        "stars": 171,
+        "createdAt": "2026-04-13T14:21:15Z",
+        "pushedAt": "2026-11-30T11:15:09Z",
+        "updatedAt": "2026-11-28T07:26:27Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": null
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/shift-labs-ai/codemode/blob/fbdf22c69488b81755d975e005ca4a99163597f6/packages/codemode-plugins/typesafe/src/shared.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "taskuary-jev",
+      "kind": "tool",
+      "category": "routing",
+      "description": "Taskuary 的 Jev 模块将任务与消息分流问题转换为概率判断。",
+      "distribution": "external",
+      "repository": "ldbumble/taskuary",
+      "url": "https://github.com/ldbumble/taskuary",
+      "version": "f852a1bf0b2e019c227f61c894acf68e401dc1ba",
+      "revision": "f852a1bf0b2e019c227f61c894acf68e401dc1ba",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/ldbumble/taskuary/blob/f852a1bf0b2e019c227f61c894acf68e401dc1ba/README.md",
+      "usageNote": "按项目模型设置配置 TypeSafe 凭据；未连接邮箱或运行真实工作流。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1337168270,
+        "owner": "ldbumble",
+        "stars": 155,
+        "createdAt": "2026-08-17T12:53:50Z",
+        "pushedAt": "2026-12-01T23:36:33Z",
+        "updatedAt": "2026-11-26T22:20:08Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "master",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ldbumble/taskuary/blob/f852a1bf0b2e019c227f61c894acf68e401dc1ba/taskuary/jev.py#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ldbumble/taskuary/blob/f852a1bf0b2e019c227f61c894acf68e401dc1ba/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "prism-jev-shadow",
+      "kind": "tool",
+      "category": "finance",
+      "description": "Prism 的 Jev 服务为流动性策略提供影子或建议性判断。",
+      "distribution": "external",
+      "repository": "irfndi/prism-liquidity-agent",
+      "url": "https://github.com/irfndi/prism-liquidity-agent",
+      "version": "e2dc62cd7d39bedd657fec0974732f4664578687",
+      "revision": "e2dc62cd7d39bedd657fec0974732f4664578687",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/irfndi/prism-liquidity-agent/blob/e2dc62cd7d39bedd657fec0974732f4664578687/README.md",
+      "usageNote": "源码说明不直接驱动进入或退出；本次未连接账户、执行交易或评估收益。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1256010207,
+        "owner": "irfndi",
+        "stars": 136,
+        "createdAt": "2026-06-01T11:29:59Z",
+        "pushedAt": "2026-11-30T04:57:36Z",
+        "updatedAt": "2026-11-26T01:37:03Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/irfndi/prism-liquidity-agent/blob/e2dc62cd7d39bedd657fec0974732f4664578687/engine/jev-service.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/irfndi/prism-liquidity-agent/blob/e2dc62cd7d39bedd657fec0974732f4664578687/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "classifier-dev-jev",
+      "kind": "tool",
+      "category": "data",
+      "description": "Classifier Dev 的 Jev 实现支持批量输入分类及多种后端路由。",
+      "distribution": "external",
+      "repository": "mrmps/classifier-dev",
+      "url": "https://github.com/mrmps/classifier-dev",
+      "version": "4d064bc57b804fcfff7102058b93e2984201f790",
+      "revision": "4d064bc57b804fcfff7102058b93e2984201f790",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/mrmps/classifier-dev/blob/4d064bc57b804fcfff7102058b93e2984201f790/README.md",
+      "usageNote": "需选择实际 Jev 服务并配置凭据；本地替代模型和历史成本宣传未验证。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1332654895,
+        "owner": "mrmps",
+        "stars": 440,
+        "createdAt": "2026-08-13T03:19:57Z",
+        "pushedAt": "2026-11-18T11:27:24Z",
+        "updatedAt": "2026-11-25T21:04:45Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/mrmps/classifier-dev/blob/4d064bc57b804fcfff7102058b93e2984201f790/src/jev.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/mrmps/classifier-dev/blob/4d064bc57b804fcfff7102058b93e2984201f790/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "instructor-php-typesafe",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Instructor PHP Polyglot 包含 TypeSafe 决策请求适配器。",
+      "distribution": "external",
+      "repository": "cognesy/instructor-php",
+      "url": "https://github.com/cognesy/instructor-php",
+      "version": "311ab74769664bef3a395ede6ddfbe0c2ac3d3ce",
+      "revision": "311ab74769664bef3a395ede6ddfbe0c2ac3d3ce",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/cognesy/instructor-php/blob/311ab74769664bef3a395ede6ddfbe0c2ac3d3ce/README.md",
+      "usageNote": "需 PHP 项目依赖和对应决策配置；本次未调用在线服务。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 763463572,
+        "owner": "cognesy",
+        "stars": 328,
+        "createdAt": "2024-02-26T10:47:00Z",
+        "pushedAt": "2026-11-29T22:52:37Z",
+        "updatedAt": "2026-11-19T23:12:28Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/cognesy/instructor-php/blob/311ab74769664bef3a395ede6ddfbe0c2ac3d3ce/packages/polyglot/src/Decision/Drivers/TypeSafe/TypesafeRequestAdapter.php#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/cognesy/instructor-php/blob/311ab74769664bef3a395ede6ddfbe0c2ac3d3ce/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "interlinked-jev-shadow",
+      "kind": "tool",
+      "category": "evaluation",
+      "description": "Interlinked CLI 的可选 Jev 客户端提供评分和编辑影子观察信号。",
+      "distribution": "external",
+      "repository": "QuentinCody/interlinked-cli",
+      "url": "https://github.com/QuentinCody/interlinked-cli",
+      "version": "0d1d1fef90dffc8bf7b77fa21aef158099a2ff60",
+      "revision": "0d1d1fef90dffc8bf7b77fa21aef158099a2ff60",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/QuentinCody/interlinked-cli/blob/0d1d1fef90dffc8bf7b77fa21aef158099a2ff60/README.md",
+      "usageNote": "源码限定为可选评分用途，不直接阻止动作；本次未运行钩子或测量开销。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 1219374621,
+        "owner": "QuentinCody",
+        "stars": 185,
+        "createdAt": "2026-04-23T20:13:07Z",
+        "pushedAt": "2026-11-19T18:39:42Z",
+        "updatedAt": "2026-11-11T09:18:23Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/QuentinCody/interlinked-cli/blob/0d1d1fef90dffc8bf7b77fa21aef158099a2ff60/src/harness/jev/client.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/QuentinCody/interlinked-cli/blob/0d1d1fef90dffc8bf7b77fa21aef158099a2ff60/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "convex-decisions-eval",
+      "kind": "tool",
+      "category": "evaluation",
+      "description": "Convex Evals 的决策评估 runner 支持通过 OpenRouter 调用 Jev。",
+      "distribution": "external",
+      "repository": "convex/convex-evals",
+      "url": "https://github.com/convex/convex-evals",
+      "version": "217508390b8b8e5d1df1276e9273c4fc8e1013b4",
+      "revision": "217508390b8b8e5d1df1276e9273c4fc8e1013b4",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-02",
+      "requires": [
+        "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+      ],
+      "usageUrl": "https://github.com/convex/convex-evals/blob/217508390b8b8e5d1df1276e9273c4fc8e1013b4/README.md",
+      "usageNote": "是评估路径；按固定版本模型清单选择 Jev，未复跑成绩或采用历史移动别名结论。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX: Apache-2.0; pinned root license inspected. This is an external source registration.",
+      "github": {
+        "repositoryId": 914745684,
+        "owner": "convex",
+        "stars": 129,
+        "createdAt": "2025-01-10T08:15:54Z",
+        "pushedAt": "2026-12-02T00:02:09Z",
+        "updatedAt": "2026-11-10T02:15:24Z",
+        "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/convex/convex-evals/blob/217508390b8b8e5d1df1276e9273c4fc8e1013b4/runner/decisions/providers.ts#L1",
+          "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/convex/convex-evals/blob/217508390b8b8e5d1df1276e9273c4fc8e1013b4/runner/decisions/protocol.ts#L1",
+          "summary": "补充核对的协议、运行入口、配置或许可文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/convex/convex-evals/blob/217508390b8b8e5d1df1276e9273c4fc8e1013b4/LICENSE#L1",
+          "summary": "固定提交的根许可证；具体组件可能另有条款。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }
