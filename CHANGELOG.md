@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-03
+
+- Add Roboglot Jev stepper with pinned call-chain evidence and explicit shadow-mode and hardware-verification limits.
+
 ## Unreleased — 2026-12-02
 
 - Add 61 independently source-reviewed Jev integrations discovered through code-level references, preserving experiment scope, current metadata, and component license caveats.

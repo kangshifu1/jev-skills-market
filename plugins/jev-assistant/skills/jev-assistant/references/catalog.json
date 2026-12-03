@@ -19932,6 +19932,98 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "roboglot-jev-stepper",
+      "kind": "tool",
+      "category": "automation",
+      "description": "Roboglot 的可选 Jev 步骤判断器通过 TypeSafe SDK 从机器人已有的离散动作候选中作选择，支持影子记录和实际接管模式。",
+      "distribution": "external",
+      "repository": "rokbenko/roboglot",
+      "url": "https://github.com/rokbenko/roboglot",
+      "version": "57e6088733d9ab466fa50b7e42386fe7ee685362",
+      "revision": "57e6088733d9ab466fa50b7e42386fe7ee685362",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-03",
+      "requires": [
+        "需要 Python 3.11+、原项目运行环境及相应机器人适配器；Jev 组件使用 roboglot[decision] 可选依赖，声明 typesafe-sdk>=0.7,<1。",
+        "需配置主 pilot 模型和 TypeSafe 凭据，显式选择 --decision-llm jev；固定提交的 Jev 模型为 jev-1.14.0。"
+      ],
+      "usageUrl": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/docs/guides/decision-llms/jev.md#L1",
+      "usageNote": "上游提供 mock 设备及 shadow 示例。shadow 仅附记 Jev 建议，原机器人流程仍运行；on 可能接管可枚举的离散步骤。上游注明决策路径尚未在真实机器人上验证。本次未安装、调用模型、连接设备或执行动作，不能据此确认运动安全和效果。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify Apache-2.0.",
+      "github": {
+        "repositoryId": 1349410105,
+        "owner": "rokbenko",
+        "stars": 300,
+        "createdAt": "2026-08-28T09:09:16Z",
+        "pushedAt": "2026-12-03T00:02:59Z",
+        "updatedAt": "2026-12-02T17:57:39Z",
+        "checkedAt": "2026-12-03T00:07:19.253112+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/decision/catalogue.py#L111",
+          "summary": "Jev 预设指向 TypeSafe 客户端与凭据，固定提交选择 jev-1.14.0。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/decision/factory.py#L436",
+          "summary": "命令行决策配置实际创建 System One 客户端。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/decision/systemone.py#L68",
+          "summary": "根据预设构造 TypeSafe SDK 客户端；显式改址时不转发托管密钥。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/decision/systemone.py#L100",
+          "summary": "实际向 SDK 提交状态与问题。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/decision/stepper.py#L1178",
+          "summary": "步骤判断器调用决策模型，随后校验与消费概率。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/loop.py#L3609",
+          "summary": "机器人代理循环接入步骤判断，并区分影子记录与实际接管。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/README.md#L189",
+          "summary": "说明 shadow/on 模式及所需决策依赖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/docs/guides/decision-llms/jev.md#L12",
+          "summary": "上游明确标记该决策路径尚未在真实机器人上验证。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/pyproject.toml#L11",
+          "summary": "运行环境要求 Python 3.11+。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/pyproject.toml#L101",
+          "summary": "可选依赖将 TypeSafe SDK 约束为 >=0.7,<1。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/LICENSE#L1",
+          "summary": "固定提交根许可证为 Apache-2.0。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }
