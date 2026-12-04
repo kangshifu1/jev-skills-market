@@ -20024,6 +20024,98 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "ontosmith-jev-gates",
+      "kind": "tool",
+      "category": "data",
+      "description": "OntoSmith 知识图谱工具通过 OpenRouter 调用 Jev，判断实体同一性与名称补全，并把概率同规则结果结合用于实体处理。",
+      "distribution": "external",
+      "repository": "Dongbumlee/ontosmith",
+      "url": "https://github.com/Dongbumlee/ontosmith",
+      "version": "8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1",
+      "revision": "8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-04",
+      "requires": [
+        "需要 Python 3.11+ 和原项目依赖；存储与检索的可选依赖按所用功能配置。",
+        "参考配置的 judge 席位为 typesafe/jev-1.13，通过 OpenRouter 使用 OPENROUTER_API_KEY；候选提取、升级判断和嵌入等席位另有模型配置。"
+      ],
+      "usageUrl": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/docs/connections.md#L44",
+      "usageNote": "上游提供 pip install ontosmith 及连接配置说明。模型或端点变化可能影响原有阈值，应重新验证；通用关系评估可选其他模型，不能将所有 judge 请求都称为 Jev。本次未安装、建图、调用模型或使用业务文档，质量、成本和阈值效果均未实测。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT.",
+      "github": {
+        "repositoryId": 1429453973,
+        "owner": "Dongbumlee",
+        "stars": 305,
+        "createdAt": "2026-10-22T08:24:50Z",
+        "pushedAt": "2026-11-30T07:57:52Z",
+        "updatedAt": "2026-12-02T08:21:11Z",
+        "checkedAt": "2026-12-04T00:13:03.185565+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/pipeline/reference_profile.py#L39",
+          "summary": "参考配置通过 OpenRouter 决策接口调用模型。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/pipeline/reference_profile.py#L53",
+          "summary": "judge 模型固定为 typesafe/jev-1.13。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/pipeline/connections.py#L119",
+          "summary": "默认连接使用 OPENROUTER_API_KEY，密钥从环境读取。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/pipeline/decisions.py#L181",
+          "summary": "实际发送模型、状态和问题，并读取返回答案。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/pipeline/identity_seat.py#L80",
+          "summary": "身份判定明确选择 Jev judge 席位，取得名称补全的 Noul 概率。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/pipeline/identity_seat.py#L89",
+          "summary": "将概率和既有规则结果组合成通过、保持或待复核。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/pipeline/identity_live_seat.py#L102",
+          "summary": "实体处理流程实际构造并消费判定集合。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/README.md#L105",
+          "summary": "上游发布包的安装入口。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/docs/connections.md#L44",
+          "summary": "各模型席位、端点和凭据变量的配置说明。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/pyproject.toml#L26",
+          "summary": "固定版本声明 Python 3.11+。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Dongbumlee/ontosmith/blob/8141c7bb26a574eb6bb4c43efa11c2fd5eabd5a1/LICENSE#L1",
+          "summary": "固定提交根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }

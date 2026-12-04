@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-04
+
+- Add OntoSmith Jev identity gates with pinned implementation evidence, OpenRouter configuration, and source-only verification status.
+
 ## Unreleased — 2026-12-03
 
 - Add Roboglot Jev stepper with pinned call-chain evidence and explicit shadow-mode and hardware-verification limits.

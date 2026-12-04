@@ -73,6 +73,10 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-04（main）
+
+新增 OntoSmith（305★）的 Jev 实体判定集成，目录共 395 项。已核验固定版本的 OpenRouter 调用与规则结合路径，尚未实测。[审核与使用条件](docs/discovery/2026-12-04.md)
+
 ## 每日发现：2026-12-03（main）
 
 新增 Roboglot（300★）的 Jev 步骤判断器，目录共 394 项。已审阅固定版本源码，尚未实测；影子模式与实际机器人执行的区别见使用说明。[审核与使用条件](docs/discovery/2026-12-03.md)
