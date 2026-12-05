@@ -73,6 +73,20 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-05（main）
+
+补充核验代码线索，新增 7 项，目录共 402 项。全部仅审阅固定版本源码、尚未实测。OpenClaw 配套运行时与发布状态的限制已单独注明。[审核与使用条件](docs/discovery/2026-12-05.md)
+
+| 项目 | Star 快照 | 登记范围 |
+| --- | ---: | --- |
+| [vercel/eve](https://github.com/vercel/eve) | 6,209 | Eve 通过 AI SDK 决策接口使用 Jev 做类型化判断，并可从允许列表中选择代理模型。 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395,646 | OpenClaw 的 TypeSafe 插件源码接入共享决策接口，支持托管 Jev 的类型化判断。 |
+| [openchamber/openchamber](https://github.com/openchamber/openchamber) | 13,518 | OpenChamber 的 Jev 模块提供请求分类和权限待确认判断，通过所选 TypeSafe 或网关端点取得答案。 |
+| [TanStack/ai](https://github.com/TanStack/ai) | 3,410 | TanStack AI 的 TypeSafe 适配器通过 HTTP 调用 Jev，并返回类型化答案和用量。 |
+| [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate) | 9,302 | Firstmate 的可选派发解析脚本使用 Jev 将任务简述匹配到配置的派发规则。 |
+| [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | 3,386 | Pentest Swarm AI 的 Go Jev 客户端提供发现项真阳性概率和测试策略适合度判断。 |
+| [BoundaryML/baml](https://github.com/BoundaryML/baml) | 9,618 | BAML 的 baml_builtins2 标准库源码包含 TypeSafe 客户端，将类型化状态与问题编码为 System One 请求。 |
+
 ## 每日发现：2026-12-04（main）
 
 新增 OntoSmith（305★）的 Jev 实体判定集成，目录共 395 项。已核验固定版本的 OpenRouter 调用与规则结合路径，尚未实测。[审核与使用条件](docs/discovery/2026-12-04.md)

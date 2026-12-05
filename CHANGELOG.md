@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-05
+
+- Add seven source-reviewed Jev integrations, recording experimental APIs, deployment requirements, and OpenClaw Decision V2 release compatibility.
+
 ## Unreleased — 2026-12-04
 
 - Add OntoSmith Jev identity gates with pinned implementation evidence, OpenRouter configuration, and source-only verification status.
