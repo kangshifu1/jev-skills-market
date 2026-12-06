@@ -73,6 +73,10 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-06（main）
+
+新增 Herdr-Jev（105★）任务分级与多宿主路由插件，目录共 403 项。仅核验固定版本源码、尚未实测；宿主配置修改、代理启动和回退条件见使用说明。[审核与使用条件](docs/discovery/2026-12-06.md)
+
 ## 每日发现：2026-12-05（main）
 
 补充核验代码线索，新增 7 项，目录共 402 项。全部仅审阅固定版本源码、尚未实测。OpenClaw 配套运行时与发布状态的限制已单独注明。[审核与使用条件](docs/discovery/2026-12-05.md)

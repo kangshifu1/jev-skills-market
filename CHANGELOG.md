@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-06
+
+- Add Herdr-Jev with pinned TypeSafe triage and routing evidence, host setup effects, and source-only verification status.
+
 ## Unreleased — 2026-12-05
 
 - Add seven source-reviewed Jev integrations, recording experimental APIs, deployment requirements, and OpenClaw Decision V2 release compatibility.

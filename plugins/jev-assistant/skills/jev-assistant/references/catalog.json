@@ -20540,6 +20540,98 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "herdr-jev-routing",
+      "kind": "tool",
+      "category": "routing",
+      "description": "Herdr-Jev 通过 TypeSafe SDK 对开发任务分级并进行轮次路由，支持多宿主代理编排与本地规则回退。",
+      "distribution": "external",
+      "repository": "flaviomartil/herdr-jev",
+      "url": "https://github.com/flaviomartil/herdr-jev",
+      "version": "40559d41f191cf0427079ee63209f74ac614e895",
+      "revision": "40559d41f191cf0427079ee63209f74ac614e895",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-06",
+      "requires": [
+        "需要 Bun 与原项目依赖；对应功能还需相应宿主 CLI 或 Herdr 环境，不能据目录收录认定全部宿主已兼容。",
+        "需设置服务端 TYPESAFE_API_KEY，或按上游配置 Vault 凭据入口；固定提交默认 jev-1.13.0，可用 TYPESAFE_DEFAULT_MODEL 覆盖。"
+      ],
+      "usageUrl": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/README.md#L21",
+      "usageNote": "安装与 setup 可能写入宿主 hooks、状态栏和调度配置，route 命令可能启动代理。轮次路由有 off/shadow/active 模式；本地回退或默认值不能当作 Jev 校准回答。本次未安装、运行 hooks、启动代理或调用模型，也未验证性能、兼容性和权限边界。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT.",
+      "github": {
+        "repositoryId": 1376488581,
+        "owner": "flaviomartil",
+        "stars": 105,
+        "createdAt": "2026-09-18T22:23:53Z",
+        "pushedAt": "2026-12-05T23:35:56Z",
+        "updatedAt": "2026-12-05T23:24:29Z",
+        "checkedAt": "2026-12-06T00:11:10.591572+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/src/triage/jev-client.ts#L17",
+          "summary": "默认 Jev 模型为 jev-1.13.0，并支持环境配置覆盖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/src/triage/jev-client.ts#L218",
+          "summary": "构造 TypeSafe SDK 客户端，配置凭据、重试和等待参数。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/src/triage/jev-client.ts#L283",
+          "summary": "实际提交状态和类型化问题并读取响应。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/src/triage/client.ts#L71",
+          "summary": "任务分级实际请求 Jev，消费复杂度、研究需要和推理强度判断。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/src/triage/client.ts#L123",
+          "summary": "缺少密钥或请求失败时使用本地规则，回退值不是模型回答。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/src/routing/router.ts#L346",
+          "summary": "轮次路由调用 Jev，并按当前模式决定是否应用判断。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/src/routing/route-turn-fast.ts#L192",
+          "summary": "轮次入口连接到实际路由器。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/src/cli.ts#L901",
+          "summary": "route 命令可按任务分级启动其他代理。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/package.json#L20",
+          "summary": "项目声明的 TypeSafe SDK 依赖范围。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/README.md#L21",
+          "summary": "安装、配置及调度步骤的上游说明。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/flaviomartil/herdr-jev/blob/40559d41f191cf0427079ee63209f74ac614e895/LICENSE#L1",
+          "summary": "固定提交根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }
