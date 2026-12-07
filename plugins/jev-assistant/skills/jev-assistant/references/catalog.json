@@ -20632,6 +20632,110 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "astrbot-meme-manager-jev",
+      "kind": "tool",
+      "category": "assistant",
+      "description": "AstrBot 表情包管理插件，可选择第三方 System One 服务目录中的 Jev 为图片候选作类型化选择或弃选。",
+      "distribution": "external",
+      "repository": "anka-afk/astrbot_plugin_meme_manager",
+      "url": "https://github.com/anka-afk/astrbot_plugin_meme_manager",
+      "version": "9b6c94bfba13a81771b4e40a644b50cd3f7d6815",
+      "revision": "9b6c94bfba13a81771b4e40a644b50cd3f7d6815",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-07",
+      "requires": [
+        "需要 AstrBot >=4.28.2 和插件依赖；固定提交的插件版本为 5.5.3，安装与兼容性以该版本上游说明为准。",
+        "在额外辅助中选择决策服务，提供方设为 systemone，并配置该服务凭据及模型 ID jev；基础地址默认 https://system-one.dev/v1。凭据由服务端管理，不是市场自动配置。"
+      ],
+      "usageUrl": "https://github.com/anka-afk/astrbot_plugin_meme_manager/blob/9b6c94bfba13a81771b4e40a644b50cd3f7d6815/README.md#L168",
+      "usageNote": "Jev 为可选的第三方服务接入，不是默认选图模式，也不是直接使用 TypeSafe SDK。Cloudflare clef 分支不属于 Jev。启用相关功能可能向服务发送对话上下文或图片描述，并由 AstrBot 发送图片；测试连接消耗额度，自动收集及云同步另有副作用。本次未安装插件、发送消息、调用推理或验证第三方转发、计费、性能与端到端行为。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT.",
+      "github": {
+        "repositoryId": 937475387,
+        "owner": "anka-afk",
+        "stars": 580,
+        "createdAt": "2025-02-23T06:18:16Z",
+        "pushedAt": "2026-12-06T16:46:31Z",
+        "updatedAt": "2026-12-06T14:13:47Z",
+        "checkedAt": "2026-12-07T00:13:15.645409+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/anka-afk/astrbot_plugin_meme_manager/blob/9b6c94bfba13a81771b4e40a644b50cd3f7d6815/README.md#L185",
+          "summary": "上游明确支持 System One 决策服务，并说明辅助选图的配置和失败行为。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/anka-afk/astrbot_plugin_meme_manager/blob/9b6c94bfba13a81771b4e40a644b50cd3f7d6815/backend/decision.py#L68",
+          "summary": "服务基础地址默认指向独立的 System One 服务；模型由配置选择。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/anka-afk/astrbot_plugin_meme_manager/blob/9b6c94bfba13a81771b4e40a644b50cd3f7d6815/backend/decision.py#L206",
+          "summary": "从服务公开模型目录读取支持 Choice 的模型，以 name 作为配置 ID。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/anka-afk/astrbot_plugin_meme_manager/blob/9b6c94bfba13a81771b4e40a644b50cd3f7d6815/backend/decision.py#L574",
+          "summary": "把状态和问题编码后，通过配置的服务发起带凭据的 HTTP 请求。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/anka-afk/astrbot_plugin_meme_manager/blob/9b6c94bfba13a81771b4e40a644b50cd3f7d6815/backend/decision.py#L649",
+          "summary": "验证回答结构并保留服务返回的模型标识。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/anka-afk/astrbot_plugin_meme_manager/blob/9b6c94bfba13a81771b4e40a644b50cd3f7d6815/backend/selection.py#L437",
+          "summary": "图片候选选择包含不发送选项。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/anka-afk/astrbot_plugin_meme_manager/blob/9b6c94bfba13a81771b4e40a644b50cd3f7d6815/backend/selection.py#L450",
+          "summary": "辅助选图实际调用决策客户端，验证 Choice 并映射回候选图片。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/anka-afk/astrbot_plugin_meme_manager/blob/9b6c94bfba13a81771b4e40a644b50cd3f7d6815/pages/app/settings/config.js#L403",
+          "summary": "设置页面接受 System One 模型 ID，连接测试会发起请求。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/anka-afk/astrbot_plugin_meme_manager/blob/9b6c94bfba13a81771b4e40a644b50cd3f7d6815/metadata.yaml#L13",
+          "summary": "固定版本 5.5.3 声明 AstrBot >=4.28.2。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/anka-afk/astrbot_plugin_meme_manager/blob/9b6c94bfba13a81771b4e40a644b50cd3f7d6815/LICENSE#L1",
+          "summary": "固定提交根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ],
+      "providerEvidence": {
+        "url": "https://system-one.dev/v1/models",
+        "checkedAt": "2026-12-07T00:11:52.843896+00:00",
+        "httpStatus": 200,
+        "responseSha256": "04da5aaba61816a65c91441dfa90531261cf162916f39bb3154bbd11b9be4a5a",
+        "modelId": "jev",
+        "modelDescription": "TypeSafe Jev structured decisions.",
+        "questionTypes": [
+          "choice",
+          "score",
+          "noul"
+        ],
+        "documentationUrl": "https://docs.system-one.dev/zh-CN/docs/api",
+        "basis": "public-provider-catalog-read",
+        "inferenceCalled": false,
+        "note": "第三方 System One 服务公开目录声明支持 TypeSafe Jev；仅验证公开目录与插件调用路径，未验证服务内部转发或在线推理。"
+      }
     }
   ]
 }

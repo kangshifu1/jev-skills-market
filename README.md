@@ -73,6 +73,10 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-07（main）
+
+新增 AstrBot 表情包管理插件（580★），目录共 404 项。可经第三方 System One 服务选择 Jev；仅核验源码与公开模型目录，尚未实测。[审核与使用条件](docs/discovery/2026-12-07.md)
+
 ## 每日发现：2026-12-06（main）
 
 新增 Herdr-Jev（105★）任务分级与多宿主路由插件，目录共 403 项。仅核验固定版本源码、尚未实测；宿主配置修改、代理启动和回退条件见使用说明。[审核与使用条件](docs/discovery/2026-12-06.md)
