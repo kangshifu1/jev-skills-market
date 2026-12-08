@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-08
+
+- Add mini-harness with pinned OpenRouter Jev judge calls, approval-mode defaults and execution implications; retain source-reviewed, untested status.
+
 ## Unreleased — 2026-12-07
 
 - Add the AstrBot meme manager with pinned decision-client evidence and a dated public Jev model listing from the third-party System One service; mark it source-reviewed and untested.

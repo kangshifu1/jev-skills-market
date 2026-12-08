@@ -20736,6 +20736,93 @@
         "inferenceCalled": false,
         "note": "第三方 System One 服务公开目录声明支持 TypeSafe Jev；仅验证公开目录与插件调用路径，未验证服务内部转发或在线推理。"
       }
+    },
+    {
+      "id": "mini-harness-jev-judge",
+      "kind": "tool",
+      "category": "automation",
+      "description": "mini-harness 是轻量编码代理运行器，可经 OpenRouter 调用 Jev 为操作审批提供 Choice 判断，并由本地审批器处理结果。",
+      "distribution": "external",
+      "repository": "phuryn/mini-harness",
+      "url": "https://github.com/phuryn/mini-harness",
+      "version": "ec7786ae6e4b969154467594f74c57c30047d133",
+      "revision": "ec7786ae6e4b969154467594f74c57c30047d133",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-08",
+      "requires": [
+        "需要 Python >=3.12、uv 与原项目依赖；固定源码版本为 1.7.0，安装和宿主设置见该版本上游说明。",
+        "Jev judge 需要服务端或本地运行环境的 OPENROUTER_API_KEY，源码固定请求 typesafe/jev-1.13；工作代理还需所选主模型的认证。本次未验证模型在线可用性。"
+      ],
+      "usageUrl": "https://github.com/phuryn/mini-harness/blob/ec7786ae6e4b969154467594f74c57c30047d133/README.md#L73",
+      "usageNote": "交互模式存在 OpenRouter 密钥时默认启用 judge，无头模式默认 ask，可用 --permissions 选择。judge 可能依据模型 allow 直接放行操作；置信度低于 0.8 时转人工，请求错误返回 deny。这是上游策略，阈值不代表已验证安全性或执行授权。程序可读写文件、执行命令和调用 MCP，也会把用户近期请求与拟执行操作发送给服务；不是隔离沙箱。本次未安装或运行程序、执行其测试、启用自动审批或调用模型，未核验性能与权限防护。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE.md identify MIT.",
+      "github": {
+        "repositoryId": 1443269010,
+        "owner": "phuryn",
+        "stars": 266,
+        "createdAt": "2026-11-02T17:25:16Z",
+        "pushedAt": "2026-12-07T22:49:47Z",
+        "updatedAt": "2026-12-07T19:08:10Z",
+        "checkedAt": "2026-12-08T00:06:12.858893+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/phuryn/mini-harness/blob/ec7786ae6e4b969154467594f74c57c30047d133/src/mini/loop.py#L83",
+          "summary": "固定提交使用 OpenRouter System One 端点与 typesafe/jev-1.13 模型。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/phuryn/mini-harness/blob/ec7786ae6e4b969154467594f74c57c30047d133/src/mini/loop.py#L388",
+          "summary": "以 OPENROUTER_API_KEY 提交状态和 Choice 问题，并读取 JSON 响应。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/phuryn/mini-harness/blob/ec7786ae6e4b969154467594f74c57c30047d133/src/mini/loop.py#L409",
+          "summary": "实际调用判断接口，读取 verdict、记录用量，并按置信度 0.8 区分询问和模型选择。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/phuryn/mini-harness/blob/ec7786ae6e4b969154467594f74c57c30047d133/src/mini/cli.py#L258",
+          "summary": "交互式 CLI 在存在 OpenRouter 密钥时默认采用 judge；无头运行默认 ask。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/phuryn/mini-harness/blob/ec7786ae6e4b969154467594f74c57c30047d133/src/mini/cli.py#L288",
+          "summary": "CLI 将操作审批回调绑定到 Jev 判断函数。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/phuryn/mini-harness/blob/ec7786ae6e4b969154467594f74c57c30047d133/src/mini/tools.py#L337",
+          "summary": "操作审批器消费 allow、deny、ask；受管写入与标为 secret 的路径不走该模型判断分支。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/phuryn/mini-harness/blob/ec7786ae6e4b969154467594f74c57c30047d133/README.md#L73",
+          "summary": "上游通过 uv 安装 Python 程序，目录不生成 Agent Skill 安装命令。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/phuryn/mini-harness/blob/ec7786ae6e4b969154467594f74c57c30047d133/README.md#L102",
+          "summary": "主模型与 Jev 判断服务使用各自所需的环境凭据。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/phuryn/mini-harness/blob/ec7786ae6e4b969154467594f74c57c30047d133/pyproject.toml#L8",
+          "summary": "固定源码版本 1.7.0 要求 Python >=3.12，并声明运行依赖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/phuryn/mini-harness/blob/ec7786ae6e4b969154467594f74c57c30047d133/LICENSE.md#L1",
+          "summary": "固定提交根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }
