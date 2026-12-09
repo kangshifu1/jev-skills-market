@@ -20823,6 +20823,98 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "aftereffects-mcp-jev",
+      "kind": "tool",
+      "category": "automation",
+      "description": "After Effects MCP 可用 Jev 判断动效反馈中的目标图层、修改意图和幅度，由代码生成关键帧批量修改计划。",
+      "distribution": "external",
+      "repository": "solomondivyananth/aftereffects-mcp",
+      "url": "https://github.com/solomondivyananth/aftereffects-mcp",
+      "version": "2ed42650a435f7401bce25e69df6880894d68bcb",
+      "revision": "2ed42650a435f7401bce25e69df6880894d68bcb",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-09",
+      "requires": [
+        "需要 macOS 或 Windows、After Effects 2022（22.0）以上和 Node.js >=18，并安装和打开原项目的 CEP 桥接面板；动效视频审核及联系表功能还依赖 ffmpeg。",
+        "可选 Jev 功能需要 MCP 服务端环境中的 TYPESAFE_API_KEY；TYPESAFE_MODEL 可覆盖默认 jev-latest。无密钥时只返回文字描述，不构成 Jev 推理结果。"
+      ],
+      "usageUrl": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/README.md#L110",
+      "usageNote": "上游安装会配置 CEP 面板及允许未签名扩展。启用 Jev 后，反馈、图层名称及文字运动描述会发送至 TypeSafe。tweakPlan 返回计划，另行执行 ae_batch 才会修改项目；不确定时 ask 提示和可执行计划可能同时存在，需要调用方先处理澄清。原始脚本工具可读写文件、启动进程，项目保护不能替代隔离。本次未安装面板、打开 Adobe 项目、执行脚本或调用模型，未验证渲染效果、延迟及权限防护。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT.",
+      "github": {
+        "repositoryId": 1359276466,
+        "owner": "solomondivyananth",
+        "stars": 101,
+        "createdAt": "2026-09-06T15:30:53Z",
+        "pushedAt": "2026-10-05T12:40:12Z",
+        "updatedAt": "2026-12-08T08:15:29Z",
+        "checkedAt": "2026-12-09T00:09:22.027116+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/mcp/jev.js#L20",
+          "summary": "固定源码使用 TypeSafe System One API，模型默认为 jev-latest，可用环境变量覆盖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/mcp/jev.js#L200",
+          "summary": "将动效反馈拆为 Noul 修改意图、Score 幅度和 Choice 图层目标问题。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/mcp/jev.js#L227",
+          "summary": "从服务端环境读取凭据，实际 POST 状态和问题并读取响应。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/mcp/ae-mcp.js#L949",
+          "summary": "MCP 入口在无密钥时返回文字描述，配置密钥后调用 tweakPlan；失败时提供文字回退。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/mcp/ae-mcp.js#L954",
+          "summary": "动效审核的实际调用路径连接到 Jev 规划函数。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/mcp/jev.js#L420",
+          "summary": "消费模型结果，选择候选修改并计算本地编辑计划。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/mcp/jev.js#L487",
+          "summary": "返回 ae_batch 参数供后续执行，此函数本身不应用计划；ask 提示与 apply 计划可以同时出现。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/README.md#L110",
+          "summary": "说明可选 Jev 流程、环境凭据和版本配置。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/README.md#L69",
+          "summary": "安装需要 After Effects、Node.js 和本地 CEP 面板，按原项目文档操作。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/SECURITY.md#L3",
+          "summary": "原始 ExtendScript 桥接可读写文件和启动进程；项目保护并非通用隔离沙箱。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/solomondivyananth/aftereffects-mcp/blob/2ed42650a435f7401bce25e69df6880894d68bcb/LICENSE#L1",
+          "summary": "固定提交根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }

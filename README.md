@@ -73,6 +73,10 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-09（main）
+
+新增 After Effects MCP（101★），目录共 406 项。可用 Jev 将动效反馈转为关键帧修改计划；仅审核固定源码，未实测。[审核与使用条件](docs/discovery/2026-12-09.md)
+
 ## 每日发现：2026-12-08（main）
 
 新增 mini-harness（266★）编码代理运行器，目录共 405 项。其可选 Jev 操作审批经 OpenRouter 接入；仅审核固定源码，未实测。[审核与使用条件](docs/discovery/2026-12-08.md)

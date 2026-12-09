@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-09
+
+- Add After Effects MCP with pinned TypeSafe motion-planning evidence, Adobe host requirements and explicit separation of proposed plans from execution; retain source-only verification.
+
 ## Unreleased — 2026-12-08
 
 - Add mini-harness with pinned OpenRouter Jev judge calls, approval-mode defaults and execution implications; retain source-reviewed, untested status.
