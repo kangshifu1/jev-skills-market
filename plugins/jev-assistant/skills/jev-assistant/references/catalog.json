@@ -20915,6 +20915,262 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "laravel-ai-typesafe",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Laravel AI SDK 的 TypeSafe 分类提供方把布尔、Choice 和 Score 问题发送至 Jev，并映射为框架的类型化回答。",
+      "distribution": "external",
+      "repository": "laravel/ai",
+      "url": "https://github.com/laravel/ai",
+      "version": "213696000995a10c354edfdc2d8596e1a75b2f6f",
+      "revision": "213696000995a10c354edfdc2d8596e1a75b2f6f",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-10",
+      "requires": [
+        "固定提交要求 PHP ^8.3 和 Illuminate 12/13 系列依赖，具体版本约束以 composer.json 为准。",
+        "在服务端配置 TYPESAFE_API_KEY，分类提供方使用 typesafe，默认模型为 jev-latest；此提供方对应分类能力，不能据此推定 SDK 的所有生成能力都由 Jev 支持。"
+      ],
+      "usageUrl": "https://github.com/laravel/ai/blob/213696000995a10c354edfdc2d8596e1a75b2f6f/README.md#L13",
+      "usageNote": "按原项目文档安装和配置 Laravel AI SDK；本次核验固定提交，未确认发行包是否包含相同实现。分类网关会发送传入状态；附件分支支持图片编码并设置图像请求头，需单独评估所选模型的支持情况。本次未安装 PHP 依赖、运行上游测试或调用文本/图像推理，未验证运行兼容性。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX, composer.json and the pinned root LICENSE.md identify MIT.",
+      "github": {
+        "repositoryId": 1118335720,
+        "owner": "laravel",
+        "stars": 1302,
+        "createdAt": "2025-12-17T15:48:54Z",
+        "pushedAt": "2026-12-09T08:40:06Z",
+        "updatedAt": "2026-12-08T19:35:01Z",
+        "checkedAt": "2026-12-10T00:02:39.188919+00:00",
+        "defaultBranch": "1.x",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/laravel/ai/blob/213696000995a10c354edfdc2d8596e1a75b2f6f/src/Gateway/TypeSafeGateway.php#L130",
+          "summary": "TypeSafe 网关配置原生 API 地址和服务端 Bearer 凭据。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/laravel/ai/blob/213696000995a10c354edfdc2d8596e1a75b2f6f/src/Gateway/TypeSafeGateway.php#L113",
+          "summary": "分类请求使用 System One 端点。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/laravel/ai/blob/213696000995a10c354edfdc2d8596e1a75b2f6f/src/Gateway/Concerns/AnswersQuestions.php#L48",
+          "summary": "共享分类实现实际提交状态及问题，并映射服务回答。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/laravel/ai/blob/213696000995a10c354edfdc2d8596e1a75b2f6f/src/Providers/TypeSafeProvider.php#L25",
+          "summary": "TypeSafe 提供方默认使用 jev-latest，并创建对应网关。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/laravel/ai/blob/213696000995a10c354edfdc2d8596e1a75b2f6f/src/AiManager.php#L479",
+          "summary": "框架管理器注册 TypeSafe 驱动。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/laravel/ai/blob/213696000995a10c354edfdc2d8596e1a75b2f6f/config/ai.php#L22",
+          "summary": "固定配置的默认分类提供方为 typesafe。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/laravel/ai/blob/213696000995a10c354edfdc2d8596e1a75b2f6f/config/ai.php#L162",
+          "summary": "分类提供方读取服务端 TypeSafe 环境凭据。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/laravel/ai/blob/213696000995a10c354edfdc2d8596e1a75b2f6f/tests/Feature/Providers/TypeSafe/ClassificationTest.php#L70",
+          "summary": "上游模拟测试展示分类调用形式；本次只阅读，未执行该测试。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/laravel/ai/blob/213696000995a10c354edfdc2d8596e1a75b2f6f/composer.json#L15",
+          "summary": "PHP 和框架依赖范围来自固定版本的依赖清单。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/laravel/ai/blob/213696000995a10c354edfdc2d8596e1a75b2f6f/LICENSE.md#L1",
+          "summary": "根许可证文本为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "coding-agent-toolkit-jev-search",
+      "kind": "tool",
+      "category": "search",
+      "description": "Pi 编码工具集的 pi-web-search 可通过宿主分类器调用 Jev，评估搜索结果的相关性、内容风险和证据是否充分。",
+      "distribution": "external",
+      "repository": "GaganSD/coding-agent-toolkit",
+      "url": "https://github.com/GaganSD/coding-agent-toolkit",
+      "version": "38e7ec23c85b670bc0e45190222abee098ad3bc5",
+      "revision": "38e7ec23c85b670bc0e45190222abee098ad3bc5",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-10",
+      "requires": [
+        "需要支持分类器注册接口的 Pi Coding Agent；pi-web-search 固定源码版本为 0.5.0，要求 Node.js >=22.19.0，宿主依赖见其 package.json。",
+        "排序默认关闭；使用 /web-search classifier 选择宿主中已登记并可用的分类器。源码首选 vercel-ai-gateway / typesafe-ai/jev，认证由 Pi 宿主管理。"
+      ],
+      "usageUrl": "https://github.com/GaganSD/coding-agent-toolkit/blob/38e7ec23c85b670bc0e45190222abee098ad3bc5/pi-web-search/README.md#L7",
+      "usageNote": "按 pi-web-search 的上游文档安装 Pi 扩展并 reload，不能作为独立 Agent Skill 安装。可选排序主要用于 thorough 搜索；查询及候选标题、URL、摘要会交给分类器。模型不可用、超时或结果超限时可跳过判断并附提示，不代表已通过内容风险检查。此仓库还含其他扩展，本条只核验搜索判断链；未安装扩展、查询外部搜索源、验证宿主认证或调用 Jev。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and both the pinned root LICENSE and pi-web-search/LICENSE identify MIT.",
+      "github": {
+        "repositoryId": 1378849724,
+        "owner": "GaganSD",
+        "stars": 104,
+        "createdAt": "2026-09-20T23:05:29Z",
+        "pushedAt": "2026-12-06T13:35:04Z",
+        "updatedAt": "2026-12-06T21:36:44Z",
+        "checkedAt": "2026-12-10T00:02:39.188919+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/GaganSD/coding-agent-toolkit/blob/38e7ec23c85b670bc0e45190222abee098ad3bc5/pi-web-search/src/providers/config.ts#L111",
+          "summary": "排序默认关闭，首选的 provider/model 为 Vercel AI Gateway 的 TypeSafe Jev。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/GaganSD/coding-agent-toolkit/blob/38e7ec23c85b670bc0e45190222abee098ad3bc5/pi-web-search/src/classifier/api.ts#L39",
+          "summary": "只选择宿主注册且报告可用的固定 provider/model。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/GaganSD/coding-agent-toolkit/blob/38e7ec23c85b670bc0e45190222abee098ad3bc5/pi-web-search/src/classifier/api.ts#L97",
+          "summary": "实际调用 Pi 宿主分类器，发送查询、候选摘要和类型化问题。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/GaganSD/coding-agent-toolkit/blob/38e7ec23c85b670bc0e45190222abee098ad3bc5/pi-web-search/src/classifier/judge.ts#L70",
+          "summary": "构造答案相关性、偏题、自包含及安全类别问题。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/GaganSD/coding-agent-toolkit/blob/38e7ec23c85b670bc0e45190222abee098ad3bc5/pi-web-search/src/classifier/augment.ts#L62",
+          "summary": "搜索增强流程调用分类器，再由代码策略处理结果。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/GaganSD/coding-agent-toolkit/blob/38e7ec23c85b670bc0e45190222abee098ad3bc5/pi-web-search/src/execute.ts#L219",
+          "summary": "搜索执行路径连接到可选分类判断。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/GaganSD/coding-agent-toolkit/blob/38e7ec23c85b670bc0e45190222abee098ad3bc5/pi-web-search/README.md#L59",
+          "summary": "文档明确可选择 Jev，排序默认关闭。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/GaganSD/coding-agent-toolkit/blob/38e7ec23c85b670bc0e45190222abee098ad3bc5/pi-web-search/package.json#L7",
+          "summary": "运行环境和 Pi 扩展入口由固定依赖清单声明。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/GaganSD/coding-agent-toolkit/blob/38e7ec23c85b670bc0e45190222abee098ad3bc5/pi-web-search/LICENSE#L1",
+          "summary": "搜索扩展许可证为 MIT。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/GaganSD/coding-agent-toolkit/blob/38e7ec23c85b670bc0e45190222abee098ad3bc5/LICENSE#L1",
+          "summary": "工具集根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "jevai-outskill-session-demo",
+      "kind": "tool",
+      "category": "testing",
+      "description": "Next.js 分类演示通过 TypeSafe SDK 调用 Jev，与另一模型并行比较标签、概率和用量，并支持回放已记录结果。",
+      "distribution": "external",
+      "repository": "Sugamm/jevai-outskill-session-demo",
+      "url": "https://github.com/Sugamm/jevai-outskill-session-demo",
+      "version": "fd9cb8bce85d035df2364caba755ae879aabb16a",
+      "revision": "fd9cb8bce85d035df2364caba755ae879aabb16a",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-10",
+      "requires": [
+        "需要能运行固定 Next.js 依赖的 Node.js 环境；package.json 声明 dev/start 使用 4100 端口，但仓库没有 README，需自行核对配置及依赖准备。",
+        "实时对比需要服务端 TYPESAFE_API_KEY 和 OPENROUTER_API_KEY；Jev 模型读取 config/pricing.yaml（固定值 jev-1.14.0），另一模型及端点读取 config/llm.yaml。"
+      ],
+      "usageUrl": "https://github.com/Sugamm/jevai-outskill-session-demo/blob/fd9cb8bce85d035df2364caba755ae879aabb16a/package.json#L5",
+      "usageNote": "当前 GitHub API 未识别许可证，固定树没有独立 LICENSE 文件；package.json 仅声明 ISC，不能把它表述为已核验完整授权文本。分类接口会发起并行付费请求，并将输入文本、主机名及结果写入 runs 日志；回放复用历史结果和延迟，不是新推理。本次只核验源代码调用链，未读取样例邮件数据、运行演示/压力测试或核验费用、延迟、准确率与访问控制。",
+      "license": "ISC",
+      "licenseStatus": "package.json declares ISC only; GitHub license is null and the pinned tree contains no standalone license file. Full license text and permissions were not verified.",
+      "github": {
+        "repositoryId": 1410531128,
+        "owner": "Sugamm",
+        "stars": 101,
+        "createdAt": "2026-10-08T15:01:15Z",
+        "pushedAt": "2026-11-03T13:35:02Z",
+        "updatedAt": "2026-12-09T14:26:44Z",
+        "checkedAt": "2026-12-10T00:02:39.188919+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": null
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/Sugamm/jevai-outskill-session-demo/blob/fd9cb8bce85d035df2364caba755ae879aabb16a/lib/models/jev.ts#L13",
+          "summary": "创建 TypeSafe SDK 客户端，凭据留在服务端运行环境。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Sugamm/jevai-outskill-session-demo/blob/fd9cb8bce85d035df2364caba755ae879aabb16a/lib/models/jev.ts#L31",
+          "summary": "实际提交 Choice 分类问题并读取回答、模型版本和用量。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Sugamm/jevai-outskill-session-demo/blob/fd9cb8bce85d035df2364caba755ae879aabb16a/app/api/classify/route.ts#L13",
+          "summary": "HTTP 分类入口将 jev 一侧绑定到实际 SDK 调用函数。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Sugamm/jevai-outskill-session-demo/blob/fd9cb8bce85d035df2364caba755ae879aabb16a/app/api/classify/route.ts#L55",
+          "summary": "实时分支并行执行两侧分类，回放分支使用已保存的结果。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Sugamm/jevai-outskill-session-demo/blob/fd9cb8bce85d035df2364caba755ae879aabb16a/lib/calls.ts#L42",
+          "summary": "日志保存输入文本、主机名和双方结果，供回放读取。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Sugamm/jevai-outskill-session-demo/blob/fd9cb8bce85d035df2364caba755ae879aabb16a/lib/models/llm.ts#L11",
+          "summary": "另一模型适配器使用服务端 OpenRouter 凭据。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Sugamm/jevai-outskill-session-demo/blob/fd9cb8bce85d035df2364caba755ae879aabb16a/config/pricing.yaml#L6",
+          "summary": "固定配置选择 Jev 1.14.0；价格注释没有被作为本次验证结果。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Sugamm/jevai-outskill-session-demo/blob/fd9cb8bce85d035df2364caba755ae879aabb16a/package.json#L17",
+          "summary": "依赖清单声明 TypeSafe SDK 和 Next.js 运行依赖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/Sugamm/jevai-outskill-session-demo/blob/fd9cb8bce85d035df2364caba755ae879aabb16a/package.json#L14",
+          "summary": "ISC 仅来自包元数据声明，没有独立许可证文件可供核验。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }

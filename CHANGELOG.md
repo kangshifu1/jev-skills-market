@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-10
+
+- Add Laravel AI TypeSafe classification, Pi search judging, and a Jev comparison demo with pinned sources, host/configuration requirements, and explicit untested and license limitations.
+
 ## Unreleased — 2026-12-09
 
 - Add After Effects MCP with pinned TypeSafe motion-planning evidence, Adobe host requirements and explicit separation of proposed plans from execution; retain source-only verification.
