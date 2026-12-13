@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-13
+
+- Add ontology-anything and AIP with pinned Jev call chains, runtime/configuration requirements, and distinct fallback/failure semantics; keep both source-reviewed and untested.
+
 ## Unreleased — 2026-12-10
 
 - Add Laravel AI TypeSafe classification, Pi search judging, and a Jev comparison demo with pinned sources, host/configuration requirements, and explicit untested and license limitations.

@@ -73,6 +73,10 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-13（main）
+
+新增 ontology-anything（368★）与 AIP（105★），目录共 411 项。分别核验 OpenRouter Jev 抽取判断和 TypeSafe 流程决策链；仅审核源码，未实测。[审核与使用条件](docs/discovery/2026-12-13.md)
+
 ## 每日发现：2026-12-10（main）
 
 新增 Laravel AI SDK（1302★）、Pi 编码工具集（104★）与 Jev 分类对比演示（101★），目录共 409 项。均为源码审核、未实测；演示项目的 README 和许可证完整性限制见审核记录。[审核与使用条件](docs/discovery/2026-12-10.md)

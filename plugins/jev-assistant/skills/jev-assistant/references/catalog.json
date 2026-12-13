@@ -21171,6 +21171,180 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "ontology-anything-jev",
+      "kind": "tool",
+      "category": "knowledge-graph",
+      "description": "ontology-anything 从文本和媒体提取实体与关系，可经 OpenRouter 调用 Jev 辅助段落路由、实体分类和关系判断。",
+      "distribution": "external",
+      "repository": "gogoymh/ontology-anything",
+      "url": "https://github.com/gogoymh/ontology-anything",
+      "version": "e8d4632147404921a1324033c750ca2204e49691",
+      "revision": "e8d4632147404921a1324033c750ca2204e49691",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-13",
+      "requires": [
+        "从源码安装需要 Rust/Cargo，或使用上游发布的二进制；视频处理另需 ffmpeg。固定提交的包版本为 0.1.0，按其上游说明配置。",
+        "在线路径需要服务端或本地运行环境的 OPENROUTER_API_KEY；示例配置启用 Decisions API，决策模型为 typesafe/jev-1.14，另有普通模型负责生成或媒体处理。"
+      ],
+      "usageUrl": "https://github.com/gogoymh/ontology-anything/blob/e8d4632147404921a1324033c750ca2204e49691/README.md#L79",
+      "usageNote": "离线结构化解析可不调用模型；在线文本或媒体可能发送到 OpenRouter。Jev 判断经 /api/alpha/decisions 发起，接口被禁用、不可用或失败时可能跳过判断并继续使用普通模型结果，不能把完成抽取视作已经 Jev 验证。内置 Skill 安装功能会写入代理技能目录，市场本次仅登记依赖运行器的工具组合。未安装、运行抽取/基准或调用模型；准确率、费用、零错误率等上游指标没有被复测。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify Apache-2.0.",
+      "github": {
+        "repositoryId": 1485352195,
+        "owner": "gogoymh",
+        "stars": 368,
+        "createdAt": "2026-12-06T03:33:08Z",
+        "pushedAt": "2026-12-12T13:47:52Z",
+        "updatedAt": "2026-12-12T23:51:17Z",
+        "checkedAt": "2026-12-13T00:10:41.636487+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/gogoymh/ontology-anything/blob/e8d4632147404921a1324033c750ca2204e49691/config.example.toml#L35",
+          "summary": "示例配置使用 OpenRouter、OPENROUTER_API_KEY 和 Jev 1.14 决策模型。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/gogoymh/ontology-anything/blob/e8d4632147404921a1324033c750ca2204e49691/src/provider/openrouter.rs#L350",
+          "summary": "构造 OpenRouter Decisions API 地址。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/gogoymh/ontology-anything/blob/e8d4632147404921a1324033c750ca2204e49691/src/provider/openrouter.rs#L358",
+          "summary": "序列化状态与类型化问题，以 Bearer 凭据实际 POST 到决策接口。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/gogoymh/ontology-anything/blob/e8d4632147404921a1324033c750ca2204e49691/src/pipeline/mod.rs#L157",
+          "summary": "默认策略注册为 grounded_v17。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/gogoymh/ontology-anything/blob/e8d4632147404921a1324033c750ca2204e49691/src/pipeline/grounded_v17/mod.rs#L311",
+          "summary": "默认策略的 Jev 请求委托给共享调用实现。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/gogoymh/ontology-anything/blob/e8d4632147404921a1324033c750ca2204e49691/src/pipeline/grounded_v14/mod.rs#L238",
+          "summary": "共享实现实际调用提供方，记录结果用量；失败时返回 None。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/gogoymh/ontology-anything/blob/e8d4632147404921a1324033c750ca2204e49691/src/pipeline/grounded_v17/mod.rs#L455",
+          "summary": "关系评估构造 Jev 请求并消费其回答。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/gogoymh/ontology-anything/blob/e8d4632147404921a1324033c750ca2204e49691/src/provider/openrouter.rs#L626",
+          "summary": "禁用或标记为不可用时跳过后续 Decisions API 请求。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/gogoymh/ontology-anything/blob/e8d4632147404921a1324033c750ca2204e49691/README.md#L79",
+          "summary": "上游列出离线、在线、媒体处理及运行器安装方式。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/gogoymh/ontology-anything/blob/e8d4632147404921a1324033c750ca2204e49691/LICENSE#L2",
+          "summary": "固定提交根许可证为 Apache-2.0。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "aip-typesafe-procedures",
+      "kind": "tool",
+      "category": "automation",
+      "description": "AIP 流程运行器把 Decide 步骤转为 TypeSafe 的 Noul、Choice 和 Score 请求，并将回答写回流程状态与运行记录。",
+      "distribution": "external",
+      "repository": "zach-blumenfeld/aip",
+      "url": "https://github.com/zach-blumenfeld/aip",
+      "version": "fc820df6772c4abd76b709b251743a2471929584",
+      "revision": "fc820df6772c4abd76b709b251743a2471929584",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-13",
+      "requires": [
+        "固定源码版本为 0.9.0，要求 Python >=3.14，依赖 typesafe-sdk >=0.7.1；按固定版本运行文档配置客户端和记录服务。",
+        "决策凭据使用 AIP_DECISION_MODEL_KEY，或上游 aip config 的决策模型设置；AIP_DECISION_MODEL 可覆盖默认 https://api.typesafe.ai。该适配器不读取 TYPESAFE_API_KEY。"
+      ],
+      "usageUrl": "https://github.com/zach-blumenfeld/aip/blob/fc820df6772c4abd76b709b251743a2471929584/docs/running.md#L14",
+      "usageNote": "上游安装器会安装运行器、设置本地记录服务并向检测到的代理安装 Skill。Decide 会把指定读取状态及可选历史交给决策模型，记录回答；未配置或调用失败时，该步骤失败，不能把另行使用 Task_Agent 的路径当作 Jev 结果。流程还可以执行脚本或调用其他模型，配置本地服务后可保存运行记录。本次未安装、启动服务、执行流程/脚本或调用模型，也未验证基准结果与权限行为。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify Apache-2.0.",
+      "github": {
+        "repositoryId": 1240232665,
+        "owner": "zach-blumenfeld",
+        "stars": 105,
+        "createdAt": "2026-05-15T22:52:00Z",
+        "pushedAt": "2026-12-11T20:16:02Z",
+        "updatedAt": "2026-12-12T23:33:35Z",
+        "checkedAt": "2026-12-13T00:10:41.636487+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/zach-blumenfeld/aip/blob/fc820df6772c4abd76b709b251743a2471929584/src/aip/model/typesafe.py#L32",
+          "summary": "决策适配器默认使用 TypeSafe 原生服务。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zach-blumenfeld/aip/blob/fc820df6772c4abd76b709b251743a2471929584/src/aip/model/typesafe.py#L31",
+          "summary": "决策凭据来自 AIP 专用环境变量。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zach-blumenfeld/aip/blob/fc820df6772c4abd76b709b251743a2471929584/src/aip/model/typesafe.py#L36",
+          "summary": "Decide 的问题映射为 SDK Noul、Choice 和 Score。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zach-blumenfeld/aip/blob/fc820df6772c4abd76b709b251743a2471929584/src/aip/model/typesafe.py#L116",
+          "summary": "创建 TypeSafe SDK 客户端并实际调用 system_one。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zach-blumenfeld/aip/blob/fc820df6772c4abd76b709b251743a2471929584/src/aip/model/typesafe.py#L63",
+          "summary": "服务回答映射为运行器的类型化对象及概率。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zach-blumenfeld/aip/blob/fc820df6772c4abd76b709b251743a2471929584/src/aip/sdk.py#L695",
+          "summary": "客户端按配置创建适配器并交给流程引擎。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zach-blumenfeld/aip/blob/fc820df6772c4abd76b709b251743a2471929584/src/aip/model/engine.py#L407",
+          "summary": "流程引擎调用适配器，检查回答并写入步骤状态和记录。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zach-blumenfeld/aip/blob/fc820df6772c4abd76b709b251743a2471929584/docs/running.md#L328",
+          "summary": "上游说明决策模型设置、缺失与失败语义。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zach-blumenfeld/aip/blob/fc820df6772c4abd76b709b251743a2471929584/pyproject.toml#L7",
+          "summary": "依赖清单提供 Python 要求与 TypeSafe SDK 版本下界。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/zach-blumenfeld/aip/blob/fc820df6772c4abd76b709b251743a2471929584/LICENSE#L1",
+          "summary": "固定提交根许可证为 Apache-2.0。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }
