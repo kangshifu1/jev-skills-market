@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-17
+
+- Add the Vercel Python TypeSafe provider and Mobilerun Jev action selector with pinned call chains, runtime requirements, experimental-interface notes and explicit license recognition metadata.
+
 ## Unreleased — 2026-12-13
 
 - Add ontology-anything and AIP with pinned Jev call chains, runtime/configuration requirements, and distinct fallback/failure semantics; keep both source-reviewed and untested.

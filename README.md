@@ -73,6 +73,10 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-17（main）
+
+新增 Vercel AI SDK for Python（214★）和 Mobilerun Agents（490★），目录共 413 项。均为固定源码审核、未实测；实验性接口、手机运行条件及许可证识别差异见审核记录。[审核与使用条件](docs/discovery/2026-12-17.md)
+
 ## 每日发现：2026-12-13（main）
 
 新增 ontology-anything（368★）与 AIP（105★），目录共 411 项。分别核验 OpenRouter Jev 抽取判断和 TypeSafe 流程决策链；仅审核源码，未实测。[审核与使用条件](docs/discovery/2026-12-13.md)

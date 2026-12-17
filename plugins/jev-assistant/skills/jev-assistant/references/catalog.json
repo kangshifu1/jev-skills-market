@@ -21345,6 +21345,180 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "vercel-ai-python-typesafe",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Vercel AI SDK for Python 的 TypeSafe 提供方通过异步 SDK 调用 Jev，将实验性 predicate、choice 和 score 问题转换为原生决策请求。",
+      "distribution": "external",
+      "repository": "vercel-labs/ai-python",
+      "url": "https://github.com/vercel-labs/ai-python",
+      "version": "7cf9dea35661485d822f23ebb460878e683a20f1",
+      "revision": "7cf9dea35661485d822f23ebb460878e683a20f1",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-17",
+      "requires": [
+        "需要 Python >=3.12 与 ai 的 typesafe 可选依赖；固定依赖范围为 typesafe-sdk >=0.7.5,<1。上游仍标记为公开测试版。",
+        "在服务端配置 TYPESAFE_API_KEY；使用 TypeSafeProvider 和 Jev 模型（上游示例为 jev-latest），通过 ai.ops.experimental.decide 发起请求。"
+      ],
+      "usageUrl": "https://github.com/vercel-labs/ai-python/blob/7cf9dea35661485d822f23ebb460878e683a20f1/docs/ai-python/content/docs/reference/ai.providers/typesafe/index.mdx#L10",
+      "usageNote": "该提供方实现决策操作；predicate 在线路格式中映射为 noul，返回值再转回框架回答类型。图像示例会读取图片并向服务发送内容，使用前需核对所选模型的能力。固定版本的 probe 按模型列表检查成员，可能拒绝 API 实际接受但未列出的版本。本次未安装依赖、执行示例或调用推理，也未确认发行包与固定提交完全一致。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub reports NOASSERTION; the pinned LICENSE notice and pyproject.toml declare Apache-2.0. The API recognition result is preserved separately.",
+      "github": {
+        "repositoryId": 1135322438,
+        "owner": "vercel-labs",
+        "stars": 214,
+        "createdAt": "2026-01-16T00:02:23Z",
+        "pushedAt": "2026-12-16T23:31:35Z",
+        "updatedAt": "2026-12-16T23:30:08Z",
+        "checkedAt": "2026-12-17T00:01:25.540428+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/vercel-labs/ai-python/blob/7cf9dea35661485d822f23ebb460878e683a20f1/src/ai/providers/typesafe/provider.py#L31",
+          "summary": "提供方默认使用 TypeSafe 原生服务及服务端 TYPESAFE_API_KEY。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/ai-python/blob/7cf9dea35661485d822f23ebb460878e683a20f1/src/ai/providers/typesafe/provider.py#L85",
+          "summary": "延迟创建异步 TypeSafe SDK 客户端。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/ai-python/blob/7cf9dea35661485d822f23ebb460878e683a20f1/src/ai/providers/typesafe/provider.py#L96",
+          "summary": "提供方绑定到原生 System One 协议实现。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/ai-python/blob/7cf9dea35661485d822f23ebb460878e683a20f1/src/ai/providers/typesafe/protocol.py#L90",
+          "summary": "predicate 问题转换为 TypeSafe noul。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/ai-python/blob/7cf9dea35661485d822f23ebb460878e683a20f1/src/ai/providers/typesafe/protocol.py#L101",
+          "summary": "实际提交状态、问题和模型 ID，并处理类型化回答。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/ai-python/blob/7cf9dea35661485d822f23ebb460878e683a20f1/examples/models/typesafe/decisions_images.py#L34",
+          "summary": "上游示例将 Jev 与 TypeSafeProvider 接入实验性 decide 入口。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/ai-python/blob/7cf9dea35661485d822f23ebb460878e683a20f1/docs/ai-python/content/docs/reference/ai.providers/typesafe/index.mdx#L8",
+          "summary": "文档说明可选依赖、提供方使用及 probe 限制。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/ai-python/blob/7cf9dea35661485d822f23ebb460878e683a20f1/pyproject.toml#L28",
+          "summary": "固定依赖清单提供 Python 要求与 SDK 可选依赖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/ai-python/blob/7cf9dea35661485d822f23ebb460878e683a20f1/README.md#L6",
+          "summary": "项目公开标记为测试版。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/ai-python/blob/7cf9dea35661485d822f23ebb460878e683a20f1/LICENSE#L3",
+          "summary": "根许可证声明 Apache-2.0，与 GitHub NOASSERTION 识别值分别记录。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "mobilerun-agents-jev",
+      "kind": "tool",
+      "category": "automation",
+      "description": "Mobilerun Agents 将可用手机操作编码为 Choice，通过原生 TypeSafe Jev 选择下一步；可选截图和 Box 定位用于视觉操作。",
+      "distribution": "external",
+      "repository": "droidrun/mobilerun-agents",
+      "url": "https://github.com/droidrun/mobilerun-agents",
+      "version": "b51c95187f106ab621463df42c809dfac2485556",
+      "revision": "b51c95187f106ab621463df42c809dfac2485556",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-17",
+      "requires": [
+        "固定源码包版本为 0.1.0，需要 Python >=3.11,<3.14、mobilerun 1.x、mobilerun-core 2.x、mobilerun-sdk 6.x 及 typesafe-sdk >=0.7.5，并具备可用的设备后端。",
+        "使用 TYPESAFE_API_KEY 或宿主保存的 TypeSafe 凭据，按上游 agent CLI 指南建立 typesafe 决策配置；该版本 CLI 的决策配置不接受任意模型 ID 或 reasoning 参数。"
+      ],
+      "usageUrl": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/cli/agent/README.md#L22",
+      "usageNote": "选择器构造候选并提供 abstain；弃选或低于阈值可返回未完成，是否委派由另行配置的选择器策略决定。开启视觉时屏幕内容可能发送至模型，任务可执行手机点击、输入等操作并产生服务费用。上游说明连接已有云手机本身不会自动询问批准，不能据目录收录认定运行授权。截图/定位使用图像请求头，未进行设备或模型实测；本次未安装包、登录云手机、连接设备、获取截图或执行操作。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT.",
+      "github": {
+        "repositoryId": 1374280231,
+        "owner": "droidrun",
+        "stars": 490,
+        "createdAt": "2026-09-17T10:41:01Z",
+        "pushedAt": "2026-12-11T20:21:37Z",
+        "updatedAt": "2026-12-16T22:01:31Z",
+        "checkedAt": "2026-12-17T00:01:25.540428+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/typesafe.py#L83",
+          "summary": "把可用动作转换为 Choice 候选，并加入弃选项。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/typesafe.py#L134",
+          "summary": "实际创建原生 TypeSafe 客户端并提交动作决策请求。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/typesafe.py#L115",
+          "summary": "符合条件时加入 Box 定位问题，并发送处理后的截图。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/base.py#L227",
+          "summary": "动作选择器调用决策模型并处理其结果。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/base.py#L279",
+          "summary": "选择器按阈值和弃选结果返回未完成状态。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/loader.py#L93",
+          "summary": "配置加载器创建 TypeSafe 决策选择器。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/cli/agent/README.md#L42",
+          "summary": "上游说明 Jev 配置、凭据入口和 CLI 限制。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/README.md#L14",
+          "summary": "基本选择器的弃选语义与另行组合的委派策略分开说明。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/pyproject.toml#L10",
+          "summary": "固定清单声明 Python 范围、Mobilerun 运行时和 TypeSafe SDK 依赖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/LICENSE#L1",
+          "summary": "根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }
