@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-18
+
+- Add open-annie with a pinned transcript-to-avatar Jev call chain, explicit preview/replay and fallback semantics, and separate code and asset license scope.
+
 ## Unreleased — 2026-12-17
 
 - Add the Vercel Python TypeSafe provider and Mobilerun Jev action selector with pinned call chains, runtime requirements, experimental-interface notes and explicit license recognition metadata.

@@ -73,6 +73,10 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-18（main）
+
+新增 open-annie（104★）语音角色应用，目录共 414 项。核验 Jev 转录判断与角色动作链；仅审核源码，未实测，预览/回放和素材许可证范围已注明。[审核与使用条件](docs/discovery/2026-12-18.md)
+
 ## 每日发现：2026-12-17（main）
 
 新增 Vercel AI SDK for Python（214★）和 Mobilerun Agents（490★），目录共 413 项。均为固定源码审核、未实测；实验性接口、手机运行条件及许可证识别差异见审核记录。[审核与使用条件](docs/discovery/2026-12-17.md)

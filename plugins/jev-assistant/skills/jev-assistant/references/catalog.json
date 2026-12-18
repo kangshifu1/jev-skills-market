@@ -21519,6 +21519,98 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "open-annie-jev-avatar",
+      "kind": "tool",
+      "category": "voice",
+      "description": "open-annie 是浏览器中的 3D 语音角色应用，经服务端调用 Jev，将对话转录转换为表情、动作和肢体语言选择。",
+      "distribution": "external",
+      "repository": "rehan-remade/open-annie",
+      "url": "https://github.com/rehan-remade/open-annie",
+      "version": "1a3aebfe32343b119263c8b7eba3b7cb1d4e4507",
+      "revision": "1a3aebfe32343b119263c8b7eba3b7cb1d4e4507",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-18",
+      "requires": [
+        "上游本地步骤使用 Python 3.12 和 broker/requirements.txt，静态前端通过 HTTP 服务载入；实时对话需要浏览器麦克风授权和 WebRTC。",
+        "实时模式需要服务端 OPENAI_API_KEY 与 TYPESAFE_API_KEY（配置也接受 ANNIE_ 前缀），并具有上游语音模型访问权限。JEV_MODEL 可覆盖默认 jev-latest；本次未核验语音或决策模型的在线可用性。"
+      ],
+      "usageUrl": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/broker/README.md#L50",
+      "usageNote": "无密钥预览使用脚本及本地规则，录制回放复用历史判断，都不能作为本次实时 Jev 测试。实时路径会向语音服务发送音频、向 TypeSafe 发送转录文本；无密钥、超时、限流或熔断时可回退本地规则。动作由代码按安装的片段及回答阈值筛选，效果和安全性未经本次验证。代码为 Apache-2.0，头像、动作及音频按 NOTICE 和素材清单各自授权，不能把根许可证覆盖到全部素材。本次未安装依赖、部署后端、启用麦克风、播放采集音频或调用模型；上游延迟和成本数据未复测。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX and LICENSE identify Apache-2.0 for code. NOTICE explicitly excludes assets from that blanket license and lists separate avatar, motion and audio terms.",
+      "github": {
+        "repositoryId": 1408565264,
+        "owner": "rehan-remade",
+        "stars": 104,
+        "createdAt": "2026-10-07T09:41:08Z",
+        "pushedAt": "2026-10-07T10:04:49Z",
+        "updatedAt": "2026-12-17T23:52:16Z",
+        "checkedAt": "2026-12-18T00:00:58.352301+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/broker/annie_broker/config.py#L70",
+          "summary": "服务端默认使用 TypeSafe 原生地址，配置 Jev 模型及环境凭据。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/broker/annie_broker/decide.py#L132",
+          "summary": "实际提交模型、状态和类型化问题，设置请求期限并解析回答。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/broker/annie_broker/app.py#L168",
+          "summary": "服务端决策入口连接到真实 Jev 客户端。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/packages/core/src/decide.js#L19",
+          "summary": "浏览器经后端提交转录判断，请求失败时回到本地规则。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/packages/core/src/instinct.js#L33",
+          "summary": "构造动作承诺 Noul 与动作、表情、反应等 Choice 问题。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/packages/core/src/annie.js#L79",
+          "summary": "角色控制器实际提交判断，并在结果处理中使用动作筛选规则。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/packages/core/src/instinct.js#L82",
+          "summary": "本地代码依据概率、承诺与可用动作决定是否产生提示。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/stage/stage.js#L36",
+          "summary": "页面分别选择录制回放、后端决策或本地规则模式。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/broker/README.md#L50",
+          "summary": "上游给出本地后端步骤、依赖和配置条件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/NOTICE#L6",
+          "summary": "素材使用独立条款，根代码许可证不覆盖全部资源。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/rehan-remade/open-annie/blob/1a3aebfe32343b119263c8b7eba3b7cb1d4e4507/LICENSE#L2",
+          "summary": "固定提交代码根许可证为 Apache-2.0。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }
