@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-19
+
+- Add Doppio with pinned native Jev decisions, desktop requirements and model-license scope; record the OpenDive contract mismatch and planned dsh-myintent integration as exclusions.
+
 ## Unreleased — 2026-12-18
 
 - Add open-annie with a pinned transcript-to-avatar Jev call chain, explicit preview/replay and fallback semantics, and separate code and asset license scope.

@@ -21611,6 +21611,103 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "doppio-jev-desktop",
+      "kind": "tool",
+      "category": "automation",
+      "description": "Doppio 是 macOS 桌面与语音助手，使用 Jev 对可见目标和操作候选作类型化选择，并将不确定情况交给已配置的推理服务。",
+      "distribution": "external",
+      "repository": "bigai-nlco/Doppio",
+      "url": "https://github.com/bigai-nlco/Doppio",
+      "version": "74f8d17ce55b0e2e27bd876209f8061b0e966a42",
+      "revision": "74f8d17ce55b0e2e27bd876209f8061b0e966a42",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-19",
+      "requires": [
+        "上游要求 macOS 14+；源码构建需 Xcode 16+ 与 uv。Python 控制器固定版本为 0.1.0，依赖范围为 Python >=3.11,<3.15。",
+        "按上游配置推理与决策端点；原生 Jev 示例为 model=jev-1.14.0、base_url=https://api.typesafe.ai/v1、key_env=DOPPIO_DECISION_KEY。语音流程另需识别与合成后端。"
+      ],
+      "usageUrl": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/README.md#L93",
+      "usageNote": "make setup 会安装依赖并创建缺失的私有配置文件。实际运行需要 macOS 辅助功能与屏幕/系统音频录制授权，可能读取屏幕并发送状态、截图到已配置模型，也可执行桌面输入。控制器检查候选与概率；不确定、不可用或格式错误时可转入推理处理，不能将升级结果算作 Jev 实测。代码根许可证为 MIT，Freefall 改编代码保留独立 MIT 通知；可选 VoxTurn 模型另有非商业条款。本次未安装、授予系统权限、启动桌面或语音会话、运行上游基准或调用模型，未验证操作正确性、权限防护及延迟。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT; the Freefall notice is MIT. The README identifies separate noncommercial terms for the optional VoxTurn model, not covered by the code license.",
+      "github": {
+        "repositoryId": 1500200357,
+        "owner": "bigai-nlco",
+        "stars": 130,
+        "createdAt": "2026-12-17T05:30:08Z",
+        "pushedAt": "2026-12-18T12:53:22Z",
+        "updatedAt": "2026-12-18T22:08:56Z",
+        "checkedAt": "2026-12-19T01:09:37.066381+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/README.md#L133",
+          "summary": "上游提供明确的原生 TypeSafe Jev 模型、地址与凭据配置示例。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/doppio/providers/choices.py#L31",
+          "summary": "决策提供方构造 model、state、questions 请求，并选择原生 systemone 路由。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/doppio/providers/http.py#L111",
+          "summary": "HTTP 实现使用配置地址和凭据实际提交请求。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/doppio/providers/gateway.py#L46",
+          "summary": "模型网关创建决策提供方并向其传递配置。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/doppio/providers/gateway.py#L68",
+          "summary": "网关的判断入口实际调用 Jev 提供方。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/doppio/domain/decisions.py#L74",
+          "summary": "回答必须匹配候选集合、概率分布及阈值，不能仅凭返回文本执行。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/doppio/providers/desktop.py#L157",
+          "summary": "桌面流程调用决策网关，收集已接受选择，并处理不确定或失败情况。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/doppio/__main__.py#L30",
+          "summary": "运行入口在 serve 模式创建桌面模型组合。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/pyproject.toml#L5",
+          "summary": "固定依赖清单声明 Python 范围与运行依赖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/README.md#L248",
+          "summary": "可选语音模型使用独立的非商业条款。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/mac/Resources/Freefall-LICENSE.txt#L1",
+          "summary": "改编 Freefall 代码的 MIT 通知保留在独立文件。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/LICENSE#L1",
+          "summary": "固定提交代码根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }

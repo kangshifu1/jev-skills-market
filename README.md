@@ -73,6 +73,10 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-19（main）
+
+新增 Doppio（130★）macOS 桌面助手，目录共 415 项。核验 Jev 配置、请求与结果处理链；仅审核源码，未实测，系统权限及可选模型条款已注明。[审核与使用条件](docs/discovery/2026-12-19.md)
+
 ## 每日发现：2026-12-18（main）
 
 新增 open-annie（104★）语音角色应用，目录共 414 项。核验 Jev 转录判断与角色动作链；仅审核源码，未实测，预览/回放和素材许可证范围已注明。[审核与使用条件](docs/discovery/2026-12-18.md)
