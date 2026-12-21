@@ -1,0 +1,3949 @@
+{
+  "date": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "marketBaseCommit": "9934148fb6e3cc803d7573e5c5c4e301e9fa0339",
+  "remoteMainAtStart": "9934148fb6e3cc803d7573e5c5c4e301e9fa0339",
+  "search": {
+    "checkedAt": "2026-12-21T00:07:28.614256+00:00",
+    "sort": "updated",
+    "order": "desc",
+    "queries": [
+      {
+        "query": "jev in:name,description stars:>100 archived:false is:public",
+        "total_count": 204,
+        "pages": [
+          100,
+          100,
+          4
+        ]
+      },
+      {
+        "query": "\"typesafe.ai\" in:readme stars:>100 archived:false is:public",
+        "total_count": 197,
+        "pages": [
+          100,
+          97
+        ]
+      },
+      {
+        "query": "\"typesafe-ai\" in:readme stars:>100 archived:false is:public",
+        "total_count": 197,
+        "pages": [
+          100,
+          97
+        ]
+      },
+      {
+        "query": "\"jev\" \"system one\" in:readme stars:>100 archived:false is:public",
+        "total_count": 233,
+        "pages": [
+          100,
+          100,
+          33
+        ]
+      },
+      {
+        "query": "org:typesafe-ai stars:>100 archived:false is:public",
+        "total_count": 4,
+        "pages": [
+          4
+        ]
+      },
+      {
+        "query": "\"jev-latest\" in:readme stars:>100 archived:false is:public",
+        "total_count": 108,
+        "pages": [
+          100,
+          8
+        ]
+      },
+      {
+        "query": "\"typesafe_sdk\" in:readme stars:>100 archived:false is:public",
+        "total_count": 46,
+        "pages": [
+          46
+        ]
+      }
+    ],
+    "keywordCandidates": 426,
+    "supplementaryMetadataRequests": 3,
+    "supplementarySources": [
+      {
+        "repository": "kydlikebtc/awesome-jev",
+        "revision": "30b872989603e31eb0585cbf8d3cfd91bee81840",
+        "path": "catalog.json"
+      },
+      {
+        "repository": "valentynkit/awesome-jev-typesafe",
+        "revision": "cc0fd2877a85329f86a4a50d0ed15ac3faa44313",
+        "path": "data/stars/2026-12-20.json"
+      }
+    ],
+    "supplementaryDuplicates": [
+      {
+        "repository": "shengjidaguai-china/goutoujunshi-chat",
+        "id": 1383161277,
+        "stars": 798,
+        "duplicate": true,
+        "archived": false
+      },
+      {
+        "repository": "devagrawal09/stanley-code",
+        "id": 1374632146,
+        "stars": 120,
+        "duplicate": true,
+        "archived": false
+      }
+    ],
+    "supplementaryUnavailable": [
+      {
+        "repository": "usenotra/notra",
+        "unavailable": "GitHub API 404"
+      }
+    ],
+    "uniqueCandidates": 427,
+    "alreadyRepresentedCount": 280,
+    "refreshedDefaultBranchHeads": 90,
+    "commitComparisons": 41,
+    "comparisonLimit": "Large GitHub compares may cap at 300 files; prior evidence and targeted source review retained."
+  },
+  "addedCount": 2,
+  "excludedCount": 145,
+  "added": [
+    {
+      "id": "localix-cli-jev",
+      "kind": "tool",
+      "category": "automation",
+      "description": "Localix CLI（llx）通过 OpenRouter 调用 Jev，提供 stdin/文件的类型化判断，并可为编码任务提供运行建议。",
+      "distribution": "external",
+      "repository": "localixai/localix-cli",
+      "url": "https://github.com/localixai/localix-cli",
+      "version": "22475f5878f287027390c4c0fd698ed5cac633fd",
+      "revision": "22475f5878f287027390c4c0fd698ed5cac633fd",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-21",
+      "requires": [
+        "面向 macOS 和 Linux；固定工作区版本为 0.11.1，源码构建要求 Rust 1.89，npm 分发入口要求 Node.js 18+。具体安装方式见上游 Quick start。",
+        "Jev 判断需要 OpenRouter 凭据；默认决策模型为 ~typesafe/jev-latest。启用运行建议时，任务也会走该决策提供方；主编码模型另按宿主配置。"
+      ],
+      "usageUrl": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/README.md#L42",
+      "usageNote": "llx decide 将 stdin 或指定文件内容作为状态发送给决策模型。配置 OpenRouter key 后，--reasoning auto 的建议功能也可能发起 Jev 请求；上游提供 --no-advice / LLX_NO_ADVICE=1 关闭建议。程序本身可执行编码工具和插件，本次只核验决策调用链，未安装、运行命令、启用插件或调用模型，也未验证沙箱、性能和计费行为。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root license file identify MIT.",
+      "github": {
+        "repositoryId": 634675322,
+        "owner": "localixai",
+        "stars": 384,
+        "createdAt": "2023-04-30T22:04:58Z",
+        "pushedAt": "2026-12-20T22:50:27Z",
+        "updatedAt": "2026-12-20T23:47:03Z",
+        "checkedAt": "2026-12-21T00:07:28.614256+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/apps/server/src/providers.rs#L64",
+          "summary": "默认决策模型为 ~typesafe/jev-latest。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/apps/server/src/providers/deciding.rs#L46",
+          "summary": "提供方使用 OpenRouter 凭据创建 System One 决策客户端。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/packages/providers/openrouter/src/client.rs#L18",
+          "summary": "OpenRouter 客户端配置实际服务地址。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/packages/providers/openrouter/src/system_one.rs#L43",
+          "summary": "构造 model/state/questions 并调用 /systemone，读取 answers。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/apps/server/src/commands/decide.rs#L70",
+          "summary": "CLI 命令实际提交输入和问题。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/README.md#L117",
+          "summary": "上游说明 decide、默认建议和关闭建议的方式。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/Cargo.toml#L46",
+          "summary": "固定工作区声明版本和构建工具链。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/LICENSE#L1",
+          "summary": "根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "ai-chatbot-framework-jev",
+      "kind": "tool",
+      "category": "assistant",
+      "description": "AI Chatbot Framework 通过 TypeSafe 原生接口或 OpenRouter 提供 Jev 决策模型，供代理的 decide 工具处理布尔、选择和评分问题。",
+      "distribution": "external",
+      "repository": "alfredfrancis/ai-chatbot-framework",
+      "url": "https://github.com/alfredfrancis/ai-chatbot-framework",
+      "version": "fa069afdca4317c6d93568a37e3d6c14e42405a2",
+      "revision": "fa069afdca4317c6d93568a37e3d6c14e42405a2",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-21",
+      "requires": [
+        "固定后端版本为 2.0.0b2，需要 Python >=3.12；完整应用按上游 Quick start 或 Docker 部署说明准备数据库、任务服务和沙箱依赖。",
+        "在 Settings → Models 配置 typesafe 提供方及其 key，并选择 jev-latest；OpenRouter 路径使用对应凭据和 typesafe/jev-latest。服务端配置也可通过 ACF_MODELS_FILE 声明 kind=decision。"
+      ],
+      "usageUrl": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/README.md#L406",
+      "usageNote": "decide 工具发送传入状态、类型化问题和可选图片，调用会进入用量记录，并受预算检查约束。整个框架还具有代理工具、文件、任务调度和应用连接能力，不能把单个决策提供方的核验扩展为全部功能或隔离机制已验证。本次未部署、登录、处理聊天或个人文件、调用模型或运行上游测试。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root license file identify MIT.",
+      "github": {
+        "repositoryId": 76678740,
+        "owner": "alfredfrancis",
+        "stars": 2189,
+        "createdAt": "2016-12-16T19:10:56Z",
+        "pushedAt": "2026-12-20T21:53:19Z",
+        "updatedAt": "2026-12-18T19:55:53Z",
+        "checkedAt": "2026-12-21T00:07:28.614256+00:00",
+        "defaultBranch": "master",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/acf/decisions.py#L59",
+          "summary": "提供方定义包含 TypeSafe 原生地址和路径。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/acf/decisions.py#L206",
+          "summary": "构造带状态和类型化问题的原生请求。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/acf/decisions.py#L223",
+          "summary": "实际提交请求并验证回答。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/acf/decisions.py#L236",
+          "summary": "回答后记录决策用量，调用前检查预算。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/acf/system_mcp.py#L212",
+          "summary": "代理的 decide 工具连接到决策提供方。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/README.md#L464",
+          "summary": "上游给出 TypeSafe/OpenRouter Jev 的配置与模型 ID。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/pyproject.toml#L5",
+          "summary": "固定后端依赖清单声明运行版本。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/License.txt#L1",
+          "summary": "根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "repository": "12britz/awesome-free-models",
+      "stars": 3362,
+      "revision": "7434e23bf556348624b56513619f91a14754e65e",
+      "checkedAt": "2026-11-07T00:21:03.433757+00:00",
+      "evidenceUrl": "https://github.com/12britz/awesome-free-models/blob/ad5161feaaf5823a8e40133dba1e5f42d9916123/README.md",
+      "reason": "项目目录或资源链接；检查材料未显示目录自身调用 Jev，不仅凭列出 Jev 项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-06T09:13:12Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "af7b98729648453ba6b1a8836074835c28e061c1",
+      "changeReview": {
+        "base": "2d828e73905cf18d5b03a9ec20ff89be925d443f",
+        "head": "af7b98729648453ba6b1a8836074835c28e061c1",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "nowork-studio/awesome-ai-startups",
+      "stars": 243,
+      "revision": "015d71674a4656cc3e659cb282e763a352946986",
+      "checkedAt": "2026-11-07T00:21:25.240269+00:00",
+      "evidenceUrl": "https://github.com/nowork-studio/awesome-ai-startups/blob/015d71674a4656cc3e659cb282e763a352946986/README.md",
+      "reason": "创业项目资源清单中的链接，未核实该目录自身调用 Jev；仅提及或收集项目不满足此前实际接入条件。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T17:13:06Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "a4e22402378cae6c4c66d70fbaac78b460b73c45",
+      "changeReview": {
+        "base": "472af57e303e9d3cdef97054b92239d7ac2d31be",
+        "head": "a4e22402378cae6c4c66d70fbaac78b460b73c45",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "JustVugg/colibri",
+      "stars": 57295,
+      "revision": "0a5504a1dc64f86fcd0fe7db298b0448c730e7e6",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/JustVugg/colibri/blob/0a5504a1dc64f86fcd0fe7db298b0448c730e7e6/README.md",
+      "reason": "README 展示本地推理引擎和 Jev 兼容接口，并指示将客户端切换到本地 base URL；未核实实际调用托管 TypeSafe Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T23:31:20Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "3f367b9bd0b426db1856948c0df94219e1b1a0b7",
+      "changeReview": {
+        "base": "2a89b1db88c2dac71d365c11385522da45e2e3b3",
+        "head": "3f367b9bd0b426db1856948c0df94219e1b1a0b7",
+        "filesInCompare": 85,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "LLMSecurity/awesome-agent-skills-security",
+      "stars": 313,
+      "revision": "24e766facdd3cdb2eb85d2c0ffc1fc20013ea7c7",
+      "checkedAt": "2026-11-07T00:21:19.090201+00:00",
+      "evidenceUrl": "https://github.com/LLMSecurity/awesome-agent-skills-security/blob/24e766facdd3cdb2eb85d2c0ffc1fc20013ea7c7/README.md",
+      "reason": "资源目录中列出 Jev 相关论文，未核实本仓库实际调用模型；不把论文提及当作集成。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T14:24:26Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "65e1401d9234eb50440929c4f565604db08bc310",
+      "changeReview": {
+        "base": "2523d7c8a4af0a7b9452a3abc0efa71d200de7fd",
+        "head": "65e1401d9234eb50440929c4f565604db08bc310",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "jiwidi/jiwo",
+      "stars": 319,
+      "revision": "e64d36227e02a36c0ea1bc3ec669003eb5a30c29",
+      "checkedAt": "2026-11-07T00:21:03.191864+00:00",
+      "evidenceUrl": "https://github.com/jiwidi/jiwo/blob/e64d36227e02a36c0ea1bc3ec669003eb5a30c29/README.md",
+      "reason": "README 和目录展示自有检查点、本地推理及 Jev 兼容服务；未核实实际调用托管 TypeSafe Jev，协议相同和排行榜引用不作为接入证据。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-10T18:44:55Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "typesafe-ai/system-one-adapter-python",
+      "stars": 412,
+      "revision": "e1d4cc938204b22fc5a3c3aca7044072fe3f712d",
+      "checkedAt": "2026-11-07T00:21:44.689139+00:00",
+      "evidenceUrl": "https://github.com/typesafe-ai/system-one-adapter-python/blob/e1d4cc938204b22fc5a3c3aca7044072fe3f712d/README.md",
+      "reason": "已检查材料展示本地替代实现、协议兼容或其他提供商适配；尚未核实此仓库直接调用真实 Jev 的能力，不按接入项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-15T04:43:51Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "e1d4cc938204b22fc5a3c3aca7044072fe3f712d"
+    },
+    {
+      "repository": "NirDiamant/GenAI_Agents",
+      "stars": 25327,
+      "revision": "1024ee0d4ca47b2fe36eadd669c57ad2353242bb",
+      "checkedAt": "2026-11-07T00:20:56.731754+00:00",
+      "evidenceUrl": "https://github.com/NirDiamant/GenAI_Agents/blob/1024ee0d4ca47b2fe36eadd669c57ad2353242bb/README.md",
+      "reason": "此前重新读取单步决策教程，实际加载 Qwen/Qwen3-1.7B 本地模型；文中 Jev 介绍不等于该教程调用 TypeSafe。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-24T09:20:28Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "263bf621682c51dadcf6efe9a5be1435ee6b9ae3",
+      "changeReview": {
+        "base": "1024ee0d4ca47b2fe36eadd669c57ad2353242bb",
+        "head": "263bf621682c51dadcf6efe9a5be1435ee6b9ae3",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "1c7/chinese-independent-developer",
+      "stars": 62847,
+      "revision": "de5a6555886534bdb1399cbe0f515dcfec9fe015",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/1c7/chinese-independent-developer/blob/ef9081136b49e2f931c248a8c62354d156e29ba7/README.md",
+      "reason": "仅项目、文章、招聘或资料中的提及，未核实当前仓库实际接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T22:37:34Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "732d7509dc32f0873b2f2701521ab394fc97bda2",
+      "changeReview": {
+        "base": "796f03281928462831c753a505cc4cc0293de40b",
+        "head": "732d7509dc32f0873b2f2701521ab394fc97bda2",
+        "filesInCompare": 4,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Carol-lyh/Jeveration",
+      "stars": 355,
+      "revision": "e0cc08bb8fa4a0c0c060cd189e55901010c2c92c",
+      "checkedAt": "2026-11-23T00:04:36.912179+00:00",
+      "evidenceUrl": "https://github.com/Carol-lyh/Jeveration/blob/e0cc08bb8fa4a0c0c060cd189e55901010c2c92c/README.md",
+      "reason": "固定源码加载 Qwen3.5 及项目自身权重，以联合决策生成图像。未核实 TypeSafe Jev API 调用。",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-11-23T10:54:14Z",
+      "currentDefaultHead": "cf74be36efe522bdf49adc3326fe233190731812"
+    },
+    {
+      "repository": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "stars": 26935,
+      "revision": "af6a61860c808bf3b38bbbb929992374088337a0",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/blob/f613760b0ecc1f1dc61da874d3fd10d3584385f7/README.md",
+      "reason": "DSH 插件资源清单；当前检查材料未核实目录自身调用 Jev，不混用被引用插件的能力或 Star 数。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T22:56:15Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "8bd945c8471e02fa23a103fc5f32cefac2e49a58",
+      "changeReview": {
+        "base": "edb224dca23869b2220cf6bc55975a50bf853256",
+        "head": "8bd945c8471e02fa23a103fc5f32cefac2e49a58",
+        "filesInCompare": 300,
+        "comparisonMayBeTruncated": true
+      }
+    },
+    {
+      "repository": "QwenAudio/Qwen-Audio-Jev",
+      "stars": 361,
+      "revision": "144576d77fe302426c5bb5edc6acbcd68ccd1635",
+      "checkedAt": "2026-12-03T00:07:19.253112+00:00",
+      "evidenceUrl": "https://github.com/QwenAudio/Qwen-Audio-Jev/blob/144576d77fe302426c5bb5edc6acbcd68ccd1635/README.md",
+      "reason": "开源音频决策模型和本地 PyTorch/HF 推理实现；未核实实际调用 TypeSafe Jev。",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-20T22:53:07Z",
+      "currentDefaultHead": "81a243e5750121b557b38aa12695d47154dfdae8",
+      "changeReview": {
+        "base": "935b4f8e332305b3cb7280d894b5e2407dc87bb8",
+        "head": "81a243e5750121b557b38aa12695d47154dfdae8",
+        "filesInCompare": 7,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "lobehub/lobe-icons",
+      "stars": 2823,
+      "revision": "55746b0b082258211121c70bd26e6878fd3bd292",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/lobehub/lobe-icons/blob/ea434b96e75813517b377825e01c0df61dee8836/README.md",
+      "reason": "AI 品牌图标资源库；已读 TypeSafeAI 模块只组合图标组件，未核实模型 API 调用，品牌图标不等于 Jev 集成。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-11T16:55:35Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "c71762f85b4eb965f369de91a1063cd5cebbd623",
+      "changeReview": {
+        "base": "5034719d101444e1e5931831bdc1a858c9111f8a",
+        "head": "c71762f85b4eb965f369de91a1063cd5cebbd623",
+        "filesInCompare": 8,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "amitshekhariitbhu/ai-engineering-course",
+      "stars": 880,
+      "revision": "8eccd652da1ba883b6f029b9891f58d4e806d6a7",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/amitshekhariitbhu/ai-engineering-course/blob/4c15712ac2d4808a6c7d4229b7126b59c7389ea8/README.md",
+      "reason": "Jev 相关课程、文章或实践笔记，未核实当前仓库实际接入模型。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T03:32:31Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "148b2370dae064ef8af46690b02a7901547a5eee",
+      "changeReview": {
+        "base": "8df17d5e0c564b9e7269b32cc5c8591a54ea6b52",
+        "head": "148b2370dae064ef8af46690b02a7901547a5eee",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "heyjunpenn/awesome-jev",
+      "stars": 1116,
+      "revision": "17643e10405982223b539a2c4e98a9934402adc6",
+      "checkedAt": "2026-11-07T00:21:30.132158+00:00",
+      "evidenceUrl": "https://github.com/heyjunpenn/awesome-jev/blob/119d8cf59d7faf059b4e09c12db2039f1d84ad61/README.md",
+      "reason": "项目、用例或演示资源目录；检查材料未显示目录自身实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-12T03:39:59Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "17643e10405982223b539a2c4e98a9934402adc6"
+    },
+    {
+      "repository": "yibie/awesome-jev",
+      "stars": 2697,
+      "revision": "354e9ecc528f8216772bf7d173491ae010499507",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/yibie/awesome-jev/blob/a11840b99144bc41af0e7017d63e038cb054ab34/README.md",
+      "reason": "项目目录或资源链接；检查材料未显示目录自身调用 Jev，不仅凭列出 Jev 项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-09T05:58:50Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "80ee53d9346feb46c7dc0009405960d0e87d1dfe",
+      "changeReview": {
+        "base": "61815bdf2295770c5f37bcfbb103d41577b6e411",
+        "head": "80ee53d9346feb46c7dc0009405960d0e87d1dfe",
+        "filesInCompare": 4,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "walidboulanouar/awesome-jev-use-cases",
+      "stars": 530,
+      "revision": "c70ef53c2cc80c21cf0d9ba06018195df60f6a27",
+      "checkedAt": "2026-11-07T00:21:01.319895+00:00",
+      "evidenceUrl": "https://github.com/walidboulanouar/awesome-jev-use-cases/blob/c70ef53c2cc80c21cf0d9ba06018195df60f6a27/README.md",
+      "reason": "项目、用例或演示资源目录；检查材料未显示目录自身实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-26T20:11:29Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "ollaya-dev/ollaya",
+      "stars": 1532,
+      "revision": "d3cf29fa9f68dc370860f914052e96a659afa785",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/ollaya-dev/ollaya/blob/d3cf29fa9f68dc370860f914052e96a659afa785/README.md",
+      "reason": "面向开放决策模型的本地/自托管服务；README 将 TypeSafe SDK 指向 localhost:11435 并选择开放模型，已读客户端也连接 Ollaya daemon。协议兼容不作为托管 Jev 接入证据。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-18T10:59:19Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "1fe5027dd5e01855527b75f73b44c499f6e998dc",
+      "changeReview": {
+        "base": "cd1022e9580770cfd18f34ab4703510130d08250",
+        "head": "1fe5027dd5e01855527b75f73b44c499f6e998dc",
+        "filesInCompare": 30,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "BOT-HARI-01/opendive",
+      "stars": 123,
+      "revision": "26b19480a0f2242c9326e4c28e0b4693c1092bc4",
+      "checkedAt": "2026-12-19T01:09:37.066381+00:00",
+      "evidenceUrl": "https://github.com/BOT-HARI-01/opendive/blob/26b19480a0f2242c9326e4c28e0b4693c1092bc4/src/core/decider.ts#L383",
+      "reason": "原生 Jev 分支虽指向 TypeSafe，但请求缺少官方必填 model/state/questions，且按顶层 output/answer/decision 解析而非 answers；错误会回退本地启发式。OpenRouter 分支未验证，暂不认定为已核实的 Jev 接入。",
+      "owner": "BOT-HARI-01",
+      "defaultBranch": "main",
+      "licenseSpdxId": "MIT",
+      "archived": false,
+      "repositoryId": 1497421966,
+      "responseEvidenceUrl": "https://github.com/BOT-HARI-01/opendive/blob/26b19480a0f2242c9326e4c28e0b4693c1092bc4/src/core/decider.ts#L417",
+      "contractCheck": {
+        "method": "static-source-and-current-official-schema-review",
+        "documentationUrl": "https://docs.typesafe.ai/api/system-one.md",
+        "checkedAt": "2026-12-19T01:09:37.066381+00:00",
+        "requestFieldsObserved": [
+          "question",
+          "kind",
+          "options",
+          "input",
+          "context"
+        ],
+        "requiredRequestFields": [
+          "model",
+          "state",
+          "questions"
+        ],
+        "documentedResponseField": "answers",
+        "upstreamCodeExecuted": false,
+        "liveApiCalled": false
+      },
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-19T07:09:50Z",
+      "currentDefaultHead": "83a6d0b8f60ea847ab7febfd25c73bd1b34aee1d",
+      "changeReview": {
+        "base": "26b19480a0f2242c9326e4c28e0b4693c1092bc4",
+        "head": "83a6d0b8f60ea847ab7febfd25c73bd1b34aee1d",
+        "filesInCompare": 46,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "RongleCat/awesome-grok-bot",
+      "stars": 538,
+      "revision": "e50ac2f8dd2f5fe83827bf2a2b9f70e50d893be1",
+      "checkedAt": "2026-11-07T00:20:51.087092+00:00",
+      "evidenceUrl": "https://github.com/RongleCat/awesome-grok-bot/blob/e50ac2f8dd2f5fe83827bf2a2b9f70e50d893be1/README.md",
+      "reason": "资源清单链接到独立 Jev 项目，未核实目录自身调用 Jev，不混用下游项目的能力和 Star 数。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-10T00:16:45Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "mode-io/vllm-jev",
+      "stars": 956,
+      "revision": "487ff7765a47e48b20fc2d48c14314fb28feaa51",
+      "checkedAt": "2026-11-07T00:21:37.736398+00:00",
+      "evidenceUrl": "https://github.com/mode-io/vllm-jev/blob/487ff7765a47e48b20fc2d48c14314fb28feaa51/README.md",
+      "reason": "新增内容为 Valen 本地模型适配、Kev 缓存及本地后端对比；接口路径 /v1/systemone 指向自托管服务，未核实实际调用 TypeSafe Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T23:52:27Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "9bc5e5eaa0eb4d3a55ecb73f7d79f49cc42eb33b",
+      "changeReview": {
+        "base": "dfc2eb0d00e043025eeb6e414ee09146a0fbc602",
+        "head": "9bc5e5eaa0eb4d3a55ecb73f7d79f49cc42eb33b",
+        "filesInCompare": 2,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "anbeime/skill",
+      "stars": 10627,
+      "revision": "2978c3e669b6259fa4626ba2c580899851043005",
+      "checkedAt": "2026-11-07T00:20:55.560271+00:00",
+      "evidenceUrl": "https://github.com/anbeime/skill/blob/806d8cf57fcf8437a520428db68983f21fda75a3/README.md",
+      "reason": "技能商店与项目清单引用多个 Jev 项目；未核实清单自身实际调用 Jev，不混用被引用项目的能力或 Star。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T02:10:20Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "60fa18127cb920bd747802815faa07a55b38600f",
+      "changeReview": {
+        "base": "90d826ea6ccaad54d28a9956f47550753df21943",
+        "head": "60fa18127cb920bd747802815faa07a55b38600f",
+        "filesInCompare": 300,
+        "comparisonMayBeTruncated": true
+      }
+    },
+    {
+      "repository": "awesome-opencode/awesome-opencode",
+      "stars": 11387,
+      "revision": "c125252fe11f2021c58545e705d4f69d5c6092f0",
+      "checkedAt": "2026-11-07T00:20:48.101342+00:00",
+      "evidenceUrl": "https://github.com/awesome-opencode/awesome-opencode/blob/a23b18eda5d062288cc3ba8f775cc6756dd77df7/README.md",
+      "reason": "OpenCode 项目资源清单，引用 Foreman、Jev Social 等独立项目；未核实清单自身调用 Jev，不混用被列项目的能力或 Star。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-17T09:13:43Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "b24c7a98de0bd53833148c666cafb383877e9dfb",
+      "changeReview": {
+        "base": "c125252fe11f2021c58545e705d4f69d5c6092f0",
+        "head": "b24c7a98de0bd53833148c666cafb383877e9dfb",
+        "filesInCompare": 3,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "AIAnytime/Awesome-MCP-Servers",
+      "stars": 104,
+      "revision": "4728b59e5b932f4dde622cb85f8ffe41b77aa1f0",
+      "checkedAt": "2026-12-18T00:00:58.352301+00:00",
+      "evidenceUrl": "https://github.com/AIAnytime/Awesome-MCP-Servers/blob/4728b59e5b932f4dde622cb85f8ffe41b77aa1f0/README.md#L5",
+      "sourceEvidenceUrl": "https://github.com/AIAnytime/Awesome-MCP-Servers/blob/4728b59e5b932f4dde622cb85f8ffe41b77aa1f0/directory-mcp/server.py#L19",
+      "reason": "MCP 服务器目录和参考实现；TypeSafe 相关命中仅为目录链接，目录 MCP 服务读取公开 JSON 做搜索，未核实其自身调用 Jev。",
+      "owner": "AIAnytime",
+      "defaultBranch": "main",
+      "licenseSpdxId": "MIT",
+      "archived": false,
+      "repositoryId": 947525399,
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-20T09:27:04Z",
+      "currentDefaultHead": "4728b59e5b932f4dde622cb85f8ffe41b77aa1f0"
+    },
+    {
+      "repository": "kyegomez/open-jev",
+      "stars": 168,
+      "revision": "93843ef288f3d35fd91263377c40b6f917d77da0",
+      "checkedAt": "2026-11-07T00:21:28.761470+00:00",
+      "evidenceUrl": "https://github.com/kyegomez/open-jev/blob/93843ef288f3d35fd91263377c40b6f917d77da0/README.md",
+      "reason": "上游明确这是随机权重的 PyTorch 研究重建，不是生产 Jev 模型；检查材料未核实 TypeSafe API 调用。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-21T01:47:12Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "Valen-Team/Valen",
+      "stars": 954,
+      "revision": "f6df4fdbc45bf44a4ffbebaeda53f5fe6e49b339",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/Valen-Team/Valen/blob/d52b87ff47bfecc4529bc484841a18a834452bd8/README.md",
+      "reason": "独立 Valen 模型及其本地/公开推理服务；当前 README 指向自身检查点并引用 Jev 研究，未核实托管 TypeSafe Jev 调用。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T16:12:50Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "35f673ac0ea571953fdc3bbc75348cf24392f958",
+      "changeReview": {
+        "base": "436b60d76436c431892801f592d38509756b5e16",
+        "head": "35f673ac0ea571953fdc3bbc75348cf24392f958",
+        "filesInCompare": 6,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "nokia-applied-research/AnyJev",
+      "stars": 1746,
+      "revision": "35311c58955716cb8955ce1368a665988bc63735",
+      "checkedAt": "2026-11-07T00:20:52.492964+00:00",
+      "evidenceUrl": "https://github.com/nokia-applied-research/AnyJev/blob/35311c58955716cb8955ce1368a665988bc63735/README.md",
+      "reason": "已检查材料展示本地开放模型、模型托管或协议兼容；未核实实际调用 TypeSafe Jev 的实现。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-21T20:30:58Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "hashgraph-online/awesome-codex-plugins",
+      "stars": 1708,
+      "revision": "e33a0e7cc958ed2065c9abb6aef95fc35c8ab607",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/hashgraph-online/awesome-codex-plugins/blob/40706766fd37c03ca624f5206741fef55dd2a684/README.md",
+      "reason": "项目目录或资源链接；检查材料未显示目录自身调用 Jev，不仅凭列出 Jev 项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T22:09:50Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "eb49dcf22f30ee051e22cbb91a909b1725b841e2",
+      "changeReview": {
+        "base": "0378fb6d154a91c1436e5e2297649a919e4d3087",
+        "head": "eb49dcf22f30ee051e22cbb91a909b1725b841e2",
+        "filesInCompare": 300,
+        "comparisonMayBeTruncated": true
+      }
+    },
+    {
+      "repository": "skJack/-lip-",
+      "stars": 457,
+      "revision": "c18736fca84a48faa536b800f5745b0cca45d756",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/skJack/-lip-/blob/c18736fca84a48faa536b800f5745b0cca45d756/README.md",
+      "reason": "学习演示与幻灯资料中的 Jev 讲解，未核实本仓库实际调用模型；演示中提到的独立产品不与本仓库混用能力或 Star 数。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-19T16:02:03Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "e0ca2249f792a9c6e79e758090ff65a23f94667b",
+      "changeReview": {
+        "base": "4e0a0e1aa0c9599307d20e7c45f0bb98e9bcc3ff",
+        "head": "e0ca2249f792a9c6e79e758090ff65a23f94667b",
+        "filesInCompare": 62,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "amitshekhariitbhu/ai-engineering-interview-questions",
+      "stars": 3959,
+      "revision": "abb35dbc088340e9800ba613f9a3587cfda17995",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions/blob/0be8994e151d45da30b024f2f791c57afe1b1813/README.md",
+      "reason": "仅项目、文章、招聘或资料中的提及，未核实当前仓库实际接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T03:32:35Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "4a68234927b8f0bbc7a62e4ade0ba4adbe128a22",
+      "changeReview": {
+        "base": "e8998e2af27e3ea85e529d7f78a04d6e675edba0",
+        "head": "4a68234927b8f0bbc7a62e4ade0ba4adbe128a22",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "OmniJev/OneJev",
+      "stars": 331,
+      "revision": "94a4147454bc4e8aba18fcb40c85d45e6fe87160",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/OmniJev/OneJev/blob/07ac2076120f45d99925437ff3922854d69f23ed/README.md",
+      "reason": "本地多模态模型；读取的官方 SDK 示例显式连接 localhost:8000，未把 SDK 或协议兼容当作托管 TypeSafe Jev 接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T10:12:49Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "56c3c1c39bd06718c756dc069d757fbb81ac63bd",
+      "changeReview": {
+        "base": "dc8fed15b5a6e98f42c0338e8b0f85379f621fa2",
+        "head": "56c3c1c39bd06718c756dc069d757fbb81ac63bd",
+        "filesInCompare": 2,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "caglarsu/ai-coders-library",
+      "stars": 102,
+      "revision": "4bb5ab07af66e093fb83f90f3d8ca42bffa5ceeb",
+      "checkedAt": "2026-12-21T00:07:28.614256+00:00",
+      "evidenceUrl": "https://github.com/caglarsu/ai-coders-library/blob/4bb5ab07af66e093fb83f90f3d8ca42bffa5ceeb/README.md#L25",
+      "reason": "编程工具与模型资源目录，未核实自身调用 Jev。",
+      "owner": "caglarsu",
+      "defaultBranch": "main",
+      "licenseSpdxId": "MIT",
+      "archived": false,
+      "repositoryId": 1471745501,
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-20T10:07:59Z",
+      "currentDefaultHead": "4bb5ab07af66e093fb83f90f3d8ca42bffa5ceeb"
+    },
+    {
+      "repository": "kevin-2023-code/Tech-Interview-Questions",
+      "stars": 274,
+      "revision": "85eedb86d477142d1e6817503f0bd3aa0da0b7f1",
+      "checkedAt": "2026-12-21T00:07:28.614256+00:00",
+      "evidenceUrl": "https://github.com/kevin-2023-code/Tech-Interview-Questions/blob/85eedb86d477142d1e6817503f0bd3aa0da0b7f1/README.md#L472",
+      "reason": "TypeSafe AI 作为面试公司分类出现，未核实实际 Jev/TypeSafe 集成。",
+      "owner": "kevin-2023-code",
+      "defaultBranch": "main",
+      "licenseSpdxId": "NOASSERTION",
+      "archived": false,
+      "repositoryId": 1366575779,
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-20T15:29:49Z",
+      "currentDefaultHead": "85eedb86d477142d1e6817503f0bd3aa0da0b7f1"
+    },
+    {
+      "repository": "Heman10x-NGU/Verdict-open-jev",
+      "stars": 122,
+      "revision": "30f15564821626ca5c1ad5b2638c4eb7078787dd",
+      "checkedAt": "2026-11-07T00:20:58.592994+00:00",
+      "evidenceUrl": "https://github.com/Heman10x-NGU/Verdict-open-jev/blob/30f15564821626ca5c1ad5b2638c4eb7078787dd/README.md",
+      "reason": "检查材料展示开放替代模型、协议相似或公开基准成绩，未核实此仓库实际请求 TypeSafe Jev 的入口。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-21T20:36:57Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "TheoLeeCJ/SemIf-OpenJev",
+      "stars": 5044,
+      "revision": "23cf1f39fc9534fe81437200959b6dfc7106e45a",
+      "checkedAt": "2026-11-07T00:20:56.863848+00:00",
+      "evidenceUrl": "https://github.com/TheoLeeCJ/SemIf-OpenJev/blob/23cf1f39fc9534fe81437200959b6dfc7106e45a/README.md",
+      "reason": "当前名称为 SemIf-OpenJev，README 仍说明这是开放模型的接口模式复现；检查材料引用公开 Jev 成绩，未核实真实 TypeSafe 调用路径。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-23T18:48:22Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "feder-cr/jev",
+      "stars": 950,
+      "revision": "2383312e05b4379aee3432140f44b06eaa53dddd",
+      "checkedAt": "2026-11-07T00:21:04.108242+00:00",
+      "evidenceUrl": "https://github.com/feder-cr/jev/blob/2383312e05b4379aee3432140f44b06eaa53dddd/README.md",
+      "reason": "README 展示本地 jevos 及对照结果；此前检查的 bench_servers.py 是通用服务器对比脚本，没有托管 TypeSafe 认证路径，未以 Jev 模型名称或协议兼容代替接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-18T16:09:35Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "ikaijua/Awesome-AITools",
+      "stars": 6454,
+      "revision": "44ab95b702e21736e6b8dcef004dafdf833d193f",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/ikaijua/Awesome-AITools/blob/8449df6f19f8a093530f0c85c05b838093f497ce/README.md",
+      "reason": "工具榜单、教程资源、论文或 RSS 中的提及，未核实当前仓库实际接入 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-19T15:43:48Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "da0ad5b7951b26004554e9d359059fccca2d70c9",
+      "changeReview": {
+        "base": "a997e7fef5747430377a6064492025adf8445725",
+        "head": "da0ad5b7951b26004554e9d359059fccca2d70c9",
+        "filesInCompare": 3,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "amitshekhariitbhu/ai-engineer-roadmap",
+      "stars": 539,
+      "revision": "cdacfebf1eca29f7b59695be9559d3e607370a92",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap/blob/1d25cdb187739cb7cb1ec8fbc649c1d9f5b914f0/README.md",
+      "reason": "热点、文章或学习路线中的提及，未核实当前仓库实际接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T03:32:27Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "b1e62dc4cc2326359d789ff8741e122d41a03dd8",
+      "changeReview": {
+        "base": "725515bc41a02d20f87729b9aa3c1e629fa28ff2",
+        "head": "b1e62dc4cc2326359d789ff8741e122d41a03dd8",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "undefined-ui/second-brain-os",
+      "stars": 1718,
+      "revision": "53aea8231aff3024352e21839dc08668f7ecc0b9",
+      "checkedAt": "2026-11-07T00:20:52.270403+00:00",
+      "evidenceUrl": "https://github.com/undefined-ui/second-brain-os/blob/53aea8231aff3024352e21839dc08668f7ecc0b9/README.md",
+      "reason": "README 标注等待 Jev 接入，替换指引中的 Jev import 仍为注释示例；未核实当前可用的 Jev 后端。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-03T21:52:55Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "jqueryscript/awesome-claude-code",
+      "stars": 576,
+      "revision": "eb21de0595a9b55aa22794e9976e7a319992f9df",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/jqueryscript/awesome-claude-code/blob/eb21de0595a9b55aa22794e9976e7a319992f9df/README.md",
+      "reason": "工具资源清单链接 TypeSafe Skill 与 Jev 项目，未核实目录自身调用模型，不混用被引用项目的能力。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-30T12:31:51Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "5f425db139fcaab2e715d9ff5f7acaa8ec84470f",
+      "changeReview": {
+        "base": "da84734dd1d77fbc669c69b6f96b0352473d7d94",
+        "head": "5f425db139fcaab2e715d9ff5f7acaa8ec84470f",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "kydlikebtc/awesome-jev",
+      "stars": 127,
+      "revision": "208703cb8623d74bb25a789c8826a6ed1d30509c",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/kydlikebtc/awesome-jev/blob/ce5006fbddd0f5e6142f63caca693ab9902ba974/README.md",
+      "reason": "项目、工具或插件资源目录；检查材料未显示目录自身实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T07:09:33Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "30b872989603e31eb0585cbf8d3cfd91bee81840",
+      "changeReview": {
+        "base": "a5f8ba54abb11345208092489f62d9ca2ec3abaf",
+        "head": "30b872989603e31eb0585cbf8d3cfd91bee81840",
+        "filesInCompare": 57,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "AnotiaWang/awesome-decision-models",
+      "stars": 794,
+      "revision": "a9e8453ea58d4b0589ed8caf5a71ea148817232f",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/AnotiaWang/awesome-decision-models/blob/05e7f7330f8113beff19cda0d60c35c441ec2bbc/README.md",
+      "reason": "决策模型、接口、论文和项目资源目录；未核实目录自身实际调用 Jev，不因收集模型链接而收录为接入工具。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-17T06:41:44Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "528922b7d29bf1daac9714051565cc030b4c5f1d",
+      "changeReview": {
+        "base": "bc1f678c22a864f54a4dc7d935d5a11252eeaf73",
+        "head": "528922b7d29bf1daac9714051565cc030b4c5f1d",
+        "filesInCompare": 2,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "DSXiangLi/DecryptPrompt",
+      "stars": 3452,
+      "revision": "208f1a8b41ff6803472f37660ba79ddf2cfe8b22",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/DSXiangLi/DecryptPrompt/blob/208f1a8b41ff6803472f37660ba79ddf2cfe8b22/README.md",
+      "reason": "论文与应用资料汇总中引用 Jev-Mem，未核实当前仓库实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-16T08:01:20Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "266b98713b771af679bf973933e29feca3d79891",
+      "changeReview": {
+        "base": "d89324be481c22947f1b3b06fb3e4205ab8f666e",
+        "head": "266b98713b771af679bf973933e29feca3d79891",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Xnhyacinth/Awesome-LLM-Long-Context-Modeling",
+      "stars": 2195,
+      "revision": "c3b9ed7059db9d279966818dbca8484a8da02f8f",
+      "checkedAt": "2026-11-07T00:21:35.536252+00:00",
+      "evidenceUrl": "https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling/blob/3d95d174d5a93e88963362baf67d712771187a40/README.md",
+      "reason": "长上下文论文与博客目录，引用 Jev-Mem 和 VideoJev 等研究；未核实目录自身实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T08:32:42Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "70ebf00be7fb86c3cb94ff001b6c4f75e17c5f08",
+      "changeReview": {
+        "base": "c3b9ed7059db9d279966818dbca8484a8da02f8f",
+        "head": "70ebf00be7fb86c3cb94ff001b6c4f75e17c5f08",
+        "filesInCompare": 20,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "OmniAI-Lab-CUHKSZ/REAL_JEV",
+      "stars": 314,
+      "revision": "5f17dbaf32bbf60dd3e6f5f65684acf4e1cdc71d",
+      "checkedAt": "2026-12-13T00:10:41.636487+00:00",
+      "evidenceUrl": "https://github.com/OmniAI-Lab-CUHKSZ/REAL_JEV/blob/5f17dbaf32bbf60dd3e6f5f65684acf4e1cdc71d/README.md#L107",
+      "reason": "论文及汇总结果；评估代码和问题数据尚未发布，未核实真实 Jev 调用入口。",
+      "owner": "OmniAI-Lab-CUHKSZ",
+      "defaultBranch": "main",
+      "licenseSpdxId": null,
+      "archived": false,
+      "repositoryId": 1435182063,
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-07T11:54:47Z",
+      "currentDefaultHead": "5f17dbaf32bbf60dd3e6f5f65684acf4e1cdc71d"
+    },
+    {
+      "repository": "diffusionstudio/editor",
+      "stars": 3693,
+      "revision": "af570c164a5d0ee961040feb1f8d1d40617c291d",
+      "checkedAt": "2026-11-07T00:20:50.427456+00:00",
+      "evidenceUrl": "https://github.com/diffusionstudio/editor/blob/af570c164a5d0ee961040feb1f8d1d40617c291d/README.md",
+      "reason": "README 将 typesafe.ai 作为宣传视频制作的示例目标站点；未核实编辑器本身调用 Jev，不以示例文本中的 URL 判定接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-18T22:14:04Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "tonyzedginidze/awesome-opensource-ai",
+      "stars": 5130,
+      "revision": "0ac29414f046c917d41aca1344845be9cf99ddbe",
+      "checkedAt": "2026-12-17T00:01:25.540428+00:00",
+      "evidenceUrl": "https://github.com/tonyzedginidze/awesome-opensource-ai/blob/0ac29414f046c917d41aca1344845be9cf99ddbe/README.md#L9",
+      "reason": "资源目录；历史比较无共同祖先，改为核对当前固定树、README 和目录校验器，仍未核实 TypeSafe 调用。",
+      "owner": "tonyzedginidze",
+      "defaultBranch": "main",
+      "licenseSpdxId": "CC0-1.0",
+      "archived": false,
+      "repositoryId": 1190778303,
+      "currentPushedAt": "2026-12-20T10:02:37Z",
+      "currentDefaultHead": "64140b8a814d3a52fa6b9c472e6d9166b2b1af5f",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "sourceEvidenceUrl": "https://github.com/tonyzedginidze/awesome-opensource-ai/blob/0ac29414f046c917d41aca1344845be9cf99ddbe/tools/validate_awesome.py#L20",
+      "changeReview": {
+        "base": "2e813c035b528b6be4c3ce6c9618fb8d46e2399b",
+        "head": "64140b8a814d3a52fa6b9c472e6d9166b2b1af5f",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "YSGStudyHards/Awesome-Tools",
+      "stars": 1235,
+      "revision": "cebed4c0fafc987c880734527342a7f521a7ec7c",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/YSGStudyHards/Awesome-Tools/blob/022df42b3f58f725cb65db5fb2b409baef51e5bd/README.md",
+      "reason": "工具目录中的引用，未核实目录自身实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T08:21:43Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "11c4738db59389c9c2a867e279412d615da22fa1",
+      "changeReview": {
+        "base": "f9ad5ba502cbf0891f4d2fdb9cb3cb0a7213a307",
+        "head": "11c4738db59389c9c2a867e279412d615da22fa1",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "cookiespiggy/agentic-rl",
+      "stars": 163,
+      "revision": "fcecdecd3aef7d0eca99be5c05be8af6792a12b7",
+      "checkedAt": "2026-11-07T00:21:19.316085+00:00",
+      "evidenceUrl": "https://github.com/cookiespiggy/agentic-rl/blob/fcecdecd3aef7d0eca99be5c05be8af6792a12b7/README.md",
+      "reason": "新评测工程的 README 明确比较本地 Encoder-only、Qwen LoRA 与关键词规则；未核实真实 TypeSafe Jev 调用，不将模型品牌介绍或本地判别实验当作托管接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-26T13:14:06Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "receptron/laya",
+      "stars": 1138,
+      "revision": "60d5ee6ef8e731646e8ca9ac0139d25fcf4fa295",
+      "checkedAt": "2026-11-07T00:20:49.914998+00:00",
+      "evidenceUrl": "https://github.com/receptron/laya/blob/60d5ee6ef8e731646e8ca9ac0139d25fcf4fa295/README.md",
+      "reason": "检查材料展示本地替代模型和 TypeSafe 协议兼容，未核实真实 Jev 请求入口。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-17T00:22:23Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "shaftoe/awesome-pi-coding-agent",
+      "stars": 213,
+      "revision": "13375776b469ac73cabc42e4fdf4a074bc871d38",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/shaftoe/awesome-pi-coding-agent/blob/dce057394bf1cdd4906b82564c6ffe6b93df1843/README.md",
+      "reason": "项目目录或资源链接；检查材料未显示目录自身调用 Jev，不仅凭列出 Jev 项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T02:05:22Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "44c0517a5feb9e4200f43de59db9d4aa4d206bc0",
+      "changeReview": {
+        "base": "08b79384db79244814dbc15f8e0acff1a3cc502b",
+        "head": "44c0517a5feb9e4200f43de59db9d4aa4d206bc0",
+        "filesInCompare": 300,
+        "comparisonMayBeTruncated": true
+      }
+    },
+    {
+      "repository": "gilbarbara/logos",
+      "stars": 6879,
+      "revision": "875d71c5a8e4aa90a33f8b3ea15b8945de9cc183",
+      "checkedAt": "2026-11-23T00:04:36.912179+00:00",
+      "evidenceUrl": "https://github.com/gilbarbara/logos/blob/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/README.md",
+      "reason": "TypeSafe 项目品牌标识资源，未提供模型调用功能。",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-11-22T00:36:11Z",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "datamodel-code-generator/datamodel-code-generator",
+      "stars": 4081,
+      "revision": "aeb44de4d7c1612b4a0382920e87e4239e7787a6",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/datamodel-code-generator/datamodel-code-generator/blob/36070df4d4b96075610fdb05e9dbe45ece73932e/README.md",
+      "reason": "README 表明该生成器被 TypeSafe SDK 使用，未核实此仓库调用 Jev；被 SDK 依赖不等于接入模型。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T23:52:59Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "59ece5653ef9c5dc3b24764c8579398dca27c0c8",
+      "changeReview": {
+        "base": "a5d66382a54eb7d4f49e96de5cefbea5f6904fce",
+        "head": "59ece5653ef9c5dc3b24764c8579398dca27c0c8",
+        "filesInCompare": 300,
+        "comparisonMayBeTruncated": true
+      }
+    },
+    {
+      "repository": "Rizzo-AI-Academy/rizzo-flow",
+      "stars": 988,
+      "revision": "b9ba007ee4d2928bbab5b1d8bfe9009c3696b6de",
+      "checkedAt": "2026-11-07T00:20:57.281774+00:00",
+      "evidenceUrl": "https://github.com/Rizzo-AI-Academy/rizzo-flow/blob/b9ba007ee4d2928bbab5b1d8bfe9009c3696b6de/README.md",
+      "reason": "检查材料展示本地替代模型和 TypeSafe 协议兼容，未核实真实 Jev 请求入口。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-25T21:15:27Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "atlas-bear/osint-ai-guide",
+      "stars": 104,
+      "revision": "a50bcd9b6a46f77e0de26ace3da228a232f2cd01",
+      "checkedAt": "2026-12-03T00:07:19.253112+00:00",
+      "evidenceUrl": "https://github.com/atlas-bear/osint-ai-guide/blob/a50bcd9b6a46f77e0de26ace3da228a232f2cd01/README.md",
+      "reason": "OSINT 指南仅概念性介绍 Jev，未核实指南自身的 TypeSafe 集成。",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-10-14T13:20:17Z",
+      "currentDefaultHead": "a50bcd9b6a46f77e0de26ace3da228a232f2cd01"
+    },
+    {
+      "repository": "GetStream/awesome-ai-news",
+      "stars": 105,
+      "revision": "1987e8a0b501baf47173791cef57f77b635c556c",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/GetStream/awesome-ai-news/blob/1d7da0dcad49d93c94769b8fe3fa7c784f18974c/README.md",
+      "reason": "AI 新闻与项目链接清单，引用 Jev 发布和第三方项目；未核实本仓库自身调用 TypeSafe Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-18T23:31:33Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "693b953b6b6b7d2f07ff0c171a0f7759fc5bf582",
+      "changeReview": {
+        "base": "7c190d49962fc954ae7ee8d203f42c6e836113a0",
+        "head": "693b953b6b6b7d2f07ff0c171a0f7759fc5bf582",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "logicrw/awesome-jev-projects",
+      "stars": 755,
+      "revision": "bb17f556eefd1a1be4b432b9828032d76f5467f9",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/logicrw/awesome-jev-projects/blob/b0b3fbafb3e86104d714810cfc6b3e78b0e8861b/README.md",
+      "reason": "项目目录或资源链接；检查材料未显示目录自身调用 Jev，不仅凭列出 Jev 项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T21:45:23Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "a90b101b9b72d4af5ce08ab131dfb9678063d9f9",
+      "changeReview": {
+        "base": "9f8827f1ae220b3e364614d926df8390be8cd3a6",
+        "head": "a90b101b9b72d4af5ce08ab131dfb9678063d9f9",
+        "filesInCompare": 19,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Trans-N-ai/swama",
+      "stars": 594,
+      "revision": "545894b3e9bda3a18453bf46fbff9e2f55f6f363",
+      "checkedAt": "2026-11-07T00:21:46.887668+00:00",
+      "evidenceUrl": "https://github.com/Trans-N-ai/swama/blob/545894b3e9bda3a18453bf46fbff9e2f55f6f363/README.md",
+      "reason": "本地 MLX 推理服务提供兼容 System One 接口，TypeSafe SDK 示例连接本机服务；未核实托管 Jev 调用。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-02T08:42:04Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "0f44cf6ba4cd46a52ea6bf1c2624ec746dbee459",
+      "changeReview": {
+        "base": "545894b3e9bda3a18453bf46fbff9e2f55f6f363",
+        "head": "0f44cf6ba4cd46a52ea6bf1c2624ec746dbee459",
+        "filesInCompare": 25,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "MCG-NJU/VideoJev",
+      "stars": 335,
+      "revision": "7f8b38aa7df67721303cdc61f06d8435f3c7db89",
+      "checkedAt": "2026-11-07T00:21:28.666737+00:00",
+      "evidenceUrl": "https://github.com/MCG-NJU/VideoJev/blob/7f8b38aa7df67721303cdc61f06d8435f3c7db89/README.md",
+      "reason": "自有视频理解决策模型及本地推理/训练代码；检查材料未核实托管 TypeSafe Jev 调用，同名和 System One 概念不足以收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-18T08:17:17Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "slavabars/decision-cascade",
+      "stars": 122,
+      "revision": "f97ec93b514d82d557a5b93516aa7ae225ce4467",
+      "checkedAt": "2026-12-13T00:10:41.636487+00:00",
+      "evidenceUrl": "https://github.com/slavabars/decision-cascade/blob/f97ec93b514d82d557a5b93516aa7ae225ce4467/src/backends/http.py#L47",
+      "reason": "本地决策引擎及通用 System One 远端适配器；已核对比较入口和源码，未发现具体 TypeSafe 端点或 Jev 调用配置，协议兼容不足以收录。",
+      "owner": "slavabars",
+      "defaultBranch": "main",
+      "licenseSpdxId": "Apache-2.0",
+      "archived": false,
+      "repositoryId": 1416658094,
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-20T07:32:57Z",
+      "currentDefaultHead": "2bae2260be834de9aa0f7eef770e51a01e4c70e7",
+      "changeReview": {
+        "base": "69a456b23c1da18274d4e7fd860a888865cd69f5",
+        "head": "2bae2260be834de9aa0f7eef770e51a01e4c70e7",
+        "filesInCompare": 4,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "ai-that-works/ai-that-works",
+      "stars": 2020,
+      "revision": "0eb1fd591684cf8e2aa57436cb25da1d8ebde7f1",
+      "checkedAt": "2026-11-07T00:21:11.749089+00:00",
+      "evidenceUrl": "https://github.com/ai-that-works/ai-that-works/blob/0eb1fd591684cf8e2aa57436cb25da1d8ebde7f1/README.md",
+      "reason": "Jev 专题已增加节目介绍、邮件与文字稿；此前检查目录仍未见对应调用实现，不将节目中的演示描述当作可用集成。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T03:51:11Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "fa6cc92bbb127d60e8cd115d6c95fab6ad2c7a07",
+      "changeReview": {
+        "base": "d5c9add7d3f11fb2028f4b7206c481490a4e73d4",
+        "head": "fa6cc92bbb127d60e8cd115d6c95fab6ad2c7a07",
+        "filesInCompare": 8,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "peter123023/awesome-free-llm-api",
+      "stars": 246,
+      "revision": "dc0574b1b0ff43e6b2792f1777ea54c7363b4013",
+      "checkedAt": "2026-11-07T00:21:14.090174+00:00",
+      "evidenceUrl": "https://github.com/peter123023/awesome-free-llm-api/blob/18e2c0a4982f710020e6ed38561d59c7b3472935/README.md",
+      "reason": "项目目录或资源链接；检查材料未显示目录自身调用 Jev，不仅凭列出 Jev 项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-10T16:33:39Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "09809466cb3e36c66d8b2b0e387014fed2f20184",
+      "changeReview": {
+        "base": "dc0574b1b0ff43e6b2792f1777ea54c7363b4013",
+        "head": "09809466cb3e36c66d8b2b0e387014fed2f20184",
+        "filesInCompare": 2,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "AbdelStark/awesome-typesafe-jev",
+      "stars": 625,
+      "revision": "da04984b7e8a1a05197df1d8432aac7b8650f4a0",
+      "checkedAt": "2026-11-07T00:21:22.587762+00:00",
+      "evidenceUrl": "https://github.com/AbdelStark/awesome-typesafe-jev/blob/da04984b7e8a1a05197df1d8432aac7b8650f4a0/README.md",
+      "reason": "资源目录提供 SDK 入门示例与项目链接；未核实目录自身的 Jev 运行时集成。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-01T21:27:01Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "Zijian-Ni/awesome-ai-agents-2026",
+      "stars": 261,
+      "revision": "35d3596186328f3dff640108e908748306d443b2",
+      "checkedAt": "2026-12-21T00:07:28.614256+00:00",
+      "evidenceUrl": "https://github.com/Zijian-Ni/awesome-ai-agents-2026/blob/35d3596186328f3dff640108e908748306d443b2/README.md#L17",
+      "reason": "AI 资源与静态站点目录，未核实自身调用 Jev。",
+      "owner": "Zijian-Ni",
+      "defaultBranch": "main",
+      "licenseSpdxId": "MIT",
+      "archived": false,
+      "repositoryId": 1190188167,
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-20T21:29:13Z",
+      "currentDefaultHead": "35d3596186328f3dff640108e908748306d443b2"
+    },
+    {
+      "repository": "js-lee-AI/awesome-llm-agent-papers",
+      "stars": 124,
+      "revision": "e09d836ec4a6c50d759895a30c65304d48ffa499",
+      "checkedAt": "2026-11-07T00:21:11.563462+00:00",
+      "evidenceUrl": "https://github.com/js-lee-AI/awesome-llm-agent-papers/blob/ccba1c2c60d023e969a700a7fef76feded85095a/README.md",
+      "reason": "论文资料清单中引用 Jev 研究及外部代码，未核实清单自身的 TypeSafe Jev 运行时集成。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-10T01:27:38Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "187cbf32b80335f2f433d557efcb1998547a07af",
+      "changeReview": {
+        "base": "7cc03f88fd2d428a94a97061466f784148612a41",
+        "head": "187cbf32b80335f2f433d557efcb1998547a07af",
+        "filesInCompare": 6,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "visitworld123/Awesome-Robot-Use-Agent",
+      "stars": 117,
+      "revision": "c0d9a8027f2c33e1e1284a028f8ad25c865936b7",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/visitworld123/Awesome-Robot-Use-Agent/blob/c0d9a8027f2c33e1e1284a028f8ad25c865936b7/README.md",
+      "reason": "Jev+Robot 章节收集独立项目和论文，调用能力属于被引用的项目。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-17T14:17:14Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "aed5a7133aa4e567221a71580355902e0d86b5eb"
+    },
+    {
+      "repository": "aashish254/limen",
+      "stars": 108,
+      "revision": "9a31c62385d479a085acac8518cb441d1e89d5ce",
+      "checkedAt": "2026-11-19T00:03:18.411480+00:00",
+      "evidenceUrl": "https://github.com/aashish254/limen/blob/9a31c62385d479a085acac8518cb441d1e89d5ce/subproto/systemone/registry.py",
+      "reason": "固定提交的 README 与适配器注册表说明使用 Laya、本地开放模型或 /health + /score 服务，未核实 TypeSafe Jev 调用。",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-06T08:50:26Z",
+      "currentDefaultHead": "d1e0ded411ca913872c20544bdb44647c2420917",
+      "changeReview": {
+        "base": "9a31c62385d479a085acac8518cb441d1e89d5ce",
+        "head": "d1e0ded411ca913872c20544bdb44647c2420917",
+        "filesInCompare": 2,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "adventists-ai/duplexjev",
+      "stars": 197,
+      "revision": "b851ea57ba48b351bb9381d6c16d6d10619a9d6b",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/adventists-ai/duplexjev/blob/b851ea57ba48b351bb9381d6c16d6d10619a9d6b/README.md",
+      "reason": "客户端连接 DuplexJev 自有语音模型和网关，README 将 Jev 列为设计灵感。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-10T05:15:16Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "0317460742c343150b8d3d9f0531eaa85463e623",
+      "changeReview": {
+        "base": "b8c62850478e8470c1642f5a9f4ea963c103f1f0",
+        "head": "0317460742c343150b8d3d9f0531eaa85463e623",
+        "filesInCompare": 2,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Ruiqi-Yan/Awesome-Full-Duplex-SDM",
+      "stars": 335,
+      "revision": "7866d3f158b717c989af062d381469d5d3825395",
+      "checkedAt": "2026-11-24T00:07:11.936485+00:00",
+      "evidenceUrl": "https://github.com/Ruiqi-Yan/Awesome-Full-Duplex-SDM/blob/7866d3f158b717c989af062d381469d5d3825395/README.md",
+      "reason": "语音模型与基准资料清单，Jev-Interaction 通过外部仓库链接列出。",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-10T13:45:09Z",
+      "currentDefaultHead": "a55500c08fa5c039e3bc5fb3592fc22d2b39a180",
+      "changeReview": {
+        "base": "7866d3f158b717c989af062d381469d5d3825395",
+        "head": "a55500c08fa5c039e3bc5fb3592fc22d2b39a180",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "wh000wh000/awesome-jev-live",
+      "stars": 346,
+      "revision": "6e58b963c75c6d76c24cb0493e4d6ab6ee3728e4",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/wh000wh000/awesome-jev-live/blob/ef70b8b7950cae88ff3f099ff0e9d76da123dc30/README.md",
+      "reason": "Jev 项目索引及来源分级目录；未核实目录自身调用 Jev，不因收集项目链接而收录为实际接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T22:36:42Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "9250684e711e5f45759566ea3490b999cfa1b8a1",
+      "changeReview": {
+        "base": "42d3966983cb63490f259821f2aca8a12b929c22",
+        "head": "9250684e711e5f45759566ea3490b999cfa1b8a1",
+        "filesInCompare": 67,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Phocinae/Phocinae-Largha-150M-v1",
+      "stars": 795,
+      "revision": "15c09b7ce7b2f64598f7a570bd2072521120cf80",
+      "checkedAt": "2026-11-07T00:20:59.834983+00:00",
+      "evidenceUrl": "https://github.com/Phocinae/Phocinae-Largha-150M-v1/blob/15c09b7ce7b2f64598f7a570bd2072521120cf80/README.md",
+      "reason": "README 和目录展示独立双语模型、训练与公开基准对照；未核实调用托管 TypeSafe Jev，不把协议名或基准列当作接入证据。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-20T12:38:58Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "OmniJev/awesome-jev-gallery",
+      "stars": 453,
+      "revision": "3cd92c1d496520855e71abd45379137aae201aa6",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/OmniJev/awesome-jev-gallery/blob/31f3c8c573a804262b0450d4ecfee2860551daaa/README.md",
+      "reason": "项目或研究资源目录；检查材料未显示目录自身实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T09:27:46Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "79284b52853f935c07f936541d5d40dd98ba48d8",
+      "changeReview": {
+        "base": "fd8117335e2ec4b6b8eb554db39b58f5b938be68",
+        "head": "79284b52853f935c07f936541d5d40dd98ba48d8",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Promethe-us/awesome-jev",
+      "stars": 138,
+      "revision": "5cdb1470c1ad0c64df1f7464d2539dbddb121493",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/Promethe-us/awesome-jev/blob/5cdb1470c1ad0c64df1f7464d2539dbddb121493/README.md",
+      "reason": "项目或研究资源目录；检查材料未显示目录自身实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-09T13:37:04Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "wy-coliney/jev-browser-use",
+      "stars": 1103,
+      "revision": "54deed1598a34ab6455c4a240bc82cd6025dd269",
+      "checkedAt": "2026-11-07T00:21:02.031152+00:00",
+      "evidenceUrl": "https://github.com/wy-coliney/jev-browser-use/blob/54deed1598a34ab6455c4a240bc82cd6025dd269/README.md",
+      "reason": "已作为首个 jev-computer-use 条目的 upstream 来源登记，避免重复收录同一引擎来源。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-19T07:05:21Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "momozi1996/momo-code",
+      "stars": 1008,
+      "revision": "49ae0b42b665889d482725bc9db34867686e5da5",
+      "checkedAt": "2026-11-07T00:21:05.162458+00:00",
+      "evidenceUrl": "https://github.com/momozi1996/momo-code/blob/49ae0b42b665889d482725bc9db34867686e5da5/README.md",
+      "reason": "此前重新读取 JEV 后端，仍为 noop、模拟和 abstained 逻辑；未核实真实 TypeSafe 调用，不按规划功能收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-27T05:24:51Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "LiQiiiii/Jeva",
+      "stars": 227,
+      "revision": "e2104e0720100f979f2cdd456a1cbbee96da0abd",
+      "checkedAt": "2026-11-07T00:21:30.773672+00:00",
+      "evidenceUrl": "https://github.com/LiQiiiii/Jeva/blob/e2104e0720100f979f2cdd456a1cbbee96da0abd/README.md",
+      "reason": "独立本地 System One 模型；README 与 inference.py 从 Jeva-4B 检查点加载并执行 PyTorch 推理，未核实调用托管 TypeSafe Jev，不以相似模型名称或接口作为接入证据。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-17T14:26:37Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "mohit67890/imajev",
+      "stars": 446,
+      "revision": "318e8dad55c12a1c6faddbec5f30489d2ee529ff",
+      "checkedAt": "2026-11-07T00:21:36.013218+00:00",
+      "evidenceUrl": "https://github.com/mohit67890/imajev/blob/318e8dad55c12a1c6faddbec5f30489d2ee529ff/README.md",
+      "reason": "本地多模态决策模型；检查的 Jev-Omni 比较脚本加载 akhilaaa3/Jev-Omni 的本地 Gemma 模型，并非 TypeSafe 托管 Jev 调用。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-10T19:10:30Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "SiliconLabAI/OpenJev",
+      "stars": 189,
+      "revision": "a08e969c37b2e4a37f95b3426f983bd94303590c",
+      "checkedAt": "2026-11-07T00:21:27.161336+00:00",
+      "evidenceUrl": "https://github.com/SiliconLabAI/OpenJev/blob/a08e969c37b2e4a37f95b3426f983bd94303590c/README.md",
+      "reason": "已检查材料展示本地开放模型、模型托管或协议兼容；未核实实际调用 TypeSafe Jev 的实现。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-22T02:50:40Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "Mapika/decider",
+      "stars": 1045,
+      "revision": "91b6fa9b94ab6c4dc2c63d3b14d413243b4fffcc",
+      "checkedAt": "2026-11-07T00:21:06.158029+00:00",
+      "evidenceUrl": "https://github.com/Mapika/decider/blob/91b6fa9b94ab6c4dc2c63d3b14d413243b4fffcc/README.md",
+      "reason": "已检查材料展示本地替代实现、协议兼容或其他提供商适配；尚未核实此仓库直接调用真实 Jev 的能力，不按接入项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-20T12:35:02Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "allebee/jevk5",
+      "stars": 175,
+      "revision": "f26426d16f59e8bbe1470e5b162cc89329e29b29",
+      "checkedAt": "2026-11-07T00:20:54.127164+00:00",
+      "evidenceUrl": "https://github.com/allebee/jevk5/blob/f26426d16f59e8bbe1470e5b162cc89329e29b29/README.md",
+      "reason": "检查材料展示开放替代模型、协议相似或公开基准成绩，未核实此仓库实际请求 TypeSafe Jev 的入口。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-28T06:51:18Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "razorback16/openjev",
+      "stars": 817,
+      "revision": "b4339c640f5331ef75098637d1be2c787715ee88",
+      "checkedAt": "2026-11-07T00:20:57.686764+00:00",
+      "evidenceUrl": "https://github.com/razorback16/openjev/blob/b4339c640f5331ef75098637d1be2c787715ee88/README.md",
+      "reason": "当前 README 的 TypeSafe SDK 示例将 base URL 改为 Codiv 或本地服务，使用的是开放兼容模型；未以 SDK 名称或协议相同判定接入托管 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-05T18:22:29Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "779a8040f4591382cf61472078d14015479c7b37",
+      "changeReview": {
+        "base": "619e220c161773108b5bc94ae1a5f1c645307376",
+        "head": "779a8040f4591382cf61472078d14015479c7b37",
+        "filesInCompare": 27,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "OmniJev/Flide",
+      "stars": 622,
+      "revision": "08e4dc7ac1a770b621093db4c706a9033efccf26",
+      "checkedAt": "2026-11-28T00:09:04.773057+00:00",
+      "evidenceUrl": "https://github.com/OmniJev/Flide/blob/08e4dc7ac1a770b621093db4c706a9033efccf26/README.md#L19",
+      "reason": "本地 GPU 推理引擎，服务开放决策模型并提供兼容 System One 的接口；未核实实际调用 TypeSafe Jev。",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-18T13:34:45Z",
+      "currentDefaultHead": "e54c0ca49a6f64c71db905e19edd71c4e3d628c1",
+      "changeReview": {
+        "base": "f4b347798c49a3d6dbcc93957084424a4155bd5c",
+        "head": "e54c0ca49a6f64c71db905e19edd71c4e3d628c1",
+        "filesInCompare": 84,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "landpai/cwick",
+      "stars": 275,
+      "revision": "1e4f2748b6e4b384e3d0cd641fdc110f246ce4f2",
+      "checkedAt": "2026-12-09T00:09:22.027116+00:00",
+      "evidenceUrl": "https://github.com/landpai/cwick/blob/1e4f2748b6e4b384e3d0cd641fdc110f246ce4f2/README.md#L776",
+      "sourceEvidenceUrl": "https://github.com/landpai/cwick/blob/1e4f2748b6e4b384e3d0cd641fdc110f246ce4f2/src/jev.c#L878",
+      "reason": "--jev 对本地驻留模型读取 logits，返回兼容 System One 的类型化结果；README 示例模型为 glm-5.3-flash，未核实实际 TypeSafe Jev 调用。协议和命名相近不足以收录。",
+      "owner": "landpai",
+      "defaultBranch": "main",
+      "licenseSpdxId": "MIT",
+      "archived": false,
+      "repositoryId": 1451622447,
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-20T07:40:52Z",
+      "currentDefaultHead": "c9b6d1af27c55e238a5c3f20ca6762b485dda080",
+      "changeReview": {
+        "base": "b34c450e34eae6dc9beb16e5f0aa9bd261d6da8d",
+        "head": "c9b6d1af27c55e238a5c3f20ca6762b485dda080",
+        "filesInCompare": 60,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "sfrangulov/claude-code-handbook-ru",
+      "stars": 109,
+      "revision": "93c2ec2415510d766be506abb0b8bedebbe03019",
+      "checkedAt": "2026-11-25T00:09:46.600829+00:00",
+      "evidenceUrl": "https://github.com/sfrangulov/claude-code-handbook-ru/blob/93c2ec2415510d766be506abb0b8bedebbe03019/README.md#L1028",
+      "reason": "Claude Code 俄文手册与工具清单，通过外部链接介绍 jevgrep；未核实手册自身调用 Jev。",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-18T18:20:14Z",
+      "currentDefaultHead": "a39ffa3c197a98e5822ad689c1adbe58f97db656",
+      "changeReview": {
+        "base": "cca2db8e7f8fcd57a5d2bf49575e2ca92ba8493e",
+        "head": "a39ffa3c197a98e5822ad689c1adbe58f97db656",
+        "filesInCompare": 18,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "angel291592/dsh-myintent",
+      "stars": 121,
+      "revision": "731f905827082f22be1e00525cb230b3875220bf",
+      "checkedAt": "2026-12-19T01:09:37.066381+00:00",
+      "evidenceUrl": "https://github.com/angel291592/dsh-myintent/blob/731f905827082f22be1e00525cb230b3875220bf/README.md#L697",
+      "reason": "Jev 后端明确列为计划中的 L2；当前交付 L0 提示词与 DSH 状态工具，不将规划中的接入认定为实际支持。",
+      "owner": "angel291592",
+      "defaultBranch": "main",
+      "licenseSpdxId": "MIT",
+      "archived": false,
+      "repositoryId": 1380950524,
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-12-18T13:16:11Z",
+      "currentDefaultHead": "731f905827082f22be1e00525cb230b3875220bf"
+    },
+    {
+      "repository": "Shanghua-Gao/RSI-Jev",
+      "stars": 153,
+      "revision": "b2dec00445a24b040ca684372519e187bfedc3bb",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/Shanghua-Gao/RSI-Jev/blob/2605da48b4036f81e79c7517313bf4af0e5f5573/README.md",
+      "reason": "README 与服务文档展示自训练的本地决策模型及 Jev 兼容接口，jev-latest 是本地检查点别名；未核实此仓库调用托管 TypeSafe Jev，不因协议兼容或引用基准成绩而收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-11T00:14:51Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "b037b474de04461238685fb46f8d42505a2b4330",
+      "changeReview": {
+        "base": "0a02c35b11bd51371466803248e68755e27d7951",
+        "head": "b037b474de04461238685fb46f8d42505a2b4330",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "TeleAI-UAGI/Awesome-Agent-Memory",
+      "stars": 761,
+      "revision": "760891526d68a84bc410eabf06b200d9286fde41",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/TeleAI-UAGI/Awesome-Agent-Memory/blob/861517a7f184bd08d549d87a826634debf9d2ff8/README.md",
+      "reason": "新闻、论文或项目资源链接中的提及，未核实当前仓库实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T01:11:20Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "fef687d507585bc2c081a70ff1b41089bd75a087",
+      "changeReview": {
+        "base": "1e7f32e30b9de89a771881d64e74ae6beaa5dfc6",
+        "head": "fef687d507585bc2c081a70ff1b41089bd75a087",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Amal-David/awesome-jev",
+      "stars": 249,
+      "revision": "aafda5b6378f22c85dc2b6c359a8345a995a070e",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/Amal-David/awesome-jev/blob/810a96ca7829b54de636db5d6228aff2c43853e2/README.md",
+      "reason": "项目、用例或演示资源目录；检查材料未显示目录自身实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T23:43:22Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "230cd368d884762a25fd3adfff6a8a45cef9036e",
+      "changeReview": {
+        "base": "2bbacbeced2b9b45390768a6f9c35a777dd82e68",
+        "head": "230cd368d884762a25fd3adfff6a8a45cef9036e",
+        "filesInCompare": 9,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "aneasystone/github-trending",
+      "stars": 214,
+      "revision": "0233bcd9e8eba08737924ca3dbb5e4d344cf45e4",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/aneasystone/github-trending/blob/e563af453ebeb8a11edee5aa4dedab91ec2b7be7/README.md",
+      "reason": "GitHub 趋势跟踪目录链接 TypeSafe Skill，未核实目录自身的 Jev 调用；列出项目不等于实际集成。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T09:10:25Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "86481cdf9d720f6b3e7519776e356e268dc88d1b",
+      "changeReview": {
+        "base": "b5ee148f5befa8ae1c117d9c665a056baeb40e4b",
+        "head": "86481cdf9d720f6b3e7519776e356e268dc88d1b",
+        "filesInCompare": 2,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "TypeLLM/TypeLLM",
+      "stars": 987,
+      "revision": "fa359c38749e079b249f3d2f592ffdcbf11a14f1",
+      "checkedAt": "2026-11-07T00:21:31.673693+00:00",
+      "evidenceUrl": "https://github.com/TypeLLM/TypeLLM/blob/fa359c38749e079b249f3d2f592ffdcbf11a14f1/README.md",
+      "reason": "检查材料展示开放替代模型、协议相似或公开基准成绩，未核实此仓库实际请求 TypeSafe Jev 的入口。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-05T17:04:38Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "a9f2408ab6d25cdef93ddf265b1224bc27d7373a",
+      "changeReview": {
+        "base": "fa359c38749e079b249f3d2f592ffdcbf11a14f1",
+        "head": "a9f2408ab6d25cdef93ddf265b1224bc27d7373a",
+        "filesInCompare": 5,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "yanqiangmiffy/chinese-decision",
+      "stars": 106,
+      "revision": "4708ede2c40e31fb8a851d58413c0e24e75f6326",
+      "checkedAt": "2026-12-13T00:10:41.636487+00:00",
+      "evidenceUrl": "https://github.com/yanqiangmiffy/chinese-decision/blob/4708ede2c40e31fb8a851d58413c0e24e75f6326/README.md#L249",
+      "reason": "本地决策模型与兼容接口；Jev 对比数字来自外部论文且明确未复现，未核实 TypeSafe 调用。",
+      "owner": "yanqiangmiffy",
+      "defaultBranch": "main",
+      "licenseSpdxId": "MIT",
+      "archived": false,
+      "repositoryId": 1418694203,
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-11-12T03:44:47Z",
+      "currentDefaultHead": "4708ede2c40e31fb8a851d58413c0e24e75f6326"
+    },
+    {
+      "repository": "HC-Guo/Self-Evolving_HealthJev",
+      "stars": 144,
+      "revision": "b3fd72a91c9e2716a887460c05f22ecc6fa74f1a",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/HC-Guo/Self-Evolving_HealthJev/blob/b3fd72a91c9e2716a887460c05f22ecc6fa74f1a/README.md",
+      "reason": "发布的 JevGate-9B 基于 Qwen 本地模型；两个已读判断客户端相同，默认连接 127.0.0.1:8023 并使用 kev-latest。未核实托管 TypeSafe Jev 调用，未读取任何健康数据集。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-10T09:29:36Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "MieMieeeee/ComfyUI-MieNodes",
+      "stars": 297,
+      "revision": "7cd00cca6effe84bc15434b13a79d76d842b86cc",
+      "checkedAt": "2026-11-07T00:21:16.039086+00:00",
+      "evidenceUrl": "https://github.com/MieMieeeee/ComfyUI-MieNodes/blob/7cd00cca6effe84bc15434b13a79d76d842b86cc/README.md",
+      "reason": "已读取的 SiliconFlow 节点明确面向 Kev、SemIf、diffusiongemma 等兼容模型，并将 TypeSafe 托管 jev-latest 列为范围外；未按真实 Jev 接入收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-13T08:35:01Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "dcc680c6784c4f93b5e1551a3710b3d42e76cd55",
+      "changeReview": {
+        "base": "9a8d19ad8b79585dd474f4aabe437bc947cbbbf0",
+        "head": "dcc680c6784c4f93b5e1551a3710b3d42e76cd55",
+        "filesInCompare": 13,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "cuihuan/awesome-ai-gateway",
+      "stars": 171,
+      "revision": "9bd43394d473add083f318330a36618d217c25ec",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/cuihuan/awesome-ai-gateway/blob/615a0c1db4225f65ab88452c62c9c4bd61c92e48/README.md",
+      "reason": "AI 网关资源目录，列出 Jev 中继且明确标注来源尚未独立验证；未核实该目录自身实际调用 TypeSafe Jev，不混用被列项目的能力或 Star。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T08:25:34Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "bdb0fb5ac28c4edbb27e99aa6352be960f9913c3",
+      "changeReview": {
+        "base": "bbd11b04331a81cbfc8b139433efcec9247cceda",
+        "head": "bdb0fb5ac28c4edbb27e99aa6352be960f9913c3",
+        "filesInCompare": 18,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Danielskry/Awesome-RAG",
+      "stars": 1446,
+      "revision": "f0bfc846820b7b130d08520c3c30f474cf9bc4a7",
+      "checkedAt": "2026-11-07T00:21:32.757464+00:00",
+      "evidenceUrl": "https://github.com/Danielskry/Awesome-RAG/blob/f0bfc846820b7b130d08520c3c30f474cf9bc4a7/README.md",
+      "reason": "工具榜单、教程资源、论文或 RSS 中的提及，未核实当前仓库实际接入 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-16T18:35:41Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "c9da1007c003f50fcb8846d8d410414b6dec072d",
+      "changeReview": {
+        "base": "edf12e51fc2cc282a8146365f3f3fcaab9fc16e8",
+        "head": "c9da1007c003f50fcb8846d8d410414b6dec072d",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "tyxben/AI_novel",
+      "stars": 279,
+      "revision": "077cba6c1ea84c8388ec784768ea40f03b7395b7",
+      "checkedAt": "2026-12-17T00:01:25.540428+00:00",
+      "evidenceUrl": "https://github.com/tyxben/AI_novel/blob/077cba6c1ea84c8388ec784768ea40f03b7395b7/src/novel/services/decision_gate.py#L842",
+      "reason": "默认本地 d1/Clef，README 及注释声明 TypeSafe 兼容；固定实现仅有可配置通用 HTTP 接口，未核实具体 Jev 接入。与上轮核对的门控源码一致。",
+      "owner": "tyxben",
+      "defaultBranch": "main",
+      "licenseSpdxId": "MIT",
+      "archived": false,
+      "repositoryId": 1168142802,
+      "currentPushedAt": "2026-12-16T12:03:31Z",
+      "currentDefaultHead": "077cba6c1ea84c8388ec784768ea40f03b7395b7",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00"
+    },
+    {
+      "repository": "vinnylarouge/jevlike",
+      "stars": 1376,
+      "revision": "94f5fd1b0b11d52bbdfdf4e0ee6aa96b568f8452",
+      "checkedAt": "2026-11-07T00:20:59.346229+00:00",
+      "evidenceUrl": "https://github.com/vinnylarouge/jevlike/blob/94f5fd1b0b11d52bbdfdf4e0ee6aa96b568f8452/README.md",
+      "reason": "已检查材料展示本地替代实现、协议兼容或其他提供商适配；尚未核实此仓库直接调用真实 Jev 的能力，不按接入项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-16T18:12:53Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "githubnext/localjev",
+      "stars": 851,
+      "revision": "3f23e36e1a3bff46c7e83e8e3781d3512bc82021",
+      "checkedAt": "2026-11-07T00:20:58.783508+00:00",
+      "evidenceUrl": "https://github.com/githubnext/localjev/blob/3f23e36e1a3bff46c7e83e8e3781d3512bc82021/README.md",
+      "reason": "已检查材料展示本地替代实现、协议兼容或其他提供商适配；尚未核实此仓库直接调用真实 Jev 的能力，不按接入项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-18T20:19:02Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "yxf203/Awesome-Efficient-Agents",
+      "stars": 323,
+      "revision": "d972d4d9e4caad0693ee56c8af957e92bcbffa1f",
+      "checkedAt": "2026-11-07T00:21:29.355816+00:00",
+      "evidenceUrl": "https://github.com/yxf203/Awesome-Efficient-Agents/blob/d972d4d9e4caad0693ee56c8af957e92bcbffa1f/README.md",
+      "reason": "论文清单引用 Jev-Mem 等研究，未核实目录本身调用 Jev，不混用被引用项目的能力。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-18T07:06:56Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "99913978c05ff5a2ef2eb05d780b6d118d2ae560",
+      "changeReview": {
+        "base": "bbb0a42098fe3d1b00cbdc4bc22af7f36d065ff8",
+        "head": "99913978c05ff5a2ef2eb05d780b6d118d2ae560",
+        "filesInCompare": 2,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "j-east/JevonsCameraViewer",
+      "stars": 162,
+      "revision": "e9548d74d83df747211bfba3cd280433395ac976",
+      "checkedAt": "2026-11-07T00:21:35.999207+00:00",
+      "evidenceUrl": "https://github.com/j-east/JevonsCameraViewer/blob/e9548d74d83df747211bfba3cd280433395ac976/README.md",
+      "reason": "同名片段或普通 type-safe 用语；检查材料未找到 TypeSafe AI / Jev 实际集成。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2021-09-29T13:20:49Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "Trustworthy-AI-Group/Adversarial_Examples_Papers",
+      "stars": 383,
+      "revision": "4a6be561557854c797af301d88b4c4de37fb0969",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/Trustworthy-AI-Group/Adversarial_Examples_Papers/blob/fa8b8bba208bf1aaa86c24531d62477b681f6cd7/README.md",
+      "reason": "当前默认分支 README 为空，目录为论文 Markdown 清单；未核实 TypeSafe Jev 调用实现，不按搜索关键词或论文提及收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-18T16:09:13Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "71c30bb3da789d9c8ddb6a0bd6bf9ae8e4e16877",
+      "changeReview": {
+        "base": "c7d7541c26f1b3a3776f2b970fda310e9b7e0624",
+        "head": "71c30bb3da789d9c8ddb6a0bd6bf9ae8e4e16877",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "kshetrajna12/reflex",
+      "stars": 178,
+      "revision": "231f896d818a62b94fec305ed553df1088486dcb",
+      "checkedAt": "2026-11-07T00:21:39.806754+00:00",
+      "evidenceUrl": "https://github.com/kshetrajna12/reflex/blob/231f896d818a62b94fec305ed553df1088486dcb/README.md",
+      "reason": "此前完整 Git 树中 scripts/jev_latency_probe.py 仍为 0 字节；检查材料未核实托管 TypeSafe Jev 调用。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-06T22:21:57Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "APUS-AI-Lab/fast-browser-use",
+      "stars": 241,
+      "revision": "59f28463f29020925e006a99f67e40949fc02218",
+      "checkedAt": "2026-11-07T00:21:38.087198+00:00",
+      "evidenceUrl": "https://github.com/APUS-AI-Lab/fast-browser-use/blob/59f28463f29020925e006a99f67e40949fc02218/README.md",
+      "reason": "检查材料展示本地模型、模型转换或协议兼容；未核实此仓库直接调用 TypeSafe Jev 的实现。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-21T02:48:29Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "kraayenjon/awesome-jev",
+      "stars": 213,
+      "revision": "ea358b03743c8c7a26ff4467fc8fc99516a67c46",
+      "checkedAt": "2026-11-07T00:21:35.356764+00:00",
+      "evidenceUrl": "https://github.com/kraayenjon/awesome-jev/blob/ea358b03743c8c7a26ff4467fc8fc99516a67c46/README.md",
+      "reason": "项目、用例或演示资源目录；检查材料未显示目录自身实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-27T05:07:54Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "cobanov/awesome-jev",
+      "stars": 605,
+      "revision": "130bbc9ae64ffa0f4bced9c9d42c76c116f75486",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/cobanov/awesome-jev/blob/a3b09e3530c5f628c6347ef55563e71c10ff2be8/README.md",
+      "reason": "项目目录或资源链接；检查材料未显示目录自身调用 Jev，不仅凭列出 Jev 项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-15T12:23:24Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "0254633466ea85b3bd302e72e1e55c394b500af4",
+      "changeReview": {
+        "base": "130bbc9ae64ffa0f4bced9c9d42c76c116f75486",
+        "head": "0254633466ea85b3bd302e72e1e55c394b500af4",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "SimpleJev/JevAny",
+      "stars": 170,
+      "revision": "0c09e09ca1cd009916069aead5dabf5d9d632171",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/SimpleJev/JevAny/blob/5a1b255b2166ec2b8259c6c5114a42608daf9322/README.md",
+      "reason": "文档含 Jev/OpenRouter 汇总对照，但此前未核实相应托管调用入口；已检查的客户端默认连接本地 JevAny，兼容接口及汇总结果不作为该工具已接入托管 Jev 的充分证据。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-18T16:04:46Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "baf1c62d5a0787f6ebe41456738fb9e02809c1af",
+      "changeReview": {
+        "base": "6e91339425f0bb016f556983285bf9e139528db7",
+        "head": "baf1c62d5a0787f6ebe41456738fb9e02809c1af",
+        "filesInCompare": 2,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Yinsongxu/LLM2Jev",
+      "stars": 501,
+      "revision": "93d4fcdcc81e0732026a65195eca3b45333af451",
+      "checkedAt": "2026-11-07T00:21:40.173872+00:00",
+      "evidenceUrl": "https://github.com/Yinsongxu/LLM2Jev/blob/93d4fcdcc81e0732026a65195eca3b45333af451/README.md",
+      "reason": "检查材料展示本地替代模型和 TypeSafe 协议兼容，未核实真实 Jev 请求入口。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-16T02:23:48Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "hellogumbo/awesome-jev",
+      "stars": 232,
+      "revision": "c65a23f734d5be45426886580d21c780523cc9c6",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/hellogumbo/awesome-jev/blob/0cc2ef3c2ce00950edafac7cf7201b14d4e67cd7/README.md",
+      "reason": "项目或研究资源目录；检查材料未显示目录自身实际调用 Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T05:28:50Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "d14070b3ceac83cb537cfd1752c60110a3f2a492",
+      "changeReview": {
+        "base": "af4686912f02cc2687fd0e7d2b3dd660c77b643a",
+        "head": "d14070b3ceac83cb537cfd1752c60110a3f2a492",
+        "filesInCompare": 2,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "shibing624/ai-paper-analysis",
+      "stars": 162,
+      "revision": "6088fa74ee1503d1078bf6be35f3cf9066169530",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/shibing624/ai-paper-analysis/blob/30e1c623e7b5a6f3e42b5061dc630a15b21bd8ed/README.md",
+      "reason": "Jev 相关论文解读，未核实当前仓库实际接入模型。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T09:06:28Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "eee14d38d2fca7ff82bbe1bb3f8999b91c382381",
+      "changeReview": {
+        "base": "15a51e7f986e744b59414f9f73a558f802831d10",
+        "head": "eee14d38d2fca7ff82bbe1bb3f8999b91c382381",
+        "filesInCompare": 13,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Futureppo/typesafe_register",
+      "stars": 131,
+      "revision": "c62c1433d7e30b1b90fd16ae303798057218753b",
+      "checkedAt": "2026-11-07T00:21:41.856717+00:00",
+      "evidenceUrl": "https://github.com/Futureppo/typesafe_register/blob/c62c1433d7e30b1b90fd16ae303798057218753b/README.md",
+      "reason": "README 描述批量注册账号和创建 API key，不是本次收录的 Jev 判断应用、SDK 或执行工具。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-21T20:26:15Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "valentynkit/awesome-jev-typesafe",
+      "stars": 191,
+      "revision": "b7cef81434d1f08c3177c3232011494e9d814dde",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/valentynkit/awesome-jev-typesafe/blob/4c7df709ca5d4de7d2c477898eafee8fc32217a2/readme.md",
+      "reason": "项目目录或资源链接；检查材料未显示目录自身调用 Jev，不仅凭列出 Jev 项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T11:32:20Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "cc0fd2877a85329f86a4a50d0ed15ac3faa44313",
+      "changeReview": {
+        "base": "56a0353582bec6f38a7a1f1e0836faddd2515448",
+        "head": "cc0fd2877a85329f86a4a50d0ed15ac3faa44313",
+        "filesInCompare": 8,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Jeryi-Sun/LLM-and-Law",
+      "stars": 342,
+      "revision": "03684e8d48f9f7d21b906ad174e31382ac86e2b9",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/Jeryi-Sun/LLM-and-Law/blob/9b7bb75359148fe6ab6cce11545f5cd6439af75e/README.md",
+      "reason": "法律与语言模型论文清单引用 Jev 相关论文，未核实目录自身调用 Jev；论文提及不等于实际接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-18T15:02:05Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "c5ede4511546f256cd13ef986c18a4628e885431",
+      "changeReview": {
+        "base": "806538f0a214635807e4ca6b04c6c84d215cf56f",
+        "head": "c5ede4511546f256cd13ef986c18a4628e885431",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "tinnel123666888/OmniJev",
+      "stars": 181,
+      "revision": "14dbec4f71e194852c8d7b88ab36ef639493f400",
+      "checkedAt": "2026-11-07T00:21:21.506780+00:00",
+      "evidenceUrl": "https://github.com/tinnel123666888/OmniJev/blob/14dbec4f71e194852c8d7b88ab36ef639493f400/README.md",
+      "reason": "README 与目录展示 Qwen 视觉语言骨干上的本地模型和演示回放；未核实调用 TypeSafe Jev 的实现，不把类似模型名称当作接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-28T02:59:54Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "chujianyun/skills",
+      "stars": 767,
+      "revision": "0d765d5fafa22d57e267d7acea43cbd65ae7b996",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/chujianyun/skills/blob/2a18590e4847fb79f456f482cce41d6b8cf5b437/README.md",
+      "reason": "typesafe-wiki 为文档查询封装；未核实此仓库调用 Jev 模型，不按实际模型接入收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T04:07:03Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "26e6dca021e25e6de33b9a5309678d977986dfee",
+      "changeReview": {
+        "base": "f4bebed29908693badfd6a5cd95e223eb06bfb90",
+        "head": "26e6dca021e25e6de33b9a5309678d977986dfee",
+        "filesInCompare": 3,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "PostHog/jeeves",
+      "stars": 478,
+      "revision": "8c6ab532b49a578434b3f70062c743e7066a0be0",
+      "checkedAt": "2026-11-07T00:21:32.342407+00:00",
+      "evidenceUrl": "https://github.com/PostHog/jeeves/blob/8c6ab532b49a578434b3f70062c743e7066a0be0/README.md",
+      "reason": "README 展示本地 Jeeves 模型和兼容 SDK，并引用 Jev 对照成绩；未核实实际调用 TypeSafe Jev 的实现。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-02T10:59:41Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "f76c9f9702cba81d61c02e7f06f1541945426646",
+      "changeReview": {
+        "base": "8c6ab532b49a578434b3f70062c743e7066a0be0",
+        "head": "f76c9f9702cba81d61c02e7f06f1541945426646",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "undrgrnd-labs/hunch",
+      "stars": 553,
+      "revision": "30f2b69642021d0bf35e473db21fd6d5d63183b7",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/undrgrnd-labs/hunch/blob/30f2b69642021d0bf35e473db21fd6d5d63183b7/README.md",
+      "reason": "README 提到 Jev 教师模型；历史源码审阅仅核实通用 HTTP 后端及缓存、编码和教师并发路径。本轮刷新 README 后仍未核实明确 TypeSafe 托管端点或 Jev 配置证据，不把通用兼容能力标为已接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-09T18:51:57Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "yibie/jev-engineering-zh",
+      "stars": 248,
+      "revision": "8bab0c1494e5229c18277fce0518d4f7cc38df75",
+      "checkedAt": "2026-11-07T00:21:45.294937+00:00",
+      "evidenceUrl": "https://github.com/yibie/jev-engineering-zh/blob/3754a0cba2d32d3fdaedffa15b16ee32e1c56ef9/README.md",
+      "reason": "Jev 相关课程、文章或实践笔记，未核实当前仓库实际接入模型。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-13T13:18:14Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "8bab0c1494e5229c18277fce0518d4f7cc38df75"
+    },
+    {
+      "repository": "QuesmaOrg/awesome-ai-tokenomics",
+      "stars": 229,
+      "revision": "d4815c8096bf8a873d8ef7bb9a47dcf9d85104ed",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/QuesmaOrg/awesome-ai-tokenomics/blob/e0359e64d5d9ce8f46449073a3db7d76b6e0b296/README.md",
+      "reason": "AI 成本资料清单引用 TypeSafe Jev 定价文章，未核实本仓库实际调用模型。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T10:07:13Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "b227fde0fad5cdbcd6c8c1399d9b335b8e5643d5",
+      "changeReview": {
+        "base": "dba5fa314d2767f1d6601ff7469f76b1dee19290",
+        "head": "b227fde0fad5cdbcd6c8c1399d9b335b8e5643d5",
+        "filesInCompare": 4,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "deepanwadhwa/OpenDecision",
+      "stars": 118,
+      "revision": "cbd0b50db42bba6975f342de1789fb3c8f2dc670",
+      "checkedAt": "2026-11-07T00:21:44.660675+00:00",
+      "evidenceUrl": "https://github.com/deepanwadhwa/OpenDecision/blob/cbd0b50db42bba6975f342de1789fb3c8f2dc670/README.md",
+      "reason": "独立本地决策引擎；已读取 TypeSafe SDK 示例显式连接 127.0.0.1:8000 并使用 local key，未核实托管 Jev 调用。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-15T14:03:47Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "togethercomputer/tev1",
+      "stars": 280,
+      "revision": "1dde7782382c9f49d627153759b8d1deab426ce0",
+      "checkedAt": "2026-11-07T00:21:29.686902+00:00",
+      "evidenceUrl": "https://github.com/togethercomputer/tev1/blob/1dde7782382c9f49d627153759b8d1deab426ce0/README.md",
+      "reason": "检查材料展示开放替代模型、协议相似或公开基准成绩，未核实此仓库实际请求 TypeSafe Jev 的入口。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-22T04:03:27Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "Heman10x-NGU/openJev-verdict-2.0",
+      "stars": 307,
+      "revision": "bff28567cff463b833bf044f351a8b7945d53e07",
+      "checkedAt": "2026-11-07T00:21:34.057984+00:00",
+      "evidenceUrl": "https://github.com/Heman10x-NGU/openJev-verdict-2.0/blob/bff28567cff463b833bf044f351a8b7945d53e07/README.md",
+      "reason": "已检查材料展示本地替代实现、协议兼容或其他提供商适配；尚未核实此仓库直接调用真实 Jev 的能力，不按接入项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-19T16:50:19Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "bff28567cff463b833bf044f351a8b7945d53e07"
+    },
+    {
+      "repository": "Hiwoniu/Jev-Case",
+      "stars": 103,
+      "revision": "41db88d75bc3cdd738dbcf105faaf32a0e9bde56",
+      "checkedAt": "2026-12-13T00:10:41.636487+00:00",
+      "evidenceUrl": "https://github.com/Hiwoniu/Jev-Case/blob/41db88d75bc3cdd738dbcf105faaf32a0e9bde56/README.md#L5",
+      "reason": "静态社区案例墙，仅整理外部案例和链接；未核实项目本身调用 Jev。",
+      "owner": "Hiwoniu",
+      "defaultBranch": "main",
+      "licenseSpdxId": "MIT",
+      "archived": false,
+      "repositoryId": 1375694442,
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-09-22T08:26:45Z",
+      "currentDefaultHead": "41db88d75bc3cdd738dbcf105faaf32a0e9bde56"
+    },
+    {
+      "repository": "v-modal/awesome-jev-tools",
+      "stars": 538,
+      "revision": "7ac6060115dbaa29e35e55209357239b8b74aa3b",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/v-modal/awesome-jev-tools/blob/7c5a63681859bfac5dcf30f75259da9044f5d859/README.md",
+      "reason": "项目目录或资源链接；检查材料未显示目录自身调用 Jev，不仅凭列出 Jev 项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-16T16:18:09Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "b03a7b2c3326c76fe68aed8a44138808257f6c8b",
+      "changeReview": {
+        "base": "9d8c8fbacdfca7ae1d5b6d437cff8fb1cc1f2847",
+        "head": "b03a7b2c3326c76fe68aed8a44138808257f6c8b",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "wh000wh000/awesome-claude-mods",
+      "stars": 429,
+      "revision": "c1853c8dbb3790b6ebe788892ac44ff12c06521a",
+      "checkedAt": "2026-11-07T00:21:01.505561+00:00",
+      "evidenceUrl": "https://github.com/wh000wh000/awesome-claude-mods/blob/c1853c8dbb3790b6ebe788892ac44ff12c06521a/README.md",
+      "reason": "Claude 插件与 mod 资源清单，引用 Jev 项目和截图；未核实目录自身调用 Jev，不混用被引用项目的能力或 Star。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-17T02:10:20Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "malevrigns/agent-jev",
+      "stars": 378,
+      "revision": "fbe1bc97c76873d08f0820adf0dead55e95d5fc6",
+      "checkedAt": "2026-11-07T00:21:37.966100+00:00",
+      "evidenceUrl": "https://github.com/malevrigns/agent-jev/blob/fbe1bc97c76873d08f0820adf0dead55e95d5fc6/README.md",
+      "reason": "此前检查的 run_live_benchmark.py 连接 127.0.0.1 上的本地 AgentJev 服务；未核实该仓库直接调用 TypeSafe Jev。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-30T02:18:03Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "YanjieZe/Paper-List",
+      "stars": 625,
+      "revision": "33424f19db211fcd2fd43a75be395aa41ee93483",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/YanjieZe/Paper-List/blob/17d75761920d0d3d0216fec0bc0ee8b6a2e0ef0f/README.md",
+      "reason": "仅项目、文章、招聘或资料中的提及，未核实当前仓库实际接入。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-11T04:36:43Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "638b178e8c931b2896e6b2bee78fb8241d349a5e",
+      "changeReview": {
+        "base": "94333fa951cda6ce527fbce031b95ee3617c2ea1",
+        "head": "638b178e8c931b2896e6b2bee78fb8241d349a5e",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "1Panel-dev/laya-server",
+      "stars": 113,
+      "revision": "19471b2d377ec29e85ac50ad65877f2937c5340b",
+      "checkedAt": "2026-11-07T00:21:46.626036+00:00",
+      "evidenceUrl": "https://github.com/1Panel-dev/laya-server/blob/19471b2d377ec29e85ac50ad65877f2937c5340b/README.md",
+      "reason": "README 明确为 Laya 本地结构化模型的 API 和 Web 服务，示例指向自托管地址；未核实实际调用托管 TypeSafe Jev，不以兼容格式作为接入证据。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-10T10:42:30Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "featherless-ai/simple-jev",
+      "stars": 666,
+      "revision": "26bedad52b713c5f53a376910ee6960e9bbb86c1",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/featherless-ai/simple-jev/blob/26bedad52b713c5f53a376910ee6960e9bbb86c1/README.md",
+      "reason": "已检查材料展示本地替代实现、协议兼容或其他提供商适配；尚未核实此仓库直接调用真实 Jev 的能力，不按接入项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-11T15:05:44Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "frutik/awesome-search",
+      "stars": 1576,
+      "revision": "360757c4743ca5dee8bada7b0ecb6d01bf1c5fc3",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/frutik/awesome-search/blob/a093e5a279f22bce14556c8b80bda696337565fa/README.md",
+      "reason": "项目目录或资源链接；检查材料未显示目录自身调用 Jev，不仅凭列出 Jev 项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T19:47:54Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "460daf7b637a4d10ff8c944cdeccd24bff323bf5",
+      "changeReview": {
+        "base": "bd36280d7e230fd92f7ff354aaba4f67a2ab6c64",
+        "head": "460daf7b637a4d10ff8c944cdeccd24bff323bf5",
+        "filesInCompare": 20,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "hr98w/jev-visual",
+      "stars": 339,
+      "revision": "4382bba455647400951429134ceb012ca155e3fe",
+      "checkedAt": "2026-11-07T00:21:42.035293+00:00",
+      "evidenceUrl": "https://github.com/hr98w/jev-visual/blob/4382bba455647400951429134ceb012ca155e3fe/README.md",
+      "reason": "已检查材料展示本地替代实现、协议兼容或其他提供商适配；尚未核实此仓库直接调用真实 Jev 的能力，不按接入项目收录。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-21T11:43:54Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "sileod/tasksource",
+      "stars": 240,
+      "revision": "2796c32a346733e14b8c19b47e2fd9aade5aa03b",
+      "checkedAt": "2026-11-07T00:21:09.432084+00:00",
+      "evidenceUrl": "https://github.com/sileod/tasksource/blob/2796c32a346733e14b8c19b47e2fd9aade5aa03b/README.md",
+      "reason": "数据集构建与格式转换工具；当前检查的提取构建脚本和文档制作 Jev 风格训练样本，合成提取模块说明使用 OpenAI 兼容生成模型，未核实实际 TypeSafe Jev 调用。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-26T14:17:46Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "7b39bc7fdd7dbe13afbc47f6f09a5f751a9bed51",
+      "changeReview": {
+        "base": "2796c32a346733e14b8c19b47e2fd9aade5aa03b",
+        "head": "7b39bc7fdd7dbe13afbc47f6f09a5f751a9bed51",
+        "filesInCompare": 9,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "OSSDrop/OSSDrop",
+      "stars": 115,
+      "revision": "f38daadc2a1a272f09112bd23dcfab21f1a39099",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/OSSDrop/OSSDrop/blob/f38daadc2a1a272f09112bd23dcfab21f1a39099/README.md",
+      "reason": "项目资源目录，README 链接 Jev Social 和 System One SDK；未核实目录自身调用 Jev，不混用被列项目的能力或 Star。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-18T19:52:34Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "738a76d4ad48276992187473930b14b0e2f1679e",
+      "changeReview": {
+        "base": "d790b0066334c22e304e6c8a423092f113ab4120",
+        "head": "738a76d4ad48276992187473930b14b0e2f1679e",
+        "filesInCompare": 10,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "andrew/ultimate-awesome",
+      "stars": 228,
+      "revision": "98833640bfc03ce459f52037433a712d48d8460b",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/andrew/ultimate-awesome/blob/2fb80b0d61b3b72e47e4a1592c858f98d93a4954/README.md",
+      "reason": "跨主题资源清单，未核实当前仓库实际调用 Jev，不以名称或目录引用作为接入证据。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T00:27:07Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "d2acce433800a36023d90c9e31dc8eb020b525f7",
+      "changeReview": {
+        "base": "c5c144df54f11da4213e7581568d8f7a8396eddd",
+        "head": "d2acce433800a36023d90c9e31dc8eb020b525f7",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Da1daidaidai/EarthJev",
+      "stars": 113,
+      "revision": "62f2ca454fb57219ec4a34cf53389cd488fdd845",
+      "checkedAt": "2026-12-03T00:07:19.253112+00:00",
+      "evidenceUrl": "https://github.com/Da1daidaidai/EarthJev/blob/62f2ca454fb57219ec4a34cf53389cd488fdd845/README.md",
+      "reason": "遥感研究模型使用下载的模型权重进行推理，未核实实际调用 TypeSafe Jev。",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentPushedAt": "2026-11-10T03:13:41Z",
+      "currentDefaultHead": "62f2ca454fb57219ec4a34cf53389cd488fdd845"
+    },
+    {
+      "repository": "yuchenoc/awesome-java-list",
+      "stars": 174,
+      "revision": "c20c2f2e7a8165626c9d28a6c9c1c3e9fef8188c",
+      "checkedAt": "2026-11-12T00:05:50.076467+00:00",
+      "evidenceUrl": "https://github.com/yuchenoc/awesome-java-list/blob/6b909b50b49c04b3e0670dfef40e0160f0fe5d26/README.md",
+      "reason": "当前仓库文件树仅包含项目索引 README 与 IDE 配置，未见实际 Jev 调用实现。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T14:04:19Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "1ede0092fe914797011e7c285d2dac93c14f6bbe",
+      "changeReview": {
+        "base": "bcdb827422ad7ae579a779c285d484ccd1485e67",
+        "head": "1ede0092fe914797011e7c285d2dac93c14f6bbe",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "jevajs/Jeva",
+      "stars": 226,
+      "revision": "ee0218ccb52d9a48bb3f391501402997c3fcfbd8",
+      "checkedAt": "2026-11-07T00:21:46.548899+00:00",
+      "evidenceUrl": "https://github.com/jevajs/Jeva/blob/ee0218ccb52d9a48bb3f391501402997c3fcfbd8/README.md",
+      "reason": "同名片段或普通 type-safe 用语；检查材料未找到 TypeSafe AI / Jev 实际集成。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2022-05-28T07:09:39Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "daseinlabs/open-jev",
+      "stars": 138,
+      "revision": "8f2ced8f93bd43d09f081bbe5c3c2e13d37b3428",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/daseinlabs/open-jev/blob/8f2ced8f93bd43d09f081bbe5c3c2e13d37b3428/README.md",
+      "reason": "检查材料展示本地模型、模型转换或协议兼容；未核实此仓库直接调用 TypeSafe Jev 的实现。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-17T05:30:48Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "e80839c385ba8ef6247803430783e5dd57e57889",
+      "changeReview": {
+        "base": "8f2ced8f93bd43d09f081bbe5c3c2e13d37b3428",
+        "head": "e80839c385ba8ef6247803430783e5dd57e57889",
+        "filesInCompare": 45,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "taeold/djev-run",
+      "stars": 588,
+      "revision": "35a6ff02edcc8fbb1079142a16170405a957ef0e",
+      "checkedAt": "2026-11-07T00:21:33.510315+00:00",
+      "evidenceUrl": "https://github.com/taeold/djev-run/blob/35a6ff02edcc8fbb1079142a16170405a957ef0e/README.md",
+      "reason": "已检查材料展示本地开放模型、模型托管或协议兼容；未核实实际调用 TypeSafe Jev 的实现。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-14T21:19:25Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "ryana/jevify",
+      "stars": 199,
+      "revision": "87a9ef3674f111c74bb33cccd3bfa56bd0c4a15c",
+      "checkedAt": "2026-11-07T00:21:34.140659+00:00",
+      "evidenceUrl": "https://github.com/ryana/jevify/blob/87a9ef3674f111c74bb33cccd3bfa56bd0c4a15c/README.md",
+      "reason": "这是调查项目如何使用 Jev 的提示词，未实现 Jev 集成。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-19T03:18:52Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "marcreichel/laya-php",
+      "stars": 116,
+      "revision": "42ef78aa297526eb160d99aadd1b6cdb7af23ab1",
+      "checkedAt": "2026-11-07T00:21:05.449332+00:00",
+      "evidenceUrl": "https://github.com/marcreichel/laya-php/blob/28870286c62221bc2f726155322f424bb7f867df/README.md",
+      "reason": "README 明确目标为本地 laya-serve，未测试托管 Jev；TypeSafeTest 使用预设响应验证兼容格式，未核实实际 TypeSafe Jev 调用，不以协议或 OpenAPI 契约测试作为接入证据。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-11-23T09:58:58Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "bb5ac99b64da2168e2a16e487c3b9540aed1f132"
+    },
+    {
+      "repository": "mmastrac/djev",
+      "stars": 120,
+      "revision": "e5841cf41e9211608e698492658685c36e24e77a",
+      "checkedAt": "2026-11-07T00:21:32.289475+00:00",
+      "evidenceUrl": "https://github.com/mmastrac/djev/blob/e5841cf41e9211608e698492658685c36e24e77a/README.md",
+      "reason": "README 和目录展示面向 DiffusionGemma 的本地协议兼容服务；未核实托管 TypeSafe Jev 调用，不以 /v1/systemone 路径或模型名称作为接入证据。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-10-02T20:42:08Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "mehd-io/duckdb-extension-radar",
+      "stars": 121,
+      "revision": "a030f42d71eb9e3846db38f47d69a6d0a4cfe9b9",
+      "checkedAt": "2026-11-11T07:52:14.589248+00:00",
+      "evidenceUrl": "https://github.com/mehd-io/duckdb-extension-radar/blob/b44985ea03fca8907a671363b9720ca9f38a00c2/README.md",
+      "reason": "DuckDB 扩展目录链接到独立 Jev 扩展，未核实目录自身接入 Jev；不将目录的 Star 数转给下游项目。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-20T03:04:53Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "6992657d780c79668fb5b2c0b5813005d1f05182",
+      "changeReview": {
+        "base": "d4ed9705f0f3daf11d60d2afa4519c7b05a9a49b",
+        "head": "6992657d780c79668fb5b2c0b5813005d1f05182",
+        "filesInCompare": 1,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "Stedi-Public-Archive/ts2asl",
+      "stars": 149,
+      "revision": "217007558c1c392b05ad20092a50a486f2e13262",
+      "checkedAt": "2026-11-07T00:21:47.904536+00:00",
+      "evidenceUrl": "https://github.com/Stedi-Public-Archive/ts2asl/blob/217007558c1c392b05ad20092a50a486f2e13262/readme.md",
+      "reason": "README 的 typesafe SDK 指 TypeScript 到 AWS ASL 的类型安全集成，并非 TypeSafe AI 或 Jev 模型。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2024-05-02T02:01:26Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "jevois/jevois",
+      "stars": 165,
+      "revision": "4fa3eb1537bd9a76695097d4357d7248e4d4f7e8",
+      "checkedAt": "2026-11-07T00:21:47.027003+00:00",
+      "evidenceUrl": "https://github.com/jevois/jevois/blob/4fa3eb1537bd9a76695097d4357d7248e4d4f7e8/README",
+      "reason": "同名片段或普通 type-safe 用语；检查材料未找到 TypeSafe AI / Jev 实际集成。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2025-02-06T20:00:09Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    },
+    {
+      "repository": "GoldenGnu/jeveassets",
+      "stars": 198,
+      "revision": "0241a502f4bd30993e460f63423881c047cc2e9f",
+      "checkedAt": "2026-11-07T00:21:11.416155+00:00",
+      "evidenceUrl": "https://github.com/GoldenGnu/jeveassets/blob/e0a77a3849e76bc86f5e70203b39d48edf15e20e/readme.txt",
+      "reason": "同名片段或普通 type-safe 用语；检查材料未找到 TypeSafe AI / Jev 实际集成。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-12-15T21:38:18Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": "325e10e24f9ca1456c5f21bfff336095d9070fe1",
+      "changeReview": {
+        "base": "adc36e0f305a4d6e60248178f010096e691bc17b",
+        "head": "325e10e24f9ca1456c5f21bfff336095d9070fe1",
+        "filesInCompare": 5,
+        "comparisonMayBeTruncated": false
+      }
+    },
+    {
+      "repository": "mmastrac/djev-spark",
+      "stars": 220,
+      "revision": "08b708e51bb8d9f4eba0e85b61dab0be7093d20e",
+      "checkedAt": "2026-11-07T00:21:39.938534+00:00",
+      "evidenceUrl": "https://github.com/mmastrac/djev-spark/blob/08b708e51bb8d9f4eba0e85b61dab0be7093d20e/README.md",
+      "reason": "DGX Spark 的本地 DiffusionGemma 容器与兼容 API 服务，README 示例连接 localhost；未核实托管 Jev 调用。",
+      "reviewBasis": "Historical evidence with current repository metadata. Selected updated revisions compared.",
+      "currentPushedAt": "2026-09-24T02:04:09Z",
+      "metadataCheckedAt": "2026-12-21T00:07:28.614256+00:00",
+      "currentDefaultHead": null
+    }
+  ],
+  "identityRepair": {
+    "checkedAt": "2026-12-21T00:07:28.614256+00:00",
+    "legacyRepositoriesChecked": 123,
+    "identified": 122,
+    "unavailable": [
+      {
+        "repository": "delexw/claude-code-trace",
+        "unavailable": "GitHub API 404"
+      }
+    ],
+    "identityRecords": [
+      {
+        "repository": "0xNatoshi/jev-codex-router",
+        "canonicalRepository": "0xNatoshi/jev-codex-router",
+        "id": 1373914715,
+        "private": false,
+        "archived": true
+      },
+      {
+        "repository": "AgentiLoop/Agent",
+        "canonicalRepository": "AgentiLoop/Agent",
+        "id": 1179222510,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "Anil-matcha/awesome-jev-by-typesafe",
+        "canonicalRepository": "Anil-matcha/awesome-jev-by-typesafe",
+        "id": 1415634409,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "Arize-ai/openinference",
+        "canonicalRepository": "Arize-ai/openinference",
+        "id": 735999703,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "Arize-ai/phoenix",
+        "canonicalRepository": "Arize-ai/phoenix",
+        "id": 564072810,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "BillionsBobby/JevRouter",
+        "canonicalRepository": "BillionsBobby/JevRouter",
+        "id": 1375641268,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "CTNicholas/jev-workflow-builder",
+        "canonicalRepository": "CTNicholas/jev-workflow-builder",
+        "id": 1379917275,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "CatCatUncle/openworkbuddy",
+        "canonicalRepository": "CatCatUncle/AijentraWork",
+        "id": 1329587981,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "DecapodLabs/decapod",
+        "canonicalRepository": "DecapodLabs/decapod",
+        "id": 1155300084,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "DevMortimer/pi-warden",
+        "canonicalRepository": "DevMortimer/pi-warden",
+        "id": 1372488678,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "Devin-AXIS/jev-dsh-decision",
+        "canonicalRepository": "Devin-AXIS/jev-dsh-decision",
+        "id": 1377916761,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "Dicklesworthstone/skillranker",
+        "canonicalRepository": "Dicklesworthstone/skillranker",
+        "id": 1374059973,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "ENTERPILOT/GoModel",
+        "canonicalRepository": "ENTERPILOT/GoModel",
+        "id": 1110874991,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "FBddcz/embodied-jev",
+        "canonicalRepository": "FBddcz/embodied-jev",
+        "id": 1377868587,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "FerryCorleone/crush-monitor",
+        "canonicalRepository": "FerryCorleone/crush-monitor",
+        "id": 1378328067,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "Finderchangchang/jev-chat-JARVIS",
+        "canonicalRepository": "jev-chat/jev-chat-jarvis",
+        "id": 1379574728,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "HarnessRouter/SystemOneHarness",
+        "canonicalRepository": "HarnessRouter/SystemOneHarness",
+        "id": 1377644325,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "Horace-Maxwell/horosa-skill",
+        "canonicalRepository": "Horace-Maxwell/horosa-skill",
+        "id": 1201551010,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "JamesANZ/medical-mcp",
+        "canonicalRepository": "JamesANZ/medical-mcp",
+        "id": 1019378367,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "JoasASantos/NeuroSploit",
+        "canonicalRepository": "JoasASantos/NeuroSploit",
+        "id": 1039350096,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "LnYo-Cly/ai4j",
+        "canonicalRepository": "LnYo-Cly/ai4j",
+        "id": 843734873,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "MillionSend/millionsend",
+        "canonicalRepository": "MillionSend/millionsend",
+        "id": 1333512539,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "NiazMorshed2007/jev-review",
+        "canonicalRepository": "NiazMorshed2007/jev-review",
+        "id": 1373978991,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "OneWave-AI/claude-skills",
+        "canonicalRepository": "OneWave-AI/claude-skills",
+        "id": 1081415439,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "OpenAgentsInc/openagents",
+        "canonicalRepository": "OpenAgentsInc/openagents",
+        "id": 715683924,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "OpenByteInc/QuantDinger",
+        "canonicalRepository": "OpenByteInc/QuantDinger",
+        "id": 1124295269,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "RomanSlack/jev-drone",
+        "canonicalRepository": "RomanSlack/jev-drone",
+        "id": 1373629346,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "Sac-Y/Jev-cu",
+        "canonicalRepository": "Sac-Y/Jev-cu",
+        "id": 1376169754,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "TianyuCodings/JevHarness",
+        "canonicalRepository": "TianyuCodings/JevHarness",
+        "id": 1379401527,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "TianyuCodings/NanoJev",
+        "canonicalRepository": "TianyuCodings/NanoJev",
+        "id": 1374702542,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "WrongStack/WrongStack",
+        "canonicalRepository": "WrongStack/WrongStack",
+        "id": 1237163046,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "Zefan-Cai/Open-Jev",
+        "canonicalRepository": "Zefan-Cai/Open-Jev",
+        "id": 1378738225,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "anton-abyzov/specweave",
+        "canonicalRepository": "anton-abyzov/specweave",
+        "id": 1083364012,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "aowang-ai/jev-trade",
+        "canonicalRepository": "aowang-ai/jev-trade",
+        "id": 1374733369,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "bespokelabsai/nimble",
+        "canonicalRepository": "bespokelabsai/nimble",
+        "id": 1375631360,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "brainstormity/Jev-X-Sentiment-Analysis",
+        "canonicalRepository": "brainstormity/Jev-X-Sentiment-Analysis",
+        "id": 1377680623,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "browser-use/jev-ultrafast",
+        "canonicalRepository": "browser-use/jev-ultrafast",
+        "id": 1373655162,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "calebl/ynab-mcp-server",
+        "canonicalRepository": "calebl/ynab-mcp-server",
+        "id": 954393326,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "caliber-ai-org/ai-setup",
+        "canonicalRepository": "caliber-labs/ai-setup",
+        "id": 1178198291,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "cequence-io/openai-scala-client",
+        "canonicalRepository": "cequence-io/openai-scala-client",
+        "id": 593131870,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "coldteadotai/abide",
+        "canonicalRepository": "coldteadotai/abide",
+        "id": 1375721079,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "comet-ml/opik",
+        "canonicalRepository": "comet-ml/opik",
+        "id": 638951438,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "confident-ai/deepeval",
+        "canonicalRepository": "confident-ai/deepeval",
+        "id": 676829188,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "dabit3/jev-experiments",
+        "canonicalRepository": "dabit3/jev-experiments",
+        "id": 1375172727,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "davide-desio-eleva/kirograph",
+        "canonicalRepository": "davide-desio-eleva/kirograph",
+        "id": 1193581660,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "dbreunig/building-with-jev-skill",
+        "canonicalRepository": "dbreunig/building-with-jev-skill",
+        "id": 1375083492,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "dealerdefi/Jevmind",
+        "canonicalRepository": "dealerdefi/Jevmind",
+        "id": 1372038548,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "delexw/claude-code-trace",
+        "unavailable": "GitHub API 404"
+      },
+      {
+        "repository": "devagrawal09/jev-review",
+        "canonicalRepository": "devagrawal09/jev-review",
+        "id": 1373665161,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "devagrawal09/stanley-code",
+        "canonicalRepository": "devagrawal09/stanley-code",
+        "id": 1374632146,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "donvito/ai-backends",
+        "canonicalRepository": "donvito/ai-backends",
+        "id": 987623716,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "dorkitude/webctl",
+        "canonicalRepository": "dorkitude/webctl",
+        "id": 1378060456,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "droidrun/mobile-jev",
+        "canonicalRepository": "droidrun/mobilerun-agents",
+        "id": 1374280231,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "ekzhang/openjev-sglang",
+        "canonicalRepository": "ekzhang/openjev-sglang",
+        "id": 1374869789,
+        "private": false,
+        "archived": true
+      },
+      {
+        "repository": "fatwang2/awesome-jev",
+        "canonicalRepository": "fatwang2/awesome-jev",
+        "id": 1375286981,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "fhshaik/typesafe-mario",
+        "canonicalRepository": "fhshaik/typesafe-mario",
+        "id": 1372537050,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "gargpratyush/jev-router",
+        "canonicalRepository": "gargpratyush/jev-router",
+        "id": 1373617155,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "genspark-ai/genoffice",
+        "canonicalRepository": "genspark-ai/genoffice",
+        "id": 1318187016,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "harness/mcp-server",
+        "canonicalRepository": "harness/mcp-server",
+        "id": 983627253,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "ielab/llm-rankers",
+        "canonicalRepository": "ielab/llm-rankers",
+        "id": 704749838,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "ipenywis/laya-ultrafast",
+        "canonicalRepository": "ipenywis/laya-ultrafast",
+        "id": 1380600226,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "itsmostafa/typesafe-mcp",
+        "canonicalRepository": "itsmostafa/system-one-connector",
+        "id": 1373977947,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "jaredpalmer/kev",
+        "canonicalRepository": "jaredpalmer/kev",
+        "id": 1375069862,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "jarrodwatts/jev-trader",
+        "canonicalRepository": "jarrodwatts/jev-trader",
+        "id": 1373659194,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "jerryjliu/docjev",
+        "canonicalRepository": "jerryjliu/docjev",
+        "id": 1377427328,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "jev-chat/jev-chat-jarvis-mac",
+        "canonicalRepository": "jev-chat/jev-chat-jarvis-mac",
+        "id": 1379617146,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "jev-chat/jev-chat-windows",
+        "canonicalRepository": "jev-chat/jev-chat-windows",
+        "id": 1379929433,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "jkudish/jev-browser",
+        "canonicalRepository": "jkudish/jev-browser",
+        "id": 1374967555,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "jkudish/jev-mcp",
+        "canonicalRepository": "jkudish/jev-mcp",
+        "id": 1373837418,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "juspay/neurolink",
+        "canonicalRepository": "juspay/neurolink",
+        "id": 993805781,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "kangshifu1/jev-computer-use",
+        "canonicalRepository": "kangshifu1/jev-computer-use",
+        "id": 1377197113,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "kerpopule/hermes-jev-skills",
+        "canonicalRepository": "kerpopule/hermes-jev-skills",
+        "id": 1376380583,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "kevinbadi/hyperedit",
+        "canonicalRepository": "kevinbadi/hyperedit",
+        "id": 1138809556,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "kitfunso/hippo-memory",
+        "canonicalRepository": "kitfunso/hippo-memory",
+        "id": 1182306628,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "kitze/skillbox",
+        "canonicalRepository": "kitze/skillbox",
+        "id": 1374800096,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "kitze/unclutter",
+        "canonicalRepository": "kitze/unclutter",
+        "id": 1374363973,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "kunchenguid/compact-adviser",
+        "canonicalRepository": "kunchenguid/compact-adviser",
+        "id": 1375014533,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "kunpengtalk/OmniStudio",
+        "canonicalRepository": "kunpengtalk/OmniStudio",
+        "id": 1362275185,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "kyotofin/tax-doc-classifier",
+        "canonicalRepository": "kyotofin/tax-doc-classifier",
+        "id": 1376004275,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "lakeday-org/perch",
+        "canonicalRepository": "lakeday-org/perch",
+        "id": 1372535054,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "liuyanghejerry/Clausura",
+        "canonicalRepository": "liuyanghejerry/Clausura",
+        "id": 1254084271,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "logan-markewich/jeff",
+        "canonicalRepository": "logan-markewich/jeff",
+        "id": 1376631227,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "marvikomo/code-lens-ai",
+        "canonicalRepository": "marvikomo/code-lens-ai",
+        "id": 967524061,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "miuuyy/Astra-Ares",
+        "canonicalRepository": "miuuyy/Astra-Ares",
+        "id": 1381675602,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "mohsen1/llm-debugger-vscode-extension",
+        "canonicalRepository": "mohsen1/llm-debugger-vscode-extension",
+        "id": 928126422,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "monotykamary/pi-fabric",
+        "canonicalRepository": "fabric-runtime/pi-fabric",
+        "id": 1299391180,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "monteduro/killmyidea",
+        "canonicalRepository": "monteduro/killmyidea",
+        "id": 1374307251,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "morganlinton/Albatross",
+        "canonicalRepository": "morganlinton/Albatross",
+        "id": 1221034553,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "moritzkremb/jev-voice-browser",
+        "canonicalRepository": "moritzkremb/jev-voice-browser",
+        "id": 1375142045,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "mrnugget/jev-shell-history",
+        "canonicalRepository": "mrnugget/jev-shell-history",
+        "id": 1375573671,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "narumiruna/pi-extensions",
+        "canonicalRepository": "narumiruna/pi-extensions",
+        "id": 1232012824,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "nicobailon/pi-interactive-shell",
+        "canonicalRepository": "nicobailon/pi-interactive-shell",
+        "id": 1136599769,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "nicobailon/pi-mcp-adapter",
+        "canonicalRepository": "nicobailon/pi-mcp-adapter",
+        "id": 1137850293,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "notque/vexjoy-agent",
+        "canonicalRepository": "notque/vexjoy-agent",
+        "id": 1184844109,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "oficcejo/aiagents-stock",
+        "canonicalRepository": "oficcejo/aiagents-stock",
+        "id": 1068951466,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "quantskills/quantskills",
+        "canonicalRepository": "quantskills/quantskills",
+        "id": 1279781303,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "realZachi/pg-jev",
+        "canonicalRepository": "realZachi/pg-jev",
+        "id": 1375026016,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "rmalde/minecraft-agent",
+        "canonicalRepository": "rmalde/minecraft-agent",
+        "id": 1377938409,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "rokbenko/quackd",
+        "canonicalRepository": "rokbenko/roboglot",
+        "id": 1349410105,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "sdras/jev-webmcp-extension",
+        "canonicalRepository": "sdras/jev-webmcp-extension",
+        "id": 1377674687,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "standardagents/jevpilot",
+        "canonicalRepository": "standardagents/jevpilot",
+        "id": 1374676481,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "superagents-lab/jev-search",
+        "canonicalRepository": "superagents-lab/jev-search",
+        "id": 1374858514,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "supercorp-ai/supercov",
+        "canonicalRepository": "supercorp-ai/supercov",
+        "id": 1343957927,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "sutro-sh/jev-align",
+        "canonicalRepository": "sutro-sh/jev-align",
+        "id": 1376627816,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "tamaratran/fast-jev-compaction",
+        "canonicalRepository": "tamaratran/fast-jev-compaction",
+        "id": 1374005005,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "tamaratran/jev-pruner",
+        "canonicalRepository": "tamaratran/jev-pruner",
+        "id": 1375299700,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "thruwire/foreman",
+        "canonicalRepository": "thruwire/foreman",
+        "id": 1374349137,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "timpratim/macbrow",
+        "canonicalRepository": "timpratim/macbrow",
+        "id": 1376485296,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "tinyhumansai/opencompany",
+        "canonicalRepository": "tinyhumansai/opencompany",
+        "id": 1296982152,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "truespar/sentio",
+        "canonicalRepository": "truespar/sentio",
+        "id": 1344239263,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "typesafe-ai/typesafe-sdk-js",
+        "canonicalRepository": "typesafe-ai/typesafe-sdk-js",
+        "id": 1357635350,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "typesafe-ai/typesafe-sdk-python",
+        "canonicalRepository": "typesafe-ai/typesafe-sdk-python",
+        "id": 1357590729,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "uehaj/jev-semgrep",
+        "canonicalRepository": "uehaj/sys1grep",
+        "id": 1376671563,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "umputun/tg-spam",
+        "canonicalRepository": "umputun/tg-spam",
+        "id": 722743025,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "vercel-labs/ai-cli",
+        "canonicalRepository": "vercel-labs/ai-cli",
+        "id": 1027726942,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "vinilana/jev-eval-agent",
+        "canonicalRepository": "vinilana/jev-eval-agent",
+        "id": 1373968205,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "vinilana/jev-gateway",
+        "canonicalRepository": "vinilana/jev-gateway",
+        "id": 1376284519,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "wdobry/laya-playground",
+        "canonicalRepository": "brainfunctioncollapse/laya-playground",
+        "id": 1378688797,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "wquguru/dasheng",
+        "canonicalRepository": "wquguru/dasheng",
+        "id": 1378490139,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "wuyoscar/jev-skill",
+        "canonicalRepository": "wuyoscar/jev-skill",
+        "id": 1377820977,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "xerj-org/xerj",
+        "canonicalRepository": "xerj-org/xerj",
+        "id": 1284653133,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "y0usaf/pi-jev",
+        "canonicalRepository": "y0usaf/pi-jev",
+        "id": 1372587647,
+        "private": false,
+        "archived": false
+      },
+      {
+        "repository": "yonatangross/orchestkit",
+        "canonicalRepository": "yonatangross/orchestkit",
+        "id": 1125663750,
+        "private": false,
+        "archived": false
+      }
+    ],
+    "repositoryIdBackfills": [
+      "jev-computer-use",
+      "quantskills",
+      "jev-cu",
+      "typesafe-mcp",
+      "jev-ultrafast",
+      "jev-trader",
+      "kev-jev-evaluation",
+      "wuyoscar-jev-skills",
+      "minecraft-jev-agent",
+      "fast-jev-compaction",
+      "jev-use-case-examples",
+      "jev-search",
+      "nimble-jev-evaluation",
+      "jev-semgrep",
+      "hermes-jev-skills",
+      "openagents",
+      "perch",
+      "nanojev-benchmarks",
+      "jev-pruner",
+      "tax-doc-classifier",
+      "pg-jev",
+      "jev-review-mcp",
+      "jev-mcp",
+      "jev-foreman",
+      "neurosploit-jev",
+      "jev-review-dashboard",
+      "quantdinger",
+      "openjev-sglang-evaluation",
+      "jeff-jev-evaluation",
+      "jevrouter",
+      "skillbox",
+      "vexjoy-agent",
+      "jev-align",
+      "jev-x-sentiment",
+      "typesafe-sdk-python",
+      "jevpilot",
+      "jev-voice-browser",
+      "compact-adviser",
+      "typesafe-mario",
+      "jev-experiments",
+      "jev-browser",
+      "agentiloop-agent",
+      "pi-interactive-shell",
+      "jev-router",
+      "pi-jev",
+      "pi-warden",
+      "orchestkit",
+      "harness-mcp-server",
+      "ai-cli",
+      "stanley-code",
+      "pi-typesafe-extensions",
+      "abide",
+      "unclutter",
+      "decapod",
+      "typesafe-sdk-js",
+      "jev-reviewed-directory",
+      "wrongstack",
+      "neurolink",
+      "jev",
+      "code-lens-ai",
+      "pi-mcp-adapter",
+      "clausura",
+      "millionsend",
+      "ynab-mcp-server",
+      "caliber-ai-setup",
+      "openinference-typesafe",
+      "jev-reranking-experiments",
+      "ai-backends",
+      "typesafe-scala-client",
+      "jev-chat-jarvis",
+      "jevmind",
+      "xerj",
+      "phoenix-typesafe",
+      "docjev",
+      "dasheng",
+      "jev-codex-router",
+      "jev-drone",
+      "embodied-jev",
+      "hyperedit",
+      "crush-monitor",
+      "jev-eval-agent",
+      "opencompany",
+      "hippo-memory",
+      "macbrow",
+      "opik-typesafe",
+      "openworkbuddy",
+      "jev-debugger",
+      "skillranker",
+      "specweave",
+      "sentio",
+      "albatross",
+      "omnistudio",
+      "ai4j-typesafe",
+      "aiagents-stock",
+      "onewave-jev-skills",
+      "medical-mcp",
+      "killmyidea",
+      "jev-chat-jarvis-mac",
+      "astra-ares",
+      "laya-ultrafast",
+      "jev-dsh-decision",
+      "genoffice",
+      "jev-gateway",
+      "horosa-jev",
+      "jev-chat-windows",
+      "zefan-open-jev-benchmarks",
+      "webctl",
+      "system-one-harness",
+      "laya-playground-jev-eval",
+      "deepeval-jev",
+      "supercov",
+      "jev-harness",
+      "hyperliquid-jev-trade",
+      "kirograph-jev",
+      "gomodel-jev",
+      "jev-webmcp-extension",
+      "jev-workflow-builder",
+      "jev-shell-history",
+      "tg-spam-jev"
+    ],
+    "mergeIdentities": [
+      {
+        "old": "droidrun/mobile-jev",
+        "current": "droidrun/mobilerun-agents",
+        "repositoryId": 1374280231,
+        "sameRepository": true
+      },
+      {
+        "old": "rokbenko/quackd",
+        "current": "rokbenko/roboglot",
+        "repositoryId": 1349410105,
+        "sameRepository": true
+      },
+      {
+        "old": "monotykamary/pi-fabric",
+        "current": "fabric-runtime/pi-fabric",
+        "repositoryId": 1299391180,
+        "sameRepository": true
+      }
+    ],
+    "mergedGroups": [
+      {
+        "repositoryId": 1374280231,
+        "canonicalId": "mobilerun-agents-jev",
+        "legacyId": "mobile-jev",
+        "retainedOriginal": {
+          "id": "mobilerun-agents-jev",
+          "kind": "tool",
+          "category": "automation",
+          "description": "Mobilerun Agents 将可用手机操作编码为 Choice，通过原生 TypeSafe Jev 选择下一步；可选截图和 Box 定位用于视觉操作。",
+          "distribution": "external",
+          "repository": "droidrun/mobilerun-agents",
+          "url": "https://github.com/droidrun/mobilerun-agents",
+          "version": "b51c95187f106ab621463df42c809dfac2485556",
+          "revision": "b51c95187f106ab621463df42c809dfac2485556",
+          "status": "source-reviewed-not-run",
+          "routable": false,
+          "selection": "daily-github-discovery",
+          "inspectedAt": "2026-12-17",
+          "requires": [
+            "固定源码包版本为 0.1.0，需要 Python >=3.11,<3.14、mobilerun 1.x、mobilerun-core 2.x、mobilerun-sdk 6.x 及 typesafe-sdk >=0.7.5，并具备可用的设备后端。",
+            "使用 TYPESAFE_API_KEY 或宿主保存的 TypeSafe 凭据，按上游 agent CLI 指南建立 typesafe 决策配置；该版本 CLI 的决策配置不接受任意模型 ID 或 reasoning 参数。"
+          ],
+          "usageUrl": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/cli/agent/README.md#L22",
+          "usageNote": "选择器构造候选并提供 abstain；弃选或低于阈值可返回未完成，是否委派由另行配置的选择器策略决定。开启视觉时屏幕内容可能发送至模型，任务可执行手机点击、输入等操作并产生服务费用。上游说明连接已有云手机本身不会自动询问批准，不能据目录收录认定运行授权。截图/定位使用图像请求头，未进行设备或模型实测；本次未安装包、登录云手机、连接设备、获取截图或执行操作。",
+          "license": "MIT",
+          "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT.",
+          "github": {
+            "repositoryId": 1374280231,
+            "owner": "droidrun",
+            "stars": 490,
+            "createdAt": "2026-09-17T10:41:01Z",
+            "pushedAt": "2026-12-11T20:21:37Z",
+            "updatedAt": "2026-12-16T22:01:31Z",
+            "checkedAt": "2026-12-17T00:01:25.540428+00:00",
+            "defaultBranch": "main",
+            "archived": false,
+            "licenseSpdxId": "MIT"
+          },
+          "evidence": [
+            {
+              "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/typesafe.py#L83",
+              "summary": "把可用动作转换为 Choice 候选，并加入弃选项。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/typesafe.py#L134",
+              "summary": "实际创建原生 TypeSafe 客户端并提交动作决策请求。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/typesafe.py#L115",
+              "summary": "符合条件时加入 Box 定位问题，并发送处理后的截图。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/base.py#L227",
+              "summary": "动作选择器调用决策模型并处理其结果。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/base.py#L279",
+              "summary": "选择器按阈值和弃选结果返回未完成状态。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/loader.py#L93",
+              "summary": "配置加载器创建 TypeSafe 决策选择器。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/cli/agent/README.md#L42",
+              "summary": "上游说明 Jev 配置、凭据入口和 CLI 限制。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/src/mobilerun_agents/agent/action_selector/decision_model/README.md#L14",
+              "summary": "基本选择器的弃选语义与另行组合的委派策略分开说明。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/pyproject.toml#L10",
+              "summary": "固定清单声明 Python 范围、Mobilerun 运行时和 TypeSafe SDK 依赖。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/LICENSE#L1",
+              "summary": "根许可证为 MIT。",
+              "basis": "source-inspection"
+            }
+          ]
+        },
+        "mergedOriginal": {
+          "id": "mobile-jev",
+          "kind": "tool",
+          "category": "computer-use",
+          "description": "Jev 选择 Android 操作，由 Mobilerun API 执行，提供工作室和 CLI。",
+          "distribution": "external",
+          "repository": "droidrun/mobile-jev",
+          "url": "https://github.com/droidrun/mobile-jev",
+          "version": "395fc222beac4f059f9a0beb337d114a2b066e99",
+          "revision": "395fc222beac4f059f9a0beb337d114a2b066e99",
+          "license": "MIT",
+          "licenseStatus": "GitHub API identifies MIT; upstream terms apply. Link and original summary only.",
+          "requires": [
+            "按固定提交的上游说明准备运行环境；本市场不提供该项目运行时。",
+            "实时 Jev 调用需要相应提供商凭据，数据发送范围按上游文档检查。"
+          ],
+          "status": "source-reviewed-not-run",
+          "routable": false,
+          "selection": "daily-github-discovery",
+          "inspectedAt": "2026-09-21",
+          "github": {
+            "owner": "droidrun",
+            "stars": 275,
+            "pushedAt": "2026-09-17T12:55:20Z",
+            "updatedAt": "2026-09-20T23:41:09Z",
+            "defaultBranch": "main",
+            "archived": false,
+            "licenseSpdxId": "MIT",
+            "checkedAt": "2026-09-21T00:05:23.192224+00:00"
+          },
+          "evidence": [
+            {
+              "url": "https://github.com/droidrun/mobile-jev/blob/395fc222beac4f059f9a0beb337d114a2b066e99/README.md#L9",
+              "summary": "Jev 选择 Android 操作，由 Mobilerun API 执行，提供工作室和 CLI。",
+              "basis": "upstream-documentation"
+            }
+          ],
+          "usageUrl": "https://github.com/droidrun/mobile-jev/blob/395fc222beac4f059f9a0beb337d114a2b066e99/README.md",
+          "usageNote": "先阅读 usageUrl 的固定提交说明；此条目的 install 为 null，不代表可以用 Skills CLI 安装整个仓库。"
+        }
+      },
+      {
+        "repositoryId": 1349410105,
+        "canonicalId": "roboglot-jev-stepper",
+        "legacyId": "quackd",
+        "retainedOriginal": {
+          "id": "roboglot-jev-stepper",
+          "kind": "tool",
+          "category": "automation",
+          "description": "Roboglot 的可选 Jev 步骤判断器通过 TypeSafe SDK 从机器人已有的离散动作候选中作选择，支持影子记录和实际接管模式。",
+          "distribution": "external",
+          "repository": "rokbenko/roboglot",
+          "url": "https://github.com/rokbenko/roboglot",
+          "version": "57e6088733d9ab466fa50b7e42386fe7ee685362",
+          "revision": "57e6088733d9ab466fa50b7e42386fe7ee685362",
+          "status": "source-reviewed-not-run",
+          "routable": false,
+          "selection": "daily-github-discovery",
+          "inspectedAt": "2026-12-03",
+          "requires": [
+            "需要 Python 3.11+、原项目运行环境及相应机器人适配器；Jev 组件使用 roboglot[decision] 可选依赖，声明 typesafe-sdk>=0.7,<1。",
+            "需配置主 pilot 模型和 TypeSafe 凭据，显式选择 --decision-llm jev；固定提交的 Jev 模型为 jev-1.14.0。"
+          ],
+          "usageUrl": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/docs/guides/decision-llms/jev.md#L1",
+          "usageNote": "上游提供 mock 设备及 shadow 示例。shadow 仅附记 Jev 建议，原机器人流程仍运行；on 可能接管可枚举的离散步骤。上游注明决策路径尚未在真实机器人上验证。本次未安装、调用模型、连接设备或执行动作，不能据此确认运动安全和效果。",
+          "license": "Apache-2.0",
+          "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify Apache-2.0.",
+          "github": {
+            "repositoryId": 1349410105,
+            "owner": "rokbenko",
+            "stars": 300,
+            "createdAt": "2026-08-28T09:09:16Z",
+            "pushedAt": "2026-12-03T00:02:59Z",
+            "updatedAt": "2026-12-02T17:57:39Z",
+            "checkedAt": "2026-12-03T00:07:19.253112+00:00",
+            "defaultBranch": "main",
+            "archived": false,
+            "licenseSpdxId": "Apache-2.0"
+          },
+          "evidence": [
+            {
+              "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/decision/catalogue.py#L111",
+              "summary": "Jev 预设指向 TypeSafe 客户端与凭据，固定提交选择 jev-1.14.0。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/decision/factory.py#L436",
+              "summary": "命令行决策配置实际创建 System One 客户端。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/decision/systemone.py#L68",
+              "summary": "根据预设构造 TypeSafe SDK 客户端；显式改址时不转发托管密钥。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/decision/systemone.py#L100",
+              "summary": "实际向 SDK 提交状态与问题。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/decision/stepper.py#L1178",
+              "summary": "步骤判断器调用决策模型，随后校验与消费概率。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/roboglot/agent/loop.py#L3609",
+              "summary": "机器人代理循环接入步骤判断，并区分影子记录与实际接管。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/README.md#L189",
+              "summary": "说明 shadow/on 模式及所需决策依赖。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/docs/guides/decision-llms/jev.md#L12",
+              "summary": "上游明确标记该决策路径尚未在真实机器人上验证。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/pyproject.toml#L11",
+              "summary": "运行环境要求 Python 3.11+。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/pyproject.toml#L101",
+              "summary": "可选依赖将 TypeSafe SDK 约束为 >=0.7,<1。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/LICENSE#L1",
+              "summary": "固定提交根许可证为 Apache-2.0。",
+              "basis": "source-inspection"
+            }
+          ]
+        },
+        "mergedOriginal": {
+          "id": "quackd",
+          "kind": "tool",
+          "category": "simulation",
+          "description": "机器人 CLI 的可选 Jev 离散步骤选择器；上游声明尚未完成真实 API 或硬件验证。",
+          "distribution": "external",
+          "repository": "rokbenko/quackd",
+          "url": "https://github.com/rokbenko/quackd",
+          "version": "6073829048b4c8152b7260d3c1d2af62709bfd02",
+          "revision": "6073829048b4c8152b7260d3c1d2af62709bfd02",
+          "license": "Apache-2.0",
+          "licenseStatus": "GitHub API identifies Apache-2.0; upstream terms apply. Link and original summary only.",
+          "requires": [
+            "按固定提交的上游说明准备运行环境；本市场不提供该项目运行时。",
+            "实时 Jev 调用需要相应提供商凭据，数据发送范围按上游文档检查。"
+          ],
+          "status": "source-reviewed-not-run",
+          "routable": false,
+          "selection": "daily-github-discovery",
+          "inspectedAt": "2026-09-21",
+          "github": {
+            "owner": "rokbenko",
+            "stars": 219,
+            "pushedAt": "2026-09-19T07:07:06Z",
+            "updatedAt": "2026-09-20T16:46:13Z",
+            "defaultBranch": "main",
+            "archived": false,
+            "licenseSpdxId": "Apache-2.0",
+            "checkedAt": "2026-09-21T00:05:41.949999+00:00"
+          },
+          "evidence": [
+            {
+              "url": "https://github.com/rokbenko/quackd/blob/6073829048b4c8152b7260d3c1d2af62709bfd02/README.md#L172",
+              "summary": "机器人 CLI 的可选 Jev 离散步骤选择器；上游声明尚未完成真实 API 或硬件验证。",
+              "basis": "upstream-documentation"
+            }
+          ],
+          "usageUrl": "https://github.com/rokbenko/quackd/blob/6073829048b4c8152b7260d3c1d2af62709bfd02/README.md",
+          "usageNote": "先阅读 usageUrl 的固定提交说明；此条目的 install 为 null，不代表可以用 Skills CLI 安装整个仓库。"
+        }
+      },
+      {
+        "repositoryId": 1299391180,
+        "canonicalId": "pi-fabric-jev",
+        "legacyId": "pi-fabric",
+        "retainedOriginal": {
+          "id": "pi-fabric-jev",
+          "kind": "tool",
+          "category": "agent-tools",
+          "description": "Pi Fabric 提供 Jev 请求客户端及 TypeSafe、OpenRouter、Vercel 等路由配置。",
+          "distribution": "external",
+          "repository": "fabric-runtime/pi-fabric",
+          "url": "https://github.com/fabric-runtime/pi-fabric",
+          "version": "87879b67bf606882e9972d595285fd98c3cccbbe",
+          "revision": "87879b67bf606882e9972d595285fd98c3cccbbe",
+          "status": "source-reviewed-not-run",
+          "routable": false,
+          "selection": "daily-github-discovery",
+          "inspectedAt": "2026-12-02",
+          "requires": [
+            "运行原仓库的对应组件或示例；按固定版本 README 与集成入口准备依赖、模型及服务凭据。"
+          ],
+          "usageUrl": "https://github.com/fabric-runtime/pi-fabric/blob/87879b67bf606882e9972d595285fd98c3cccbbe/README.md",
+          "usageNote": "按明确选定的 Jev 路由配置凭据；同模块中的其他模型服务不能混称 Jev。 具体调用入口见来源链接；本次只审阅代码，未安装、运行或验证在线服务。",
+          "license": "MIT",
+          "licenseStatus": "GitHub SPDX: MIT; pinned root license inspected. This is an external source registration.",
+          "github": {
+            "repositoryId": 1299391180,
+            "owner": "fabric-runtime",
+            "stars": 351,
+            "createdAt": "2026-07-13T14:35:18Z",
+            "pushedAt": "2026-12-01T21:49:41Z",
+            "updatedAt": "2026-12-01T15:42:26Z",
+            "checkedAt": "2026-12-02T00:25:28.188392+00:00",
+            "defaultBranch": "main",
+            "archived": false,
+            "licenseSpdxId": "MIT"
+          },
+          "evidence": [
+            {
+              "url": "https://github.com/fabric-runtime/pi-fabric/blob/87879b67bf606882e9972d595285fd98c3cccbbe/src/jev/routes.ts#L1",
+              "summary": "已审阅固定提交的集成或评估实现，确认本文所述范围。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/fabric-runtime/pi-fabric/blob/87879b67bf606882e9972d595285fd98c3cccbbe/src/jev/client.ts#L1",
+              "summary": "补充核对的协议、运行入口、配置或许可文件。",
+              "basis": "source-inspection"
+            },
+            {
+              "url": "https://github.com/fabric-runtime/pi-fabric/blob/87879b67bf606882e9972d595285fd98c3cccbbe/LICENSE#L1",
+              "summary": "固定提交的根许可证；具体组件可能另有条款。",
+              "basis": "source-inspection"
+            }
+          ]
+        },
+        "mergedOriginal": {
+          "id": "pi-fabric",
+          "kind": "tool",
+          "category": "agent-automation",
+          "description": "Pi 工具运行时提供 Jev 类型化判断、有界循环和可选浏览器连接。",
+          "distribution": "external",
+          "repository": "monotykamary/pi-fabric",
+          "url": "https://github.com/monotykamary/pi-fabric",
+          "version": "6b17e90c57be4074454fdc25d78f394980008e15",
+          "revision": "6b17e90c57be4074454fdc25d78f394980008e15",
+          "license": "MIT",
+          "licenseStatus": "GitHub API identifies MIT; upstream terms apply. Link and original summary only.",
+          "requires": [
+            "按固定提交的上游说明准备运行环境；本市场不提供该项目运行时。",
+            "实时 Jev 调用需要相应提供商凭据，数据发送范围按上游文档检查。"
+          ],
+          "status": "source-reviewed-not-run",
+          "routable": false,
+          "selection": "daily-github-discovery",
+          "inspectedAt": "2026-09-21",
+          "github": {
+            "owner": "monotykamary",
+            "stars": 241,
+            "pushedAt": "2026-09-20T16:37:14Z",
+            "updatedAt": "2026-09-20T16:37:18Z",
+            "defaultBranch": "main",
+            "archived": false,
+            "licenseSpdxId": "MIT",
+            "checkedAt": "2026-09-21T00:05:41.688639+00:00"
+          },
+          "evidence": [
+            {
+              "url": "https://github.com/monotykamary/pi-fabric/blob/6b17e90c57be4074454fdc25d78f394980008e15/README.md#L148",
+              "summary": "Pi 工具运行时提供 Jev 类型化判断、有界循环和可选浏览器连接。",
+              "basis": "upstream-documentation"
+            }
+          ],
+          "usageUrl": "https://github.com/monotykamary/pi-fabric/blob/6b17e90c57be4074454fdc25d78f394980008e15/README.md",
+          "usageNote": "先阅读 usageUrl 的固定提交说明；此条目的 install 为 null，不代表可以用 Skills CLI 安装整个仓库。"
+        }
+      }
+    ],
+    "mergedEntryCount": 3,
+    "beforeCatalogCount": 415,
+    "afterCatalogCount": 414,
+    "oldIdsRemainQueryable": true,
+    "retainedRevisionsUnchanged": true,
+    "historicalMetadataPreserved": true
+  },
+  "verification": {
+    "upstreamCodeExecuted": false,
+    "liveProviderCalls": false,
+    "upstreamRuntimeTested": false,
+    "checks": {
+      "status": "passed",
+      "npmTest": {
+        "passed": 15,
+        "failed": 0
+      },
+      "npmValidate": "passed",
+      "catalogCount": 414,
+      "allHistoricalRecordsPreserved": true,
+      "retainedRevisionsUnchanged": true,
+      "oldIdShowCompatibility": "passed",
+      "legacyIdentityDedup": "passed",
+      "cliListShow": "passed",
+      "repositoryAndAliasDedup": "passed",
+      "routePreview": {
+        "executed": false,
+        "requestMatchesBaseline": true
+      },
+      "diffAndCredentialScan": "passed"
+    }
+  }
+}

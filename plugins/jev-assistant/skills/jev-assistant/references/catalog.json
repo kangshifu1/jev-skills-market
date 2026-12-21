@@ -19,7 +19,11 @@
       ],
       "status": "developer-preview",
       "path": "skills/jev-computer-use",
-      "upstream": "https://github.com/wy-coliney/jev-browser-use"
+      "upstream": "https://github.com/wy-coliney/jev-browser-use",
+      "github": {
+        "repositoryId": 1377197113,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
+      }
     },
     {
       "id": "quantskills",
@@ -41,7 +45,11 @@
       "status": "external-catalog-routing",
       "jevIntegration": "market-router-only; upstream native integration not verified",
       "inspectedAt": "2026-09-19",
-      "selection": "user-requested"
+      "selection": "user-requested",
+      "github": {
+        "repositoryId": 1279781303,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
+      }
     },
     {
       "id": "jev-assistant",
@@ -145,7 +153,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-21T00:05:24.499537+00:00"
+        "checkedAt": "2026-09-21T00:05:24.499537+00:00",
+        "repositoryId": 1376169754,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -190,7 +200,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:40.439350+00:00"
+        "checkedAt": "2026-09-21T00:05:40.439350+00:00",
+        "repositoryId": 1373977947,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -233,7 +245,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:10.228413+00:00"
+        "checkedAt": "2026-09-21T00:05:10.228413+00:00",
+        "repositoryId": 1373655162,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -278,7 +292,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:10.187532+00:00"
+        "checkedAt": "2026-09-21T00:05:10.187532+00:00",
+        "repositoryId": 1373659194,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -323,7 +339,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-21T00:05:10.262233+00:00"
+        "checkedAt": "2026-09-21T00:05:10.262233+00:00",
+        "repositoryId": 1375069862,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -363,7 +381,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:10.371615+00:00"
+        "checkedAt": "2026-09-21T00:05:10.371615+00:00",
+        "repositoryId": 1377820977,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -408,7 +428,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-21T00:05:10.948205+00:00"
+        "checkedAt": "2026-09-21T00:05:10.948205+00:00",
+        "repositoryId": 1377938409,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -448,7 +470,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:10.199220+00:00"
+        "checkedAt": "2026-09-21T00:05:10.199220+00:00",
+        "repositoryId": 1374005005,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -488,7 +512,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:12.226263+00:00"
+        "checkedAt": "2026-09-21T00:05:12.226263+00:00",
+        "repositoryId": 1415634409,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -533,7 +559,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:12.207354+00:00"
+        "checkedAt": "2026-09-21T00:05:12.207354+00:00",
+        "repositoryId": 1374858514,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -573,7 +601,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-21T00:05:14.412256+00:00"
+        "checkedAt": "2026-09-21T00:05:14.412256+00:00",
+        "repositoryId": 1375631360,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -613,7 +643,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "NOASSERTION",
-        "checkedAt": "2026-09-21T00:05:14.235473+00:00"
+        "checkedAt": "2026-09-21T00:05:14.235473+00:00",
+        "repositoryId": 1376671563,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -656,7 +688,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:14.488784+00:00"
+        "checkedAt": "2026-09-21T00:05:14.488784+00:00",
+        "repositoryId": 1376380583,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -701,7 +735,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-21T00:05:15.182161+00:00"
+        "checkedAt": "2026-09-21T00:05:15.182161+00:00",
+        "repositoryId": 715683924,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -741,7 +777,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:14.719571+00:00"
+        "checkedAt": "2026-09-21T00:05:14.719571+00:00",
+        "repositoryId": 1372535054,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -786,7 +824,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:14.789262+00:00"
+        "checkedAt": "2026-09-21T00:05:14.789262+00:00",
+        "repositoryId": 1374702542,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -826,7 +866,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:16.815025+00:00"
+        "checkedAt": "2026-09-21T00:05:16.815025+00:00",
+        "repositoryId": 1375299700,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -866,7 +908,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-21T00:05:16.765505+00:00"
+        "checkedAt": "2026-09-21T00:05:16.765505+00:00",
+        "repositoryId": 1376004275,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -906,7 +950,9 @@
         "defaultBranch": "master",
         "archived": false,
         "licenseSpdxId": "NOASSERTION",
-        "checkedAt": "2026-09-21T00:05:16.711687+00:00"
+        "checkedAt": "2026-09-21T00:05:16.711687+00:00",
+        "repositoryId": 1375026016,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -946,7 +992,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:17.117246+00:00"
+        "checkedAt": "2026-09-21T00:05:17.117246+00:00",
+        "repositoryId": 1373978991,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -986,7 +1034,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:18.837576+00:00"
+        "checkedAt": "2026-09-21T00:05:18.837576+00:00",
+        "repositoryId": 1373837418,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1026,7 +1076,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:18.732785+00:00"
+        "checkedAt": "2026-09-21T00:05:18.732785+00:00",
+        "repositoryId": 1374349137,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1066,7 +1118,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:18.785907+00:00"
+        "checkedAt": "2026-09-21T00:05:18.785907+00:00",
+        "repositoryId": 1039350096,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1106,7 +1160,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:18.867743+00:00"
+        "checkedAt": "2026-09-21T00:05:18.867743+00:00",
+        "repositoryId": 1373665161,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1146,7 +1202,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-21T00:05:20.885956+00:00"
+        "checkedAt": "2026-09-21T00:05:20.885956+00:00",
+        "repositoryId": 1124295269,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1186,7 +1244,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-21T00:05:21.762119+00:00"
+        "checkedAt": "2026-09-21T00:05:21.762119+00:00",
+        "repositoryId": 1374869789,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1226,7 +1286,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:22.461986+00:00"
+        "checkedAt": "2026-09-21T00:05:22.461986+00:00",
+        "repositoryId": 1376631227,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1237,46 +1299,6 @@
       ],
       "usageUrl": "https://github.com/logan-markewich/jeff/blob/34b32f99a727c47b679adde33f4702a001e02979/README.md",
       "usageNote": "收录的是仓库中真实 Jev 的比较入口，不将其本地替代模型当作 Jev；未运行或背书基准结果。"
-    },
-    {
-      "id": "mobile-jev",
-      "kind": "tool",
-      "category": "computer-use",
-      "description": "Jev 选择 Android 操作，由 Mobilerun API 执行，提供工作室和 CLI。",
-      "distribution": "external",
-      "repository": "droidrun/mobile-jev",
-      "url": "https://github.com/droidrun/mobile-jev",
-      "version": "395fc222beac4f059f9a0beb337d114a2b066e99",
-      "revision": "395fc222beac4f059f9a0beb337d114a2b066e99",
-      "license": "MIT",
-      "licenseStatus": "GitHub API identifies MIT; upstream terms apply. Link and original summary only.",
-      "requires": [
-        "按固定提交的上游说明准备运行环境；本市场不提供该项目运行时。",
-        "实时 Jev 调用需要相应提供商凭据，数据发送范围按上游文档检查。"
-      ],
-      "status": "source-reviewed-not-run",
-      "routable": false,
-      "selection": "daily-github-discovery",
-      "inspectedAt": "2026-09-21",
-      "github": {
-        "owner": "droidrun",
-        "stars": 275,
-        "pushedAt": "2026-09-17T12:55:20Z",
-        "updatedAt": "2026-09-20T23:41:09Z",
-        "defaultBranch": "main",
-        "archived": false,
-        "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:23.192224+00:00"
-      },
-      "evidence": [
-        {
-          "url": "https://github.com/droidrun/mobile-jev/blob/395fc222beac4f059f9a0beb337d114a2b066e99/README.md#L9",
-          "summary": "Jev 选择 Android 操作，由 Mobilerun API 执行，提供工作室和 CLI。",
-          "basis": "upstream-documentation"
-        }
-      ],
-      "usageUrl": "https://github.com/droidrun/mobile-jev/blob/395fc222beac4f059f9a0beb337d114a2b066e99/README.md",
-      "usageNote": "先阅读 usageUrl 的固定提交说明；此条目的 install 为 null，不代表可以用 Skills CLI 安装整个仓库。"
     },
     {
       "id": "jevrouter",
@@ -1306,7 +1328,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:22.922284+00:00"
+        "checkedAt": "2026-09-21T00:05:22.922284+00:00",
+        "repositoryId": 1375641268,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1346,7 +1370,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:24.776817+00:00"
+        "checkedAt": "2026-09-21T00:05:24.776817+00:00",
+        "repositoryId": 1374800096,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1386,7 +1412,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:24.936090+00:00"
+        "checkedAt": "2026-09-21T00:05:24.936090+00:00",
+        "repositoryId": 1184844109,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1426,7 +1454,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-21T00:05:24.929382+00:00"
+        "checkedAt": "2026-09-21T00:05:24.929382+00:00",
+        "repositoryId": 1376627816,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1466,7 +1496,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-21T00:05:25.252916+00:00"
+        "checkedAt": "2026-09-21T00:05:25.252916+00:00",
+        "repositoryId": 1377680623,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1506,7 +1538,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:26.416993+00:00"
+        "checkedAt": "2026-09-21T00:05:26.416993+00:00",
+        "repositoryId": 1357590729,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1546,7 +1580,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-21T00:05:26.783103+00:00"
+        "checkedAt": "2026-09-21T00:05:26.783103+00:00",
+        "repositoryId": 1374676481,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1586,7 +1622,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:27.138393+00:00"
+        "checkedAt": "2026-09-21T00:05:27.138393+00:00",
+        "repositoryId": 1375142045,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1631,7 +1669,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:26.899910+00:00"
+        "checkedAt": "2026-09-21T00:05:26.899910+00:00",
+        "repositoryId": 1375014533,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1671,7 +1711,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-21T00:05:28.503859+00:00"
+        "checkedAt": "2026-09-21T00:05:28.503859+00:00",
+        "repositoryId": 1372537050,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1711,7 +1753,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-21T00:05:28.977813+00:00"
+        "checkedAt": "2026-09-21T00:05:28.977813+00:00",
+        "repositoryId": 1375172727,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1756,7 +1800,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:29.015695+00:00"
+        "checkedAt": "2026-09-21T00:05:29.015695+00:00",
+        "repositoryId": 1374967555,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1796,7 +1842,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:29.177162+00:00"
+        "checkedAt": "2026-09-21T00:05:29.177162+00:00",
+        "repositoryId": 1179222510,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1836,7 +1884,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-21T00:05:30.852626+00:00"
+        "checkedAt": "2026-09-21T00:05:30.852626+00:00",
+        "repositoryId": 1136599769,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1876,7 +1926,9 @@
         "defaultBranch": "master",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:30.987764+00:00"
+        "checkedAt": "2026-09-21T00:05:30.987764+00:00",
+        "repositoryId": 1373617155,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1916,7 +1968,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:31.080047+00:00"
+        "checkedAt": "2026-09-21T00:05:31.080047+00:00",
+        "repositoryId": 1372587647,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1956,7 +2010,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:32.153246+00:00"
+        "checkedAt": "2026-09-21T00:05:32.153246+00:00",
+        "repositoryId": 1372488678,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -1996,7 +2052,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:33.146494+00:00"
+        "checkedAt": "2026-09-21T00:05:33.146494+00:00",
+        "repositoryId": 1125663750,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2036,7 +2094,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:34.007199+00:00"
+        "checkedAt": "2026-09-21T00:05:34.007199+00:00",
+        "repositoryId": 983627253,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2076,7 +2136,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-21T00:05:34.388981+00:00"
+        "checkedAt": "2026-09-21T00:05:34.388981+00:00",
+        "repositoryId": 1027726942,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2116,7 +2178,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:35.083530+00:00"
+        "checkedAt": "2026-09-21T00:05:35.083530+00:00",
+        "repositoryId": 1374632146,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2156,7 +2220,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:36.411298+00:00"
+        "checkedAt": "2026-09-21T00:05:36.411298+00:00",
+        "repositoryId": 1232012824,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2196,7 +2262,9 @@
         "defaultBranch": "master",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:37.492426+00:00"
+        "checkedAt": "2026-09-21T00:05:37.492426+00:00",
+        "repositoryId": 1375721079,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2236,7 +2304,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:37.035554+00:00"
+        "checkedAt": "2026-09-21T00:05:37.035554+00:00",
+        "repositoryId": 1374363973,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2276,7 +2346,9 @@
         "defaultBranch": "master",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:37.116430+00:00"
+        "checkedAt": "2026-09-21T00:05:37.116430+00:00",
+        "repositoryId": 1155300084,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2316,7 +2388,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:37.484945+00:00"
+        "checkedAt": "2026-09-21T00:05:37.484945+00:00",
+        "repositoryId": 1357635350,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2356,7 +2430,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:38.216397+00:00"
+        "checkedAt": "2026-09-21T00:05:38.216397+00:00",
+        "repositoryId": 1375286981,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2401,7 +2477,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:39.257607+00:00"
+        "checkedAt": "2026-09-21T00:05:39.257607+00:00",
+        "repositoryId": 1237163046,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2441,7 +2519,9 @@
         "defaultBranch": "release",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:39.828098+00:00"
+        "checkedAt": "2026-09-21T00:05:39.828098+00:00",
+        "repositoryId": 993805781,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2481,7 +2561,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-21T00:05:39.415476+00:00"
+        "checkedAt": "2026-09-21T00:05:39.415476+00:00",
+        "repositoryId": 1375083492,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2527,7 +2609,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:40.406866+00:00"
+        "checkedAt": "2026-09-21T00:05:40.406866+00:00",
+        "repositoryId": 967524061,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2567,7 +2651,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:41.582285+00:00"
+        "checkedAt": "2026-09-21T00:05:41.582285+00:00",
+        "repositoryId": 1137850293,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2577,86 +2663,6 @@
         }
       ],
       "usageUrl": "https://github.com/nicobailon/pi-mcp-adapter/blob/199b4daaf708bd49e0bab9141255c3cb10f50a58/README.md",
-      "usageNote": "先阅读 usageUrl 的固定提交说明；此条目的 install 为 null，不代表可以用 Skills CLI 安装整个仓库。"
-    },
-    {
-      "id": "quackd",
-      "kind": "tool",
-      "category": "simulation",
-      "description": "机器人 CLI 的可选 Jev 离散步骤选择器；上游声明尚未完成真实 API 或硬件验证。",
-      "distribution": "external",
-      "repository": "rokbenko/quackd",
-      "url": "https://github.com/rokbenko/quackd",
-      "version": "6073829048b4c8152b7260d3c1d2af62709bfd02",
-      "revision": "6073829048b4c8152b7260d3c1d2af62709bfd02",
-      "license": "Apache-2.0",
-      "licenseStatus": "GitHub API identifies Apache-2.0; upstream terms apply. Link and original summary only.",
-      "requires": [
-        "按固定提交的上游说明准备运行环境；本市场不提供该项目运行时。",
-        "实时 Jev 调用需要相应提供商凭据，数据发送范围按上游文档检查。"
-      ],
-      "status": "source-reviewed-not-run",
-      "routable": false,
-      "selection": "daily-github-discovery",
-      "inspectedAt": "2026-09-21",
-      "github": {
-        "owner": "rokbenko",
-        "stars": 219,
-        "pushedAt": "2026-09-19T07:07:06Z",
-        "updatedAt": "2026-09-20T16:46:13Z",
-        "defaultBranch": "main",
-        "archived": false,
-        "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-21T00:05:41.949999+00:00"
-      },
-      "evidence": [
-        {
-          "url": "https://github.com/rokbenko/quackd/blob/6073829048b4c8152b7260d3c1d2af62709bfd02/README.md#L172",
-          "summary": "机器人 CLI 的可选 Jev 离散步骤选择器；上游声明尚未完成真实 API 或硬件验证。",
-          "basis": "upstream-documentation"
-        }
-      ],
-      "usageUrl": "https://github.com/rokbenko/quackd/blob/6073829048b4c8152b7260d3c1d2af62709bfd02/README.md",
-      "usageNote": "先阅读 usageUrl 的固定提交说明；此条目的 install 为 null，不代表可以用 Skills CLI 安装整个仓库。"
-    },
-    {
-      "id": "pi-fabric",
-      "kind": "tool",
-      "category": "agent-automation",
-      "description": "Pi 工具运行时提供 Jev 类型化判断、有界循环和可选浏览器连接。",
-      "distribution": "external",
-      "repository": "monotykamary/pi-fabric",
-      "url": "https://github.com/monotykamary/pi-fabric",
-      "version": "6b17e90c57be4074454fdc25d78f394980008e15",
-      "revision": "6b17e90c57be4074454fdc25d78f394980008e15",
-      "license": "MIT",
-      "licenseStatus": "GitHub API identifies MIT; upstream terms apply. Link and original summary only.",
-      "requires": [
-        "按固定提交的上游说明准备运行环境；本市场不提供该项目运行时。",
-        "实时 Jev 调用需要相应提供商凭据，数据发送范围按上游文档检查。"
-      ],
-      "status": "source-reviewed-not-run",
-      "routable": false,
-      "selection": "daily-github-discovery",
-      "inspectedAt": "2026-09-21",
-      "github": {
-        "owner": "monotykamary",
-        "stars": 241,
-        "pushedAt": "2026-09-20T16:37:14Z",
-        "updatedAt": "2026-09-20T16:37:18Z",
-        "defaultBranch": "main",
-        "archived": false,
-        "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:41.688639+00:00"
-      },
-      "evidence": [
-        {
-          "url": "https://github.com/monotykamary/pi-fabric/blob/6b17e90c57be4074454fdc25d78f394980008e15/README.md#L148",
-          "summary": "Pi 工具运行时提供 Jev 类型化判断、有界循环和可选浏览器连接。",
-          "basis": "upstream-documentation"
-        }
-      ],
-      "usageUrl": "https://github.com/monotykamary/pi-fabric/blob/6b17e90c57be4074454fdc25d78f394980008e15/README.md",
       "usageNote": "先阅读 usageUrl 的固定提交说明；此条目的 install 为 null，不代表可以用 Skills CLI 安装整个仓库。"
     },
     {
@@ -2687,7 +2693,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:43.045453+00:00"
+        "checkedAt": "2026-09-21T00:05:43.045453+00:00",
+        "repositoryId": 1254084271,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2727,7 +2735,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "AGPL-3.0",
-        "checkedAt": "2026-09-21T00:05:46.108723+00:00"
+        "checkedAt": "2026-09-21T00:05:46.108723+00:00",
+        "repositoryId": 1333512539,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2807,7 +2817,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:46.450052+00:00"
+        "checkedAt": "2026-09-21T00:05:46.450052+00:00",
+        "repositoryId": 954393326,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2847,7 +2859,9 @@
         "defaultBranch": "master",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:46.578817+00:00"
+        "checkedAt": "2026-09-21T00:05:46.578817+00:00",
+        "repositoryId": 1178198291,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2857,7 +2871,10 @@
         }
       ],
       "usageUrl": "https://github.com/caliber-ai-org/ai-setup/blob/b37834125b42bdbb9b742302694f9b035d8df256/README.md",
-      "usageNote": "先阅读 usageUrl 的固定提交说明；此条目的 install 为 null，不代表可以用 Skills CLI 安装整个仓库。"
+      "usageNote": "先阅读 usageUrl 的固定提交说明；此条目的 install 为 null，不代表可以用 Skills CLI 安装整个仓库。",
+      "repositoryAliases": [
+        "caliber-labs/ai-setup"
+      ]
     },
     {
       "id": "openinference-typesafe",
@@ -2887,7 +2904,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-21T00:05:47.008073+00:00"
+        "checkedAt": "2026-09-21T00:05:47.008073+00:00",
+        "repositoryId": 735999703,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2927,7 +2946,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-21T00:05:47.906917+00:00"
+        "checkedAt": "2026-09-21T00:05:47.906917+00:00",
+        "repositoryId": 704749838,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -2967,7 +2988,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-21T00:05:48.510766+00:00"
+        "checkedAt": "2026-09-21T00:05:48.510766+00:00",
+        "repositoryId": 987623716,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3007,7 +3030,9 @@
         "defaultBranch": "master",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-21T00:05:48.356156+00:00"
+        "checkedAt": "2026-09-21T00:05:48.356156+00:00",
+        "repositoryId": 593131870,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3047,7 +3072,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:27.994647+00:00"
+        "checkedAt": "2026-09-22T00:05:27.994647+00:00",
+        "repositoryId": 1379574728,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3095,7 +3122,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:28.351210+00:00"
+        "checkedAt": "2026-09-22T00:05:28.351210+00:00",
+        "repositoryId": 1372038548,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3140,7 +3169,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-22T00:05:28.127617+00:00"
+        "checkedAt": "2026-09-22T00:05:28.127617+00:00",
+        "repositoryId": 1284653133,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3185,7 +3216,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "NOASSERTION",
-        "checkedAt": "2026-09-22T00:05:30.169439+00:00"
+        "checkedAt": "2026-09-22T00:05:30.169439+00:00",
+        "repositoryId": 564072810,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3227,7 +3260,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-22T00:05:30.212353+00:00"
+        "checkedAt": "2026-09-22T00:05:30.212353+00:00",
+        "repositoryId": 1377427328,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3272,7 +3307,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-22T00:05:30.910192+00:00"
+        "checkedAt": "2026-09-22T00:05:30.910192+00:00",
+        "repositoryId": 1378490139,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3317,7 +3354,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:32.243605+00:00"
+        "checkedAt": "2026-09-22T00:05:32.243605+00:00",
+        "repositoryId": 1373914715,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3362,7 +3401,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:32.266540+00:00"
+        "checkedAt": "2026-09-22T00:05:32.266540+00:00",
+        "repositoryId": 1373629346,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3407,7 +3448,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:32.722665+00:00"
+        "checkedAt": "2026-09-22T00:05:32.722665+00:00",
+        "repositoryId": 1377868587,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3452,7 +3495,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-22T00:05:36.291020+00:00"
+        "checkedAt": "2026-09-22T00:05:36.291020+00:00",
+        "repositoryId": 1138809556,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3497,7 +3542,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:37.385401+00:00"
+        "checkedAt": "2026-09-22T00:05:37.385401+00:00",
+        "repositoryId": 1378328067,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3542,7 +3589,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-22T00:05:38.953113+00:00"
+        "checkedAt": "2026-09-22T00:05:38.953113+00:00",
+        "repositoryId": 1373968205,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3587,7 +3636,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "GPL-3.0",
-        "checkedAt": "2026-09-22T00:05:41.679367+00:00"
+        "checkedAt": "2026-09-22T00:05:41.679367+00:00",
+        "repositoryId": 1296982152,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3632,7 +3683,9 @@
         "defaultBranch": "master",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:42.082792+00:00"
+        "checkedAt": "2026-09-22T00:05:42.082792+00:00",
+        "repositoryId": 1182306628,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3677,7 +3730,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:43.666788+00:00"
+        "checkedAt": "2026-09-22T00:05:43.666788+00:00",
+        "repositoryId": 1376485296,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3722,7 +3777,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-22T00:05:44.180491+00:00"
+        "checkedAt": "2026-09-22T00:05:44.180491+00:00",
+        "repositoryId": 638951438,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3767,7 +3824,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "NOASSERTION",
-        "checkedAt": "2026-09-22T00:05:47.417837+00:00"
+        "checkedAt": "2026-09-22T00:05:47.417837+00:00",
+        "repositoryId": 1329587981,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3782,7 +3841,10 @@
         }
       ],
       "usageUrl": "https://github.com/CatCatUncle/openworkbuddy/blob/379993b1ea9f00b84a8aadfeb602f5ef6b91747c/README.md",
-      "usageNote": "先阅读 usageUrl 的固定提交说明；此条目的 install 为 null，不代表可以用 Skills CLI 安装整个仓库。"
+      "usageNote": "先阅读 usageUrl 的固定提交说明；此条目的 install 为 null，不代表可以用 Skills CLI 安装整个仓库。",
+      "repositoryAliases": [
+        "CatCatUncle/AijentraWork"
+      ]
     },
     {
       "id": "jev-debugger",
@@ -3812,7 +3874,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:48.057488+00:00"
+        "checkedAt": "2026-09-22T00:05:48.057488+00:00",
+        "repositoryId": 928126422,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3857,7 +3921,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "NOASSERTION",
-        "checkedAt": "2026-09-22T00:05:48.682678+00:00"
+        "checkedAt": "2026-09-22T00:05:48.682678+00:00",
+        "repositoryId": 1374059973,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3902,7 +3968,9 @@
         "defaultBranch": "develop",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:48.408114+00:00"
+        "checkedAt": "2026-09-22T00:05:48.408114+00:00",
+        "repositoryId": 1083364012,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3947,7 +4015,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "NOASSERTION",
-        "checkedAt": "2026-09-22T00:05:48.766955+00:00"
+        "checkedAt": "2026-09-22T00:05:48.766955+00:00",
+        "repositoryId": 1344239263,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -3992,7 +4062,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:49.236931+00:00"
+        "checkedAt": "2026-09-22T00:05:49.236931+00:00",
+        "repositoryId": 1221034553,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4037,7 +4109,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:49.568958+00:00"
+        "checkedAt": "2026-09-22T00:05:49.568958+00:00",
+        "repositoryId": 1362275185,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4082,7 +4156,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-22T00:05:51.268858+00:00"
+        "checkedAt": "2026-09-22T00:05:51.268858+00:00",
+        "repositoryId": 843734873,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4127,7 +4203,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-22T00:05:50.942421+00:00"
+        "checkedAt": "2026-09-22T00:05:50.942421+00:00",
+        "repositoryId": 1068951466,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4172,7 +4250,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:51.373974+00:00"
+        "checkedAt": "2026-09-22T00:05:51.373974+00:00",
+        "repositoryId": 1081415439,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4217,7 +4297,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-22T00:05:53.326302+00:00"
+        "checkedAt": "2026-09-22T00:05:53.326302+00:00",
+        "repositoryId": 1019378367,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4262,7 +4344,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-23T00:05:32.619919+00:00"
+        "checkedAt": "2026-09-23T00:05:32.619919+00:00",
+        "repositoryId": 1374307251,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4307,7 +4391,9 @@
         "defaultBranch": "master",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-23T00:05:27.223106+00:00"
+        "checkedAt": "2026-09-23T00:05:27.223106+00:00",
+        "repositoryId": 1379617146,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4352,7 +4438,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-23T00:05:29.793759+00:00"
+        "checkedAt": "2026-09-23T00:05:29.793759+00:00",
+        "repositoryId": 1381675602,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4397,7 +4485,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-23T00:05:29.541407+00:00"
+        "checkedAt": "2026-09-23T00:05:29.541407+00:00",
+        "repositoryId": 1380600226,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4442,7 +4532,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-23T00:05:30.443566+00:00"
+        "checkedAt": "2026-09-23T00:05:30.443566+00:00",
+        "repositoryId": 1377916761,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4487,7 +4579,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-23T00:05:32.599173+00:00"
+        "checkedAt": "2026-09-23T00:05:32.599173+00:00",
+        "repositoryId": 1318187016,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4532,7 +4626,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-23T00:05:31.993390+00:00"
+        "checkedAt": "2026-09-23T00:05:31.993390+00:00",
+        "repositoryId": 1376284519,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4577,7 +4673,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "AGPL-3.0",
-        "checkedAt": "2026-09-23T00:05:32.189489+00:00"
+        "checkedAt": "2026-09-23T00:05:32.189489+00:00",
+        "repositoryId": 1201551010,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4622,7 +4720,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "NOASSERTION",
-        "checkedAt": "2026-09-23T00:05:33.255511+00:00"
+        "checkedAt": "2026-09-23T00:05:33.255511+00:00",
+        "repositoryId": 1379929433,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4667,7 +4767,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-23T00:05:34.841010+00:00"
+        "checkedAt": "2026-09-23T00:05:34.841010+00:00",
+        "repositoryId": 1378738225,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4707,7 +4809,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-23T00:05:39.985933+00:00"
+        "checkedAt": "2026-09-23T00:05:39.985933+00:00",
+        "repositoryId": 1378060456,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4752,7 +4856,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-23T00:05:40.563383+00:00"
+        "checkedAt": "2026-09-23T00:05:40.563383+00:00",
+        "repositoryId": 1377644325,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4797,7 +4903,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-23T00:05:40.926193+00:00"
+        "checkedAt": "2026-09-23T00:05:40.926193+00:00",
+        "repositoryId": 1378688797,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4812,7 +4920,10 @@
         }
       ],
       "usageUrl": "https://github.com/wdobry/laya-playground/blob/5a825ba0472a460830bc937907d43262a87410f8/README.md",
-      "usageNote": "只登记仓库内真实 Jev API 的比较入口；其本地替代模型不标为 Jev。未执行基准，也未复现上游结果。"
+      "usageNote": "只登记仓库内真实 Jev API 的比较入口；其本地替代模型不标为 Jev。未执行基准，也未复现上游结果。",
+      "repositoryAliases": [
+        "brainfunctioncollapse/laya-playground"
+      ]
     },
     {
       "id": "deepeval-jev",
@@ -4842,7 +4953,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-23T00:05:42.873209+00:00"
+        "checkedAt": "2026-09-23T00:05:42.873209+00:00",
+        "repositoryId": 676829188,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4887,7 +5000,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-23T00:05:45.844512+00:00"
+        "checkedAt": "2026-09-23T00:05:45.844512+00:00",
+        "repositoryId": 1343957927,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4932,7 +5047,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-23T00:05:46.581502+00:00"
+        "checkedAt": "2026-09-23T00:05:46.581502+00:00",
+        "repositoryId": 1379401527,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -4977,7 +5094,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "NOASSERTION",
-        "checkedAt": "2026-09-23T00:05:48.647794+00:00"
+        "checkedAt": "2026-09-23T00:05:48.647794+00:00",
+        "repositoryId": 1374733369,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -5022,7 +5141,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-23T00:05:49.626205+00:00"
+        "checkedAt": "2026-09-23T00:05:49.626205+00:00",
+        "repositoryId": 1193581660,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -5067,7 +5188,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-23T00:05:50.721827+00:00"
+        "checkedAt": "2026-09-23T00:05:50.721827+00:00",
+        "repositoryId": 1110874991,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -5112,7 +5235,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": "Apache-2.0",
-        "checkedAt": "2026-09-23T00:05:51.736589+00:00"
+        "checkedAt": "2026-09-23T00:05:51.736589+00:00",
+        "repositoryId": 1377674687,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -5157,7 +5282,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-23T00:05:52.687676+00:00"
+        "checkedAt": "2026-09-23T00:05:52.687676+00:00",
+        "repositoryId": 1379917275,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -5202,7 +5329,9 @@
         "defaultBranch": "main",
         "archived": false,
         "licenseSpdxId": null,
-        "checkedAt": "2026-09-23T00:05:54.056660+00:00"
+        "checkedAt": "2026-09-23T00:05:54.056660+00:00",
+        "repositoryId": 1375573671,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -5247,7 +5376,9 @@
         "defaultBranch": "master",
         "archived": false,
         "licenseSpdxId": "MIT",
-        "checkedAt": "2026-09-23T00:05:59.990126+00:00"
+        "checkedAt": "2026-09-23T00:05:59.990126+00:00",
+        "repositoryId": 722743025,
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -18794,7 +18925,8 @@
         "checkedAt": "2026-12-02T00:25:28.188392+00:00",
         "defaultBranch": "main",
         "archived": false,
-        "licenseSpdxId": "MIT"
+        "licenseSpdxId": "MIT",
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -18811,6 +18943,21 @@
           "url": "https://github.com/fabric-runtime/pi-fabric/blob/87879b67bf606882e9972d595285fd98c3cccbbe/LICENSE#L1",
           "summary": "固定提交的根许可证；具体组件可能另有条款。",
           "basis": "source-inspection"
+        }
+      ],
+      "idAliases": [
+        "pi-fabric"
+      ],
+      "repositoryAliases": [
+        "monotykamary/pi-fabric"
+      ],
+      "sourceHistory": [
+        {
+          "id": "pi-fabric",
+          "repository": "monotykamary/pi-fabric",
+          "revision": "6b17e90c57be4074454fdc25d78f394980008e15",
+          "inspectedAt": "2026-09-21",
+          "catalogRecord": "https://github.com/kangshifu1/jev-skills-market/blob/9934148fb6e3cc803d7573e5c5c4e301e9fa0339/plugins/jev-assistant/skills/jev-assistant/references/catalog.json"
         }
       ]
     },
@@ -19965,7 +20112,8 @@
         "checkedAt": "2026-12-03T00:07:19.253112+00:00",
         "defaultBranch": "main",
         "archived": false,
-        "licenseSpdxId": "Apache-2.0"
+        "licenseSpdxId": "Apache-2.0",
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -20022,6 +20170,21 @@
           "url": "https://github.com/rokbenko/roboglot/blob/57e6088733d9ab466fa50b7e42386fe7ee685362/LICENSE#L1",
           "summary": "固定提交根许可证为 Apache-2.0。",
           "basis": "source-inspection"
+        }
+      ],
+      "idAliases": [
+        "quackd"
+      ],
+      "repositoryAliases": [
+        "rokbenko/quackd"
+      ],
+      "sourceHistory": [
+        {
+          "id": "quackd",
+          "repository": "rokbenko/quackd",
+          "revision": "6073829048b4c8152b7260d3c1d2af62709bfd02",
+          "inspectedAt": "2026-09-21",
+          "catalogRecord": "https://github.com/kangshifu1/jev-skills-market/blob/9934148fb6e3cc803d7573e5c5c4e301e9fa0339/plugins/jev-assistant/skills/jev-assistant/references/catalog.json"
         }
       ]
     },
@@ -21465,7 +21628,8 @@
         "checkedAt": "2026-12-17T00:01:25.540428+00:00",
         "defaultBranch": "main",
         "archived": false,
-        "licenseSpdxId": "MIT"
+        "licenseSpdxId": "MIT",
+        "identityCheckedAt": "2026-12-21T00:07:28.614256+00:00"
       },
       "evidence": [
         {
@@ -21517,6 +21681,21 @@
           "url": "https://github.com/droidrun/mobilerun-agents/blob/b51c95187f106ab621463df42c809dfac2485556/LICENSE#L1",
           "summary": "根许可证为 MIT。",
           "basis": "source-inspection"
+        }
+      ],
+      "idAliases": [
+        "mobile-jev"
+      ],
+      "repositoryAliases": [
+        "droidrun/mobile-jev"
+      ],
+      "sourceHistory": [
+        {
+          "id": "mobile-jev",
+          "repository": "droidrun/mobile-jev",
+          "revision": "395fc222beac4f059f9a0beb337d114a2b066e99",
+          "inspectedAt": "2026-09-21",
+          "catalogRecord": "https://github.com/kangshifu1/jev-skills-market/blob/9934148fb6e3cc803d7573e5c5c4e301e9fa0339/plugins/jev-assistant/skills/jev-assistant/references/catalog.json"
         }
       ]
     },
@@ -21705,6 +21884,160 @@
         {
           "url": "https://github.com/bigai-nlco/Doppio/blob/74f8d17ce55b0e2e27bd876209f8061b0e966a42/LICENSE#L1",
           "summary": "固定提交代码根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "localix-cli-jev",
+      "kind": "tool",
+      "category": "automation",
+      "description": "Localix CLI（llx）通过 OpenRouter 调用 Jev，提供 stdin/文件的类型化判断，并可为编码任务提供运行建议。",
+      "distribution": "external",
+      "repository": "localixai/localix-cli",
+      "url": "https://github.com/localixai/localix-cli",
+      "version": "22475f5878f287027390c4c0fd698ed5cac633fd",
+      "revision": "22475f5878f287027390c4c0fd698ed5cac633fd",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-21",
+      "requires": [
+        "面向 macOS 和 Linux；固定工作区版本为 0.11.1，源码构建要求 Rust 1.89，npm 分发入口要求 Node.js 18+。具体安装方式见上游 Quick start。",
+        "Jev 判断需要 OpenRouter 凭据；默认决策模型为 ~typesafe/jev-latest。启用运行建议时，任务也会走该决策提供方；主编码模型另按宿主配置。"
+      ],
+      "usageUrl": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/README.md#L42",
+      "usageNote": "llx decide 将 stdin 或指定文件内容作为状态发送给决策模型。配置 OpenRouter key 后，--reasoning auto 的建议功能也可能发起 Jev 请求；上游提供 --no-advice / LLX_NO_ADVICE=1 关闭建议。程序本身可执行编码工具和插件，本次只核验决策调用链，未安装、运行命令、启用插件或调用模型，也未验证沙箱、性能和计费行为。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root license file identify MIT.",
+      "github": {
+        "repositoryId": 634675322,
+        "owner": "localixai",
+        "stars": 384,
+        "createdAt": "2023-04-30T22:04:58Z",
+        "pushedAt": "2026-12-20T22:50:27Z",
+        "updatedAt": "2026-12-20T23:47:03Z",
+        "checkedAt": "2026-12-21T00:07:28.614256+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/apps/server/src/providers.rs#L64",
+          "summary": "默认决策模型为 ~typesafe/jev-latest。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/apps/server/src/providers/deciding.rs#L46",
+          "summary": "提供方使用 OpenRouter 凭据创建 System One 决策客户端。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/packages/providers/openrouter/src/client.rs#L18",
+          "summary": "OpenRouter 客户端配置实际服务地址。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/packages/providers/openrouter/src/system_one.rs#L43",
+          "summary": "构造 model/state/questions 并调用 /systemone，读取 answers。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/apps/server/src/commands/decide.rs#L70",
+          "summary": "CLI 命令实际提交输入和问题。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/README.md#L117",
+          "summary": "上游说明 decide、默认建议和关闭建议的方式。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/Cargo.toml#L46",
+          "summary": "固定工作区声明版本和构建工具链。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/localixai/localix-cli/blob/22475f5878f287027390c4c0fd698ed5cac633fd/LICENSE#L1",
+          "summary": "根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "ai-chatbot-framework-jev",
+      "kind": "tool",
+      "category": "assistant",
+      "description": "AI Chatbot Framework 通过 TypeSafe 原生接口或 OpenRouter 提供 Jev 决策模型，供代理的 decide 工具处理布尔、选择和评分问题。",
+      "distribution": "external",
+      "repository": "alfredfrancis/ai-chatbot-framework",
+      "url": "https://github.com/alfredfrancis/ai-chatbot-framework",
+      "version": "fa069afdca4317c6d93568a37e3d6c14e42405a2",
+      "revision": "fa069afdca4317c6d93568a37e3d6c14e42405a2",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-21",
+      "requires": [
+        "固定后端版本为 2.0.0b2，需要 Python >=3.12；完整应用按上游 Quick start 或 Docker 部署说明准备数据库、任务服务和沙箱依赖。",
+        "在 Settings → Models 配置 typesafe 提供方及其 key，并选择 jev-latest；OpenRouter 路径使用对应凭据和 typesafe/jev-latest。服务端配置也可通过 ACF_MODELS_FILE 声明 kind=decision。"
+      ],
+      "usageUrl": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/README.md#L406",
+      "usageNote": "decide 工具发送传入状态、类型化问题和可选图片，调用会进入用量记录，并受预算检查约束。整个框架还具有代理工具、文件、任务调度和应用连接能力，不能把单个决策提供方的核验扩展为全部功能或隔离机制已验证。本次未部署、登录、处理聊天或个人文件、调用模型或运行上游测试。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root license file identify MIT.",
+      "github": {
+        "repositoryId": 76678740,
+        "owner": "alfredfrancis",
+        "stars": 2189,
+        "createdAt": "2016-12-16T19:10:56Z",
+        "pushedAt": "2026-12-20T21:53:19Z",
+        "updatedAt": "2026-12-18T19:55:53Z",
+        "checkedAt": "2026-12-21T00:07:28.614256+00:00",
+        "defaultBranch": "master",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/acf/decisions.py#L59",
+          "summary": "提供方定义包含 TypeSafe 原生地址和路径。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/acf/decisions.py#L206",
+          "summary": "构造带状态和类型化问题的原生请求。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/acf/decisions.py#L223",
+          "summary": "实际提交请求并验证回答。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/acf/decisions.py#L236",
+          "summary": "回答后记录决策用量，调用前检查预算。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/acf/system_mcp.py#L212",
+          "summary": "代理的 decide 工具连接到决策提供方。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/README.md#L464",
+          "summary": "上游给出 TypeSafe/OpenRouter Jev 的配置与模型 ID。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/backend/pyproject.toml#L5",
+          "summary": "固定后端依赖清单声明运行版本。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/alfredfrancis/ai-chatbot-framework/blob/fa069afdca4317c6d93568a37e3d6c14e42405a2/License.txt#L1",
+          "summary": "根许可证为 MIT。",
           "basis": "source-inspection"
         }
       ]

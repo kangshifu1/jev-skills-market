@@ -1,5 +1,5 @@
 import { parseArgs } from 'node:util';
-import { loadCatalog, validateCatalog, installCommand } from './catalog.mjs';
+import { loadCatalog, validateCatalog, installCommand, findCatalogEntry } from './catalog.mjs';
 import { buildRequest, routeTask } from './router.mjs';
 
 export async function main(args = process.argv.slice(2)) {
@@ -11,7 +11,7 @@ export async function main(args = process.argv.slice(2)) {
     if (values.help || !command) console.log('Jev Skills Market\n  list\n  show <skill-id>\n  route "task" [--live]\n  doctor\nRoute previews the exact request by default. --live uses TYPESAFE_API_KEY. No command executes a recommended skill.');
     else if (command === 'list') output(catalog.skills.map(s => ({ id: s.id, kind: s.kind ?? 'skill', distribution: s.distribution, category: s.category, status: s.status })));
     else if (command === 'show') {
-      const skill = catalog.skills.find(s => s.id === rest[0]);
+      const skill = findCatalogEntry(catalog, rest[0]);
       if (!skill) throw new Error('Unknown skill');
       output({ ...skill, install: installCommand(skill) });
     } else if (command === 'route') {

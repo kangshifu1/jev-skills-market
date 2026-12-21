@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — 2026-12-21
+
+- Add Localix and AI Chatbot Framework Jev integrations with pinned source evidence.
+- Consolidate three repository-transfer duplicates without losing old lookup IDs or source history; backfill verified repository IDs and validate identity/alias collisions.
+
 ## Unreleased — 2026-12-19
 
 - Add Doppio with pinned native Jev decisions, desktop requirements and model-license scope; record the OpenDive contract mismatch and planned dsh-myintent integration as exclusions.

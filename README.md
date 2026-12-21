@@ -73,6 +73,10 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-21（main）
+
+新增 Localix CLI（384★）与 AI Chatbot Framework（2189★），均为源码审核、未实测。同时合并 3 组仓库迁移重复项，补齐 119 项仓库 ID，保留旧查询 ID 和历史来源；目录现有 414 项。[审核与身份修正记录](docs/discovery/2026-12-21.md)
+
 ## 每日发现：2026-12-19（main）
 
 新增 Doppio（130★）macOS 桌面助手，目录共 415 项。核验 Jev 配置、请求与结果处理链；仅审核源码，未实测，系统权限及可选模型条款已注明。[审核与使用条件](docs/discovery/2026-12-19.md)

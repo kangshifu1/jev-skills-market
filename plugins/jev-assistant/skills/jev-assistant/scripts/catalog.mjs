@@ -2,20 +2,39 @@ import { readFile } from 'node:fs/promises';
 export async function loadCatalog() {
   return JSON.parse(await readFile(new URL('../references/catalog.json', import.meta.url), 'utf8'));
 }
+export function findCatalogEntry(catalog, id) {
+  return catalog.skills.find(skill => skill.id === id || skill.idAliases?.includes(id));
+}
 export function validateCatalog(catalog) {
   if (catalog.schemaVersion !== 1 || !Array.isArray(catalog.skills) || !catalog.skills.length) throw new Error('Invalid catalog');
   const ids = new Set();
   const externalRepositories = new Set();
+  const externalRepositoryIds = new Set();
   for (const skill of catalog.skills) {
-    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(skill.id) || ids.has(skill.id)) throw new Error('Invalid or duplicate skill ID');
+    if (typeof skill.id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(skill.id) || ids.has(skill.id)) throw new Error('Invalid or duplicate skill ID');
     ids.add(skill.id);
+    if (skill.idAliases !== undefined && !Array.isArray(skill.idAliases)) throw new Error('Invalid skill aliases');
+    for (const alias of skill.idAliases ?? []) {
+      if (typeof alias !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(alias) || ids.has(alias)) throw new Error('Invalid or duplicate skill alias');
+      ids.add(alias);
+    }
     if (typeof skill.description !== 'string' || !skill.description || !['external', 'bundled'].includes(skill.distribution)) throw new Error('Invalid skill metadata');
     if (!/^[\w.-]+\/[\w.-]+$/.test(skill.repository) || !skill.version || !Array.isArray(skill.requires)) throw new Error('Missing install metadata');
     if (skill.kind !== undefined && !['skill', 'catalog', 'tool'].includes(skill.kind)) throw new Error('Invalid entry kind');
     if (skill.distribution === 'external') {
-      const repository = skill.repository.toLowerCase();
-      if (externalRepositories.has(repository)) throw new Error('Duplicate external repository');
-      externalRepositories.add(repository);
+      if (skill.repositoryAliases !== undefined && !Array.isArray(skill.repositoryAliases)) throw new Error('Invalid repository aliases');
+      for (const repository of [skill.repository, ...(skill.repositoryAliases ?? [])]) {
+        if (typeof repository !== 'string' || !/^[\w.-]+\/[\w.-]+$/.test(repository)) throw new Error('Invalid repository alias');
+        const normalized = repository.toLowerCase();
+        if (externalRepositories.has(normalized)) throw new Error('Duplicate external repository');
+        externalRepositories.add(normalized);
+      }
+      const repositoryId = skill.github?.repositoryId;
+      if (repositoryId !== undefined) {
+        if (!Number.isSafeInteger(repositoryId) || repositoryId <= 0) throw new Error('Invalid GitHub repository ID');
+        if (externalRepositoryIds.has(repositoryId)) throw new Error('Duplicate GitHub repository ID');
+        externalRepositoryIds.add(repositoryId);
+      }
     }
     if (['catalog', 'tool'].includes(skill.kind) && (skill.distribution !== 'external' || !/^[0-9a-f]{40}$/.test(skill.revision ?? '') || skill.url !== `https://github.com/${skill.repository}`)) throw new Error('Invalid external source');
     if (skill.selection === 'daily-github-discovery') {

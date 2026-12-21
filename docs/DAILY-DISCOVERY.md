@@ -28,8 +28,11 @@ Jev / TypeSafe AI 项目。此任务由维护者本地 Codex 调度，不是本�
 
 去重同时检查 `repositoryAliases`。仓库改名或迁移组织时，先用 GitHub 当前 API
 确认新旧地址返回相同的仓库 ID，再补充别名；保留原条目的固定提交和历史检查快照。
+仓库迁移后也以 `github.repositoryId` 校验唯一性。合并重复项时保留历史记录，旧查询 ID
+写入 `idAliases` 并继续支持 `show`；`repositoryAliases`、查询别名和仓库 ID 都不得冲突。
 
 每天的新增与排除理由保存在 `docs/discovery/`。最近记录：
+[2026-12-21](discovery/2026-12-21.md) ·
 [2026-12-19](discovery/2026-12-19.md) ·
 [2026-12-18](discovery/2026-12-18.md) ·
 [2026-12-17](discovery/2026-12-17.md) ·
