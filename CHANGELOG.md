@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — 2026-12-23
+
+- Add Lens, LangChain Elixir and Issue Graph with pinned Jev call-chain evidence, runtime requirements and source-only verification.
+- Record LangChain license recognition separately from its source declaration and note Issue Graph's deprecated Gateway endpoint.
+
 ## Unreleased — 2026-12-21
 
 - Add Localix and AI Chatbot Framework Jev integrations with pinned source evidence.

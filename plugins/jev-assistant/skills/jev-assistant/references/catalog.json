@@ -22041,6 +22041,227 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "lens-jev-gateway",
+      "kind": "tool",
+      "category": "gateway",
+      "description": "Lens 多协议网关提供 Jev /v1/systemone 非流式直通，通过服务端渠道凭据转发至 TypeSafe；不把 Jev 转换为聊天协议。",
+      "distribution": "external",
+      "repository": "dyedd/lens",
+      "url": "https://github.com/dyedd/lens",
+      "version": "98694568dccbf8815748ec02bf03e38485797c58",
+      "revision": "98694568dccbf8815748ec02bf03e38485797c58",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-23",
+      "requires": [
+        "独立部署 Lens；上游提供 Docker Compose 说明，源码后端要求 Python >=3.14。",
+        "在服务端渠道配置 https://api.typesafe.ai、TypeSafe 上游凭据及 Jev 模型组；客户端使用单独的 Lens Gateway Key。"
+      ],
+      "usageUrl": "https://github.com/dyedd/lens/blob/98694568dccbf8815748ec02bf03e38485797c58/docs/guide/clients.md#L183",
+      "usageNote": "按固定版本的客户端与站点说明配置；JSON 或图片 multipart 请求进入 /v1/systemone，拒绝流式请求，模型组映射到上游模型。实际部署、转发、图像和故障转移均未实测；市场不提供一键 Skill 安装命令。",
+      "license": "MIT",
+      "licenseStatus": "GitHub SPDX and the pinned root LICENSE identify MIT.",
+      "github": {
+        "repositoryId": 1205852991,
+        "owner": "dyedd",
+        "stars": 130,
+        "createdAt": "2026-04-09T10:45:29Z",
+        "pushedAt": "2026-12-22T16:54:59Z",
+        "updatedAt": "2026-12-22T16:56:20Z",
+        "checkedAt": "2026-12-23T00:06:09.854383+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/dyedd/lens/blob/98694568dccbf8815748ec02bf03e38485797c58/docs/guide/sites.md#L28",
+          "summary": "站点文档明确指定 TypeSafe 官方 API 基址及 /v1/systemone、/v1/models，而非只有通用协议兼容声明。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/dyedd/lens/blob/98694568dccbf8815748ec02bf03e38485797c58/backend/src/lens_backend/service/proxy_routes.py#L269",
+          "summary": "已认证的 Jev 路由处理 JSON/multipart，检查非流式限制并传入 ProtocolKind.JEV 的代理流程。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/dyedd/lens/blob/98694568dccbf8815748ec02bf03e38485797c58/backend/src/lens_backend/upstream_request.py#L37",
+          "summary": "上游请求映射到 systemone 路径，使用渠道 API key 的 Bearer 认证，并允许转发 TypeSafe 图片与长上下文头。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/dyedd/lens/blob/98694568dccbf8815748ec02bf03e38485797c58/backend/src/lens_backend/service/proxy/proxy_attempt.py#L219",
+          "summary": "同协议路径保留请求结构并把模型组映射为目标模型；参数覆盖由网关配置控制。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/dyedd/lens/blob/98694568dccbf8815748ec02bf03e38485797c58/backend/src/lens_backend/service/proxy/proxy_upstream.py#L800",
+          "summary": "共享代理实际通过 HTTP 客户端发送上游请求；非转换响应路径保留上游 JSON 返回。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/dyedd/lens/blob/98694568dccbf8815748ec02bf03e38485797c58/backend/pyproject.toml#L5",
+          "summary": "源码后端声明 Python >=3.14；未安装或执行上游依赖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/dyedd/lens/blob/98694568dccbf8815748ec02bf03e38485797c58/LICENSE#L1",
+          "summary": "固定提交的根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "langchain-elixir-jev",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Elixir LangChain 的 DecisionJev 提供原生 TypeSafe 决策客户端：发送 state 与 typed questions，解析同名 answers 及用量，供应用自行处理判断。",
+      "distribution": "external",
+      "repository": "brainlid/langchain",
+      "url": "https://github.com/brainlid/langchain",
+      "version": "331fdce0d3a0566f7984dce429b1dced3ff8b892",
+      "revision": "331fdce0d3a0566f7984dce429b1dced3ff8b892",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-23",
+      "requires": [
+        "Elixir ~>1.17 与上游 LangChain 依赖；固定源码的 mix.exs 版本为 0.18.0，不据此声称已发布包包含该提交。",
+        "服务端通过 :typesafe_api_key 应用配置或模型字段提供 TypeSafe 凭据；默认模型 jev-latest、端点 https://api.typesafe.ai/v1/systemone。"
+      ],
+      "usageUrl": "https://github.com/brainlid/langchain/blob/331fdce0d3a0566f7984dce429b1dced3ff8b892/README.md#L372",
+      "usageNote": "参考固定 README，以 DecisionJev.new! 配置客户端后调用 DecisionModel.decide；支持文本/JSON，图像仅内联 PNG/JPEG，不支持图像 URL 或文件。HTTP、解析及超时错误返回错误结果；调用结果不授予执行权限。未运行 Mix 测试、真实模型或图像请求。",
+      "license": "Apache-2.0",
+      "licenseStatus": "Pinned LICENSE and mix.exs declare Apache-2.0; GitHub API license recognition is NOASSERTION. These are recorded separately.",
+      "github": {
+        "repositoryId": 665653661,
+        "owner": "brainlid",
+        "stars": 1220,
+        "createdAt": "2023-07-12T17:27:16Z",
+        "pushedAt": "2026-12-22T23:32:39Z",
+        "updatedAt": "2026-12-11T17:26:12Z",
+        "checkedAt": "2026-12-23T00:06:09.854383+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "NOASSERTION"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/brainlid/langchain/blob/331fdce0d3a0566f7984dce429b1dced3ff8b892/lib/decision_models/decision_jev.ex#L49",
+          "summary": "默认连接 TypeSafe 官方 /v1/systemone，模型为 jev-latest，并从服务端应用配置读取 API key。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/brainlid/langchain/blob/331fdce0d3a0566f7984dce429b1dced3ff8b892/lib/decision_models/decision_jev.ex#L122",
+          "summary": "for_api 组织 model、questions 与 state；内联 PNG/JPEG 转为 assets，并按需设置图片或长上下文头。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/brainlid/langchain/blob/331fdce0d3a0566f7984dce429b1dced3ff8b892/lib/decision_models/decision_jev.ex#L185",
+          "summary": "Req 请求设置 JSON、超时和 Bearer 认证；关闭 Req 自带重试，连接关闭错误由公共层处理。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/brainlid/langchain/blob/331fdce0d3a0566f7984dce429b1dced3ff8b892/lib/decision_models/decision_model.ex#L213",
+          "summary": "公共解析器读取 answers map、返回模型与 token usage，并对异常响应返回 LangChainError。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/brainlid/langchain/blob/331fdce0d3a0566f7984dce429b1dced3ff8b892/lib/decision_models/decision_model.ex#L338",
+          "summary": "公共 HTTP 实现调用 Req.post；超时返回错误，连接关闭仅按配置次数重试。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/brainlid/langchain/blob/331fdce0d3a0566f7984dce429b1dced3ff8b892/mix.exs#L11",
+          "summary": "上游声明 Elixir ~>1.17；本轮没有安装或执行依赖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/brainlid/langchain/blob/331fdce0d3a0566f7984dce429b1dced3ff8b892/LICENSE#L3",
+          "summary": "根 LICENSE 声明 Apache License 2.0，与 GitHub API 的 NOASSERTION 识别值分开保留。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "issue-graph-jev",
+      "kind": "tool",
+      "category": "development",
+      "description": "Issue Graph 的 classify 命令通过 Vercel AI Gateway 调用 typesafe-ai/jev，基于公开 GitHub issue 证据提出类型、组件与信号建议，保留人工审阅。",
+      "distribution": "external",
+      "repository": "vercel-labs/issue-graph",
+      "url": "https://github.com/vercel-labs/issue-graph",
+      "version": "ed545816d2faf0cf55a831d4c69bbcd9f13475ea",
+      "revision": "ed545816d2faf0cf55a831d4c69bbcd9f13475ea",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-23",
+      "requires": [
+        "Node.js >=20、独立 Issue Graph CLI，以及可读取目标公开仓库的 GitHub CLI 环境。",
+        "新推理从本地进程环境读取 AI_GATEWAY_API_KEY；组件分类需提供对应仓库的 taxonomy，普通图抓取不调用模型。"
+      ],
+      "usageUrl": "https://github.com/vercel-labs/issue-graph/blob/ed545816d2faf0cf55a831d4c69bbcd9f13475ea/README.md#L80",
+      "usageNote": "先参考 classify --dry-run 预览：读取公开 GitHub 证据但不调用 Gateway；--cached 为离线历史结果，不代表实时验证。获准的推理受 max-calls 限制，固定 TypeSafe provider、无模型回退，建议始终人工复核且不写 GitHub。此固定版本仍使用已弃用但保留兼容的 /v1/evaluate；部署前应检查上游迁移和兼容性。未运行上游 CLI、模型调用或真实 issue 分类。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub SPDX, pinned package.json and the root LICENSE identify Apache-2.0.",
+      "github": {
+        "repositoryId": 1313021849,
+        "owner": "vercel-labs",
+        "stars": 229,
+        "createdAt": "2026-07-26T17:42:48Z",
+        "pushedAt": "2026-12-22T01:25:13Z",
+        "updatedAt": "2026-12-09T23:31:13Z",
+        "checkedAt": "2026-12-23T00:06:09.854383+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/vercel-labs/issue-graph/blob/ed545816d2faf0cf55a831d4c69bbcd9f13475ea/src/semantic-jev.ts#L39",
+          "summary": "适配器固定 AI Gateway /v1/evaluate，限制请求/响应大小和超时；请求必须为 typesafe-ai/jev 且 providerOptions.gateway.only 为 typesafe-ai。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/issue-graph/blob/ed545816d2faf0cf55a831d4c69bbcd9f13475ea/src/semantic-jev.ts#L330",
+          "summary": "真实发送入口使用 POST、Bearer key 和 JSON 请求；错误响应、超时、重定向与解析失败进入错误路径。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/issue-graph/blob/ed545816d2faf0cf55a831d4c69bbcd9f13475ea/src/semantic-run.ts#L665",
+          "summary": "分类执行流程确实调用 Jev 适配器并处理返回值；不是仅在 README 中提及模型。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/issue-graph/blob/ed545816d2faf0cf55a831d4c69bbcd9f13475ea/src/semantic-evaluation.ts#L242",
+          "summary": "返回结果校验同名 answers 与问题类型；策略把不确定、冲突或缺失证据送入 needs-review。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/issue-graph/blob/ed545816d2faf0cf55a831d4c69bbcd9f13475ea/src/semantic-cli.ts#L357",
+          "summary": "CLI 从本地环境获取 Gateway 凭据；缓存模式拒绝新推理，源码同时记录阶段及总耗时。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/issue-graph/blob/ed545816d2faf0cf55a831d4c69bbcd9f13475ea/README.md#L80",
+          "summary": "上游文档区分无模型的图处理、dry-run、缓存和付费语义分类；所有建议需人工审核，不改变 GitHub。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/issue-graph/blob/ed545816d2faf0cf55a831d4c69bbcd9f13475ea/package.json#L66",
+          "summary": "包声明 Node.js >=20 与 Apache-2.0；按独立 CLI 工具收录而非独立 Skill。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/vercel-labs/issue-graph/blob/ed545816d2faf0cf55a831d4c69bbcd9f13475ea/LICENSE#L1",
+          "summary": "固定提交的根许可证为 Apache License 2.0。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }
