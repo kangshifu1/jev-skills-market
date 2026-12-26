@@ -22262,6 +22262,224 @@
           "basis": "source-inspection"
         }
       ]
+    },
+    {
+      "id": "google-adk-typesafe",
+      "kind": "tool",
+      "category": "sdk",
+      "description": "Google ADK Python 的 TypesafeClassifier 将 Choice、Binary 和 Score 问题提交到 TypeSafe Jev，校验结构化答案，并可接入实验性 ClassifierNode 工作流。",
+      "distribution": "external",
+      "repository": "google/adk-python",
+      "url": "https://github.com/google/adk-python",
+      "version": "229e79b64a74cfabbec5672c37380e4289f97979",
+      "revision": "229e79b64a74cfabbec5672c37380e4289f97979",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-26",
+      "requires": [
+        "Python >=3.11 与包含该固定提交实现的 Google ADK；无需单独 TypeSafe SDK，HTTP 层使用 ADK 的 httpx 依赖。",
+        "服务端配置 TYPESAFE_API_KEY；默认 API 根地址 https://api.typesafe.ai、模型 jev-latest，可通过客户端参数或 TYPESAFE_BASE_URL 配置地址。"
+      ],
+      "usageUrl": "https://github.com/google/adk-python/blob/229e79b64a74cfabbec5672c37380e4289f97979/docs/guides/integrations/typesafe/typesafe_classifier/index.md#L21",
+      "usageNote": "按固定文档使用 TypesafeClassifier.classify；Binary 转成 Noul，返回同名 answers。支持文本与 JSON，非文本 Content 输入被拒绝；缺失密钥、HTTP 或返回校验失败抛错。labs.classifiers 与 ClassifierNode 属实验性接口，部署前核对所装版本；本轮未运行 ADK、工作流或模型。",
+      "license": "Apache-2.0",
+      "licenseStatus": "GitHub API and the pinned root LICENSE identify Apache-2.0.",
+      "github": {
+        "repositoryId": 958830659,
+        "owner": "google",
+        "stars": 22826,
+        "createdAt": "2025-04-01T20:44:40Z",
+        "pushedAt": "2026-12-24T03:17:39Z",
+        "updatedAt": "2026-12-25T20:28:16Z",
+        "checkedAt": "2026-12-26T00:04:46.375859+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "Apache-2.0"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/google/adk-python/blob/229e79b64a74cfabbec5672c37380e4289f97979/src/google/adk/integrations/typesafe/_typesafe_classifier.py#L44",
+          "summary": "原生适配器默认连接 TypeSafe 官方 API，路径为 /v1/systemone，默认模型 jev-latest。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/google/adk-python/blob/229e79b64a74cfabbec5672c37380e4289f97979/src/google/adk/integrations/typesafe/_typesafe_classifier.py#L261",
+          "summary": "HTTP 实际发送入口用 httpx.AsyncClient.post、JSON 请求和 Bearer 认证；密钥来自客户端字段或服务端环境。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/google/adk-python/blob/229e79b64a74cfabbec5672c37380e4289f97979/src/google/adk/integrations/typesafe/_typesafe_classifier.py#L292",
+          "summary": "classify 构造 model、state、questions，并将 answers map 转换为经过类型与数值校验的分类结果。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/google/adk-python/blob/229e79b64a74cfabbec5672c37380e4289f97979/src/google/adk/labs/classifiers/_classifier_node.py#L442",
+          "summary": "实验性工作流节点通过 BaseClassifier 接口调用分类器，可使用 TypesafeClassifier；并非所有 ADK 分类器都使用 Jev。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/google/adk-python/blob/229e79b64a74cfabbec5672c37380e4289f97979/pyproject.toml#L15",
+          "summary": "上游 Python 运行要求为 >=3.11；本轮未安装其依赖。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/google/adk-python/blob/229e79b64a74cfabbec5672c37380e4289f97979/LICENSE#L2",
+          "summary": "固定源码的根许可证为 Apache License 2.0。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "minuspod-typesafe-detection",
+      "kind": "tool",
+      "category": "media-analysis",
+      "description": "MinusPod 的可选 TypeSafe 路由向 Jev 提交转录窗口，对每行提出 Noul 广告判断，再以代码合并区间并用 Choice 分类广告片段。",
+      "distribution": "external",
+      "repository": "ttlequals0/MinusPod",
+      "url": "https://github.com/ttlequals0/MinusPod",
+      "version": "6d14cb8cd5d4c6b4ed3695a7f7c827463d0b23c0",
+      "revision": "6d14cb8cd5d4c6b4ed3695a7f7c827463d0b23c0",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-26",
+      "requires": [
+        "独立部署 MinusPod；采用上游 Docker Compose 或本地部署方式，并配置所需转录后端。",
+        "在 AI 与转录设置中选择 TypeSafe 和适用模型；主凭据槽使用 TYPESAFE_API_KEY 或已保存的 TypeSafe key，副槽使用自己的服务端 key。",
+        "审稿、章节生成、Pattern Cleanup 和聊天故障转移需其他受支持的 LLM 路由。"
+      ],
+      "usageUrl": "https://github.com/ttlequals0/MinusPod/blob/6d14cb8cd5d4c6b4ed3695a7f7c827463d0b23c0/docs/system-one.md#L9",
+      "usageNote": "TypeSafe provider 使用固定官方端点，与通用 System One compatible 配置分开。仅将检测、验证及广告类别判断归为该集成能力；连接测试只查模型目录，不等于推理通过。概率阈值、请求拆分、重试和逻辑截止时间由适配器控制；未下载或处理媒体，未运行转录、裁剪、上游测试或真实 Jev 调用。",
+      "license": "MIT",
+      "licenseStatus": "GitHub API and root LICENSE identify MIT; src/systemone/LICENSE separately retains MIT attribution for the adapter.",
+      "github": {
+        "repositoryId": 1104301428,
+        "owner": "ttlequals0",
+        "stars": 650,
+        "createdAt": "2025-11-26T03:02:40Z",
+        "pushedAt": "2026-12-25T22:25:38Z",
+        "updatedAt": "2026-12-25T17:04:13Z",
+        "checkedAt": "2026-12-26T00:04:46.375859+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/ttlequals0/MinusPod/blob/6d14cb8cd5d4c6b4ed3695a7f7c827463d0b23c0/src/config.py#L2341",
+          "summary": "TypeSafe provider 固定连接 https://api.typesafe.ai/v1/systemone，与兼容端点 provider 分开。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ttlequals0/MinusPod/blob/6d14cb8cd5d4c6b4ed3695a7f7c827463d0b23c0/src/llm_client.py#L559",
+          "summary": "TypeSafe 主槽从已保存密钥或 TYPESAFE_API_KEY 获取凭据；兼容 provider 使用独立凭据。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ttlequals0/MinusPod/blob/6d14cb8cd5d4c6b4ed3695a7f7c827463d0b23c0/src/llm_client.py#L943",
+          "summary": "SystemOneClient 把实际检测调用传入适配器，并绑定对应传输、模型与截止时间。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ttlequals0/MinusPod/blob/6d14cb8cd5d4c6b4ed3695a7f7c827463d0b23c0/src/llm_client.py#L1049",
+          "summary": "TypeSafe 路由创建 SystemOneTransport 时明确使用官方端点，兼容路由才使用自定义基址。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ttlequals0/MinusPod/blob/6d14cb8cd5d4c6b4ed3695a7f7c827463d0b23c0/src/systemone/protocol.py#L157",
+          "summary": "每个转录窗口构造 state/model/questions；每行一个 Noul，后续广告类别使用 Choice。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ttlequals0/MinusPod/blob/6d14cb8cd5d4c6b4ed3695a7f7c827463d0b23c0/src/systemone/transport.py#L235",
+          "summary": "传输层执行并记录实际 HTTP 请求、认证、用量与响应校验；不将目录连接检查等同推理成功。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ttlequals0/MinusPod/blob/6d14cb8cd5d4c6b4ed3695a7f7c827463d0b23c0/docs/system-one.md#L41",
+          "summary": "固定文档列明检测、验证和广告分类受支持，审稿、章节与 Pattern Cleanup 不受支持，TypeSafe 不作为聊天故障转移目标。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/ttlequals0/MinusPod/blob/6d14cb8cd5d4c6b4ed3695a7f7c827463d0b23c0/src/systemone/LICENSE#L1",
+          "summary": "System One 适配器另有 MIT 署名许可证；源码继续保留在独立上游。",
+          "basis": "source-inspection"
+        }
+      ]
+    },
+    {
+      "id": "aistock-jev-simulation",
+      "kind": "tool",
+      "category": "finance",
+      "description": "AIStock 的可选 Jev 模拟策略把冻结的策略、行情和模拟账户状态转为每只股票的 buy/sell/hold Choice；代码按配置步长和账户限制生成目标仓位。",
+      "distribution": "external",
+      "repository": "EthanAlgoX/AIStock",
+      "url": "https://github.com/EthanAlgoX/AIStock",
+      "version": "08008ede64b77905837910729dcb3f05a53db3e1",
+      "revision": "08008ede64b77905837910729dcb3f05a53db3e1",
+      "status": "source-reviewed-not-run",
+      "routable": false,
+      "selection": "daily-github-discovery",
+      "inspectedAt": "2026-12-26",
+      "requires": [
+        "独立部署 AIStock 后端与前端，按固定文档准备模拟策略、股票范围及行情输入。",
+        "在服务端模型设置或环境中配置独立的 TYPESAFE_API_KEY、TYPESAFE_BASE_URL、TYPESAFE_MODEL；默认官方 API 和 jev-latest。",
+        "显式选择 JEV 决策后端；聊天、研究报告和股票范围选择仍使用独立 LLM 配置。"
+      ],
+      "usageUrl": "https://github.com/EthanAlgoX/AIStock/blob/08008ede64b77905837910729dcb3f05a53db3e1/docs/jev-trading-decisions.md#L7",
+      "usageNote": "按固定文档在新模拟策略中选择 JEV，仅决策结果；保存策略会冻结模型、方法和步长。最高概率类别决定方向，置信度不决定仓位大小，也没有额外置信度门槛；API 失败明确报错，不自动切到 LLM。本次仅审核 Jev 模拟策略调用链，未验证其他券商适配、收益表现或实际交易。",
+      "license": "MIT",
+      "licenseStatus": "GitHub API and the pinned root LICENSE identify MIT; upstream copyright notices remain with the independent repository.",
+      "github": {
+        "repositoryId": 1120016879,
+        "owner": "EthanAlgoX",
+        "stars": 367,
+        "createdAt": "2025-12-20T10:04:55Z",
+        "pushedAt": "2026-12-25T17:46:53Z",
+        "updatedAt": "2026-12-16T05:21:19Z",
+        "checkedAt": "2026-12-26T00:04:46.375859+00:00",
+        "defaultBranch": "main",
+        "archived": false,
+        "licenseSpdxId": "MIT"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/EthanAlgoX/AIStock/blob/08008ede64b77905837910729dcb3f05a53db3e1/src/config.py#L970",
+          "summary": "服务端配置默认使用 TypeSafe 官方基址和 jev-latest，并从 TYPESAFE_* 环境变量读取连接设置。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/EthanAlgoX/AIStock/blob/08008ede64b77905837910729dcb3f05a53db3e1/src/services/jev_decision_service.py#L78",
+          "summary": "按股票构造 Choice 问题，提交 model/state/questions；输入指令限定在模拟账户与当时可用证据内。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/EthanAlgoX/AIStock/blob/08008ede64b77905837910729dcb3f05a53db3e1/src/services/jev_decision_service.py#L143",
+          "summary": "原生 /v1/systemone 请求使用 Bearer key、超时与禁用重定向；返回需包含模型、用量及每题完整类别概率。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/EthanAlgoX/AIStock/blob/08008ede64b77905837910729dcb3f05a53db3e1/src/services/trading_agent_service.py#L649",
+          "summary": "策略服务的 decisionBackend=jev 分支实际调用 JevDecisionService，再使用 allocation_plan 转为目标仓位。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/EthanAlgoX/AIStock/blob/08008ede64b77905837910729dcb3f05a53db3e1/src/services/jev_decision_service.py#L203",
+          "summary": "仓位由配置步长、最大权重、持仓数和可用分配额度决定，不按模型置信度推断仓位大小。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/EthanAlgoX/AIStock/blob/08008ede64b77905837910729dcb3f05a53db3e1/docs/jev-trading-decisions.md#L3",
+          "summary": "上游将该路径定义为交易模拟页的可选后端；Jev 不生成研究报告或解释。",
+          "basis": "source-inspection"
+        },
+        {
+          "url": "https://github.com/EthanAlgoX/AIStock/blob/08008ede64b77905837910729dcb3f05a53db3e1/LICENSE#L1",
+          "summary": "固定提交的根许可证为 MIT。",
+          "basis": "source-inspection"
+        }
+      ]
     }
   ]
 }

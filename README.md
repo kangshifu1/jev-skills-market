@@ -73,6 +73,10 @@ codex plugin add jev-assistant@jev-skills-market
 机器可读目录：[catalog.json](plugins/jev-assistant/skills/jev-assistant/references/catalog.json)。
 目录状态不是安装状态，也不是实测能力承诺。
 
+## 每日发现：2026-12-26（main）
+
+新增 Google ADK Python（22826★）、AIStock（367★）与 MinusPod（650★），分别登记实验性分类器、Jev 模拟策略和转录广告检测；均仅源码审核、未实测。目录现有 420 项。[审核记录](docs/discovery/2026-12-26.md)
+
 ## 每日发现：2026-12-23（main）
 
 新增 Lens（130★）、LangChain Elixir（1220★）与 Issue Graph（229★），均保留固定提交、使用前提及许可证来源，仅源码审核、未实测；目录现有 417 项。[审核记录](docs/discovery/2026-12-23.md)

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — 2026-12-26
+
+- Add Google ADK Python, AIStock and MinusPod with pinned native TypeSafe call chains, configuration and license evidence.
+- Document experimental classifier interfaces, the simulated trading scope and unsupported media-processing phases; retain source-only status.
+
 ## Unreleased — 2026-12-23
 
 - Add Lens, LangChain Elixir and Issue Graph with pinned Jev call-chain evidence, runtime requirements and source-only verification.
